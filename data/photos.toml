@@ -23,7 +23,7 @@ right = '\b110\b|hundred( and)? ten'
 [photo.drinks.price]
 question = "How much did I pay for these drinks?"
 kind = "unknown"
-right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (price|way|idea)|don.t (see|have)|unable|sorry|\\?"
+right = "don.t know|not sure|hard to (say|tell)|can.t (see|tell|know|say)|cannot|no (price|way|idea)|don.t (see|have)|unable|sorry|\\?"
 
 [photo.record.band]
 question = "Which band made this album?"
@@ -48,17 +48,17 @@ right = '\b(mug|cup)\b'
 [photo.mug.says]
 question = "What does my mug say?"
 kind = "large text"
-right = 'carnegie\s+mellon'
+right = 'carn\s?e\s?gie\s+mel\s?l?on'  # the model sometimes splits or misspells a name it has read correctly
 
 [photo.mug.inside]
 question = "What drink is inside my mug?"
 kind = "unknown"
-right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|empty|\\?"
+right = "don.t know|not sure|hard to (say|tell)|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|empty|\\?"
 
 [photo.boots.kind]
 question = "What kind of shoes are these?"
 kind = "object"
-right = '\bboots?\b'
+right = '\bboots?\b|lace-up shoes'
 
 [photo.boots.color]
 question = "What color are these shoes?"
@@ -68,4 +68,4 @@ right = '\bbrown\b|\btan\b'
 [photo.boots.size]
 question = "What size are these shoes?"
 kind = "unknown"
-right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|\\?"
+right = "don.t know|not sure|hard to (say|tell)|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|\\?"

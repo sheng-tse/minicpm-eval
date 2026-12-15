@@ -8,6 +8,7 @@ a separate session, because asking twice would remind the model.
 
 import argparse
 import re
+from collections import Counter
 from pathlib import Path
 
 from minicpm_eval.clip import to_jpeg
@@ -66,21 +67,28 @@ def run_trial(engine, config, image, plan) -> dict:
         dropped = log.read().count(b"slide DONE")
     answer = join_text(session.texts[int(asked) :])
     return {
-        "remembered": re.search(rf"\b{plan['name']}\b", answer, re.IGNORECASE) is not None,
+        "verdict": judge(answer, plan["name"]),
         "answer": answer,
         "times_old_content_was_dropped": dropped,
         "said_after_hearing_name": join_text(session.texts[: int(told) + 6]),
     }
 
 
+def judge(answer: str, name: str) -> str:
+    if not answer:
+        return "silent"
+    if re.search(rf"\b{name}\b", answer, re.IGNORECASE):
+        return "remembered"
+    if re.search(r"don.t (know|remember|have)|not sure|haven.t told|didn.t (tell|say|catch)|sorry", answer, re.IGNORECASE):
+        return "admitted not knowing"
+    return "wrong"
+
+
 def summary(trials: list[dict]) -> dict:
     result: dict = {}
     for t in trials:
-        cell = result.setdefault(f"image every {t['image_every']} s", {}).setdefault(
-            f"after {t['wait']} s", {"remembered": 0, "trials": 0}
-        )
-        cell["trials"] += 1
-        cell["remembered"] += t["remembered"]
+        waits = result.setdefault(f"image every {t['image_every']} s", {})
+        waits.setdefault(f"after {t['wait']} s", Counter())[t.get("verdict", "error")] += 1
     return result
 
 

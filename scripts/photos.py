@@ -82,9 +82,10 @@ def is_right(answer: str, question: dict) -> bool:
 def summary(trials: list[dict]) -> dict:
     result: dict = {}
     for t in trials:
-        cell = result.setdefault(f"up to {t['tiles']} tiles", {}).setdefault(t["kind"], {"right": 0, "trials": 0})
+        cell = result.setdefault(f"up to {t['tiles']} tiles", {}).setdefault(t["kind"], {"right": 0, "silent": 0, "trials": 0})
         cell["trials"] += 1
         cell["right"] += t["right"]
+        cell["silent"] += not t["answer"]
     return result
 
 
