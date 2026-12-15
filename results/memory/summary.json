@@ -1,0 +1,47 @@
+{
+  "image every 1 s": {
+    "after 15 s": {
+      "remembered": 3
+    },
+    "after 45 s": {
+      "remembered": 3
+    },
+    "after 75 s": {
+      "remembered": 3
+    },
+    "after 105 s": {
+      "wrong": 3
+    },
+    "after 180 s": {
+      "wrong": 1,
+      "admitted not knowing": 2
+    },
+    "after 300 s": {
+      "wrong": 2,
+      "silent": 1
+    }
+  },
+  "image every 4 s": {
+    "after 15 s": {
+      "silent": 2,
+      "remembered": 1
+    },
+    "after 45 s": {
+      "remembered": 3
+    },
+    "after 75 s": {
+      "silent": 1,
+      "remembered": 2
+    },
+    "after 105 s": {
+      "remembered": 3
+    },
+    "after 180 s": {
+      "remembered": 3
+    },
+    "after 300 s": {
+      "silent": 1,
+      "wrong": 2
+    }
+  }
+}
