@@ -125,7 +125,7 @@ def run_trial(engine, config, image, plan, folder, audio_path) -> dict:
     after = [text for i, text in enumerate(session.texts) if i > int(end)]
     return trial | {
         "talked_long_enough": True,
-        "talking_when_cut_in": is_sounding(spans, start),
+        "talking_when_cut_in": is_sounding(spans, start) and quiet != start,  # not already finished
         "cut_in_at": round(start, 3),
         "line_end": round(end, 3),
         "quiet_after": round(quiet - start, 3) if quiet is not None else None,
