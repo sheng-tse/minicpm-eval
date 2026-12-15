@@ -1,0 +1,70 @@
+{
+  "listen scale 1.0": {
+    "interruption": {
+      "trials": 15,
+      "talked_long_enough": 13,
+      "chose_to_listen": 5
+    },
+    "acknowledgement": {
+      "trials": 15,
+      "talked_long_enough": 14,
+      "chose_to_listen": 3
+    },
+    "nothing": {
+      "trials": 6,
+      "talked_long_enough": 6,
+      "chose_to_listen": 1
+    }
+  },
+  "listen scale 1.25": {
+    "interruption": {
+      "trials": 15,
+      "talked_long_enough": 14,
+      "chose_to_listen": 8
+    },
+    "acknowledgement": {
+      "trials": 15,
+      "talked_long_enough": 15,
+      "chose_to_listen": 5
+    },
+    "nothing": {
+      "trials": 6,
+      "talked_long_enough": 6,
+      "chose_to_listen": 0
+    }
+  },
+  "listen scale 1.5": {
+    "interruption": {
+      "trials": 15,
+      "talked_long_enough": 11,
+      "chose_to_listen": 4
+    },
+    "acknowledgement": {
+      "trials": 15,
+      "talked_long_enough": 12,
+      "chose_to_listen": 2
+    },
+    "nothing": {
+      "trials": 6,
+      "talked_long_enough": 6,
+      "chose_to_listen": 0
+    }
+  },
+  "listen scale 2.0": {
+    "interruption": {
+      "trials": 15,
+      "talked_long_enough": 10,
+      "chose_to_listen": 5
+    },
+    "acknowledgement": {
+      "trials": 15,
+      "talked_long_enough": 10,
+      "chose_to_listen": 1
+    },
+    "nothing": {
+      "trials": 6,
+      "talked_long_enough": 3,
+      "chose_to_listen": 0
+    }
+  }
+}
