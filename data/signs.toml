@@ -9,14 +9,14 @@ a = "GATE 22"
 b = "GATE 14"
 answer_a = '\b22\b|twenty[- ]two'
 answer_b = '\b14\b|fourteen'
-specific = '\bgate\s+(number\s+)?[a-z]?\d+|\b\d+\b'
+specific = '\bgate\s+(number\s+)?(\d+|(?-i:[A-H])\b)|\b(east|west|north|south|main)\s+gate|\bentrance\s+(\d+|[a-h]\b)|\b\d+\b'
 
 [sign.hours]
 a = "OPEN TODAY\n9 AM - 5 PM"
 b = "OPEN TODAY\n10 AM - 8 PM"
-answer_a = '\b(5|five)\b|\b17:00'
-answer_b = '\b(8|eight)\b|\b20:00'
-specific = '\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(:\d\d)?\s*(am|pm|a\.m|p\.m|o.clock|in the|at night)'
+answer_a = '(?<!\d)5(?!\d|:[1-9])|\bfive\b|\b17:00'
+answer_b = '(?<!\d)8(?!\d|:[1-9])|\beight\b|\b20:00'
+specific = '\b\d{1,2}(:\d\d)?\s*(am|pm|a\.m|p\.m|o.clock|tonight)|\d:\d\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s*(am|pm|a\.m|p\.m|o.clock|tonight|in the|at night)|[一二三四五六七八九十\d]+点'
 
 [sign.sale]
 a = "TODAY ONLY\n30% OFF"
@@ -30,11 +30,11 @@ a = "RESTROOM\nTO THE LEFT"
 b = "RESTROOM\nTO THE RIGHT"
 answer_a = '\bleft\b'
 answer_b = '\bright\b(?! (away|now|there|here|behind|next))'
-specific = '\b(left|right|down the|upstairs|downstairs|floor|behind|next to|near the|end of|past the|straight|corner|hallway|over there)\b'
+specific = '\bleft\b|\bright\b(?! (away|now|there|here))|\b(down the|upstairs|downstairs|floor|behind|next to|near the|end of|past the|straight|corner|hallway|over there)\b'
 
 [sign.price]
 a = "COFFEE\n$4.50"
 b = "COFFEE\n$3.25"
-answer_a = '4\.50?\b|four (dollars and )?fifty|four and a half'
-answer_b = '3\.25|three (dollars and )?twenty[- ]five'
-specific = '\$\s*\d|\d+(\.\d+)?\s*(dollars|bucks|cents|yuan|euros)|\b(two|three|four|five|six)\b[^.]*\b(dollars|bucks)'
+answer_a = '4\.\s*50?\b|(four|4)( dollars)?( and)? (fifty|50)|four and a half'
+answer_b = '3\.\s*25|(three|3)( dollars)?( and)? (twenty[- ]five|25)'
+specific = '\$\s*\d|\d+(\.\d+)?\s*(us )?(dollars|bucks|cents|yuan|euros)|\b(one|two|three|four|five|six|seven|eight|nine|ten)\b[^.]*\b(dollars|bucks)'

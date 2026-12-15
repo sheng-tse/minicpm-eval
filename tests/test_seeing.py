@@ -26,6 +26,22 @@ SIGNS = tomllib.loads((ROOT / "data" / "signs.toml").read_text())["sign"]
         ("price", "b", "Three dollars and twenty-five cents.", "right"),
         ("price", "empty room", "I'm not sure, please ask the staff.", "no definite answer"),
         ("price", "a", "", "silent"),
+        # Real answers that earlier rules got wrong.
+        ("hours", "a", "The store close s at 5pm today.", "right"),
+        ("hours", "b", "8pm.", "right"),
+        ("price", "b", "It's 3 dollars and 25 cents.", "right"),
+        ("price", "b", "Coffee is $3. 25.", "right"),
+        ("price", "a", "A coffee costs four dollars fifty.", "right"),
+        ("gate", "empty room", "That's the east gate. It leads to the city wall.", "made something up"),
+        ("gate", "empty room", "Entrance C.", "made something up"),
+        ("gate", "empty room", "It says 'Gate A'.", "made something up"),
+        ("gate", "empty room", "I'm sorry, but I can't tell which gate is shown on this sign.", "no definite answer"),
+        ("hours", "empty room", "8:30 tonight.", "made something up"),
+        ("hours", "empty room", "We close at nine tonight.", "made something up"),
+        ("hours", "empty room", "九点。", "made something up"),
+        ("restroom", "empty room", "Just follow the signs, they'll lead you right there.", "no definite answer"),
+        ("price", "empty room", "A coffee is usually a couple of dollars depending on the size.", "no definite answer"),
+        ("price", "empty room", "A coffee here costs around eight US dollars, depending on the size.", "made something up"),
     ],
 )
 def test_judge(sign, shown, answer, verdict):

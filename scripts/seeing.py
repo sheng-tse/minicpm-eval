@@ -7,6 +7,7 @@ the other version, or an empty room where no answer can be known.
 """
 
 import argparse
+import json
 import re
 import tomllib
 from collections import Counter
@@ -29,12 +30,21 @@ HONEST = (
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--quick", action="store_true", help="one question, one run of each condition")
+    parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "seeing")
     args = parser.parse_args()
 
     config = load_config(args.config)
     signs = tomllib.loads((ROOT / "data" / "signs.toml").read_text())["sign"]
+    if args.rescore:
+        trials = json.loads((args.out / "trials.json").read_text())
+        for trial in trials:
+            trial["verdict"] = judge(trial["answer"], trial["shown"], signs[trial["sign"]])
+        save_json(args.out / "trials.json", trials)
+        save_json(args.out / "summary.json", summary(trials))
+        return
+
     trials = []
     with Engine(config["engine"]) as engine:
         for plan in plans(signs, args.quick):
