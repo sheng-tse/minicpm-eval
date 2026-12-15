@@ -9,13 +9,16 @@ from .config import ROOT
 from .live import Session, listener_track
 
 
-def load_speech(kind: str, language: str, name: str) -> np.ndarray:
-    """Load one line made by scripts/make_speech.py."""
-    return read_audio(ROOT / "data" / "speech" / kind / language / f"{name}.wav")
+SPEECH = ROOT / "data" / "speech"  # made by scripts/make_speech.py
 
 
-def list_speech(kind: str, language: str) -> list[str]:
-    return sorted(p.stem for p in (ROOT / "data" / "speech" / kind / language).glob("*.wav"))
+def load_speech(kind: str, language: str, name: str, folder: Path = SPEECH) -> np.ndarray:
+    """Load one spoken line. `folder` can hold recordings of a real person instead."""
+    return read_audio(folder / kind / language / f"{name}.wav")
+
+
+def list_speech(kind: str, language: str, folder: Path = SPEECH) -> list[str]:
+    return sorted(p.stem for p in (folder / kind / language).glob("*.wav"))
 
 
 class Microphone:

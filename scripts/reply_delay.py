@@ -18,7 +18,7 @@ from minicpm_eval.engine import Engine
 from minicpm_eval.live import run_live
 from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.results import run_trials, save_conversation, save_json
-from minicpm_eval.timing import Microphone, first_sound_after, list_speech, load_speech, reply_spans, summarize
+from minicpm_eval.timing import SPEECH, Microphone, first_sound_after, list_speech, load_speech, reply_spans, summarize
 from minicpm_eval.transcribe import transcribe
 
 END_POINTS = (0.1, 0.3, 0.5, 0.7, 0.9)  # where in a second the question ends
@@ -29,6 +29,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--languages", nargs="+", default=["en", "zh"])
     parser.add_argument("--questions", type=int, help="use only the first N questions per language")
+    parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
+    parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "reply_delay")
     args = parser.parse_args()
@@ -36,22 +38,25 @@ def main() -> None:
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
     plans = [
-        {"language": language, "question": question, "end_point": end_point}
+        {"language": language, "question": question, "end_point": end_point, "round": number}
+        for number in range(1, args.repeat + 1)
         for language in args.languages
-        for question in list_speech("question", language)[: args.questions]
+        for question in list_speech("question", language, args.speech)[: args.questions]
         for end_point in END_POINTS
     ]
 
     def run(number, plan):
-        return run_undisturbed(lambda: run_trial(engine, config, image, **plan, out=args.out))
+        audio = args.out / "audio" / "{language}_{question}_{end_point}_{round}.m4a".format(**plan)
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio))
 
     with Engine(config["engine"]) as engine:
         trials = run_trials(plans, run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
-def run_trial(engine, config, image, language, question, end_point, out) -> dict:
-    speech = load_speech("question", language, question)
+def run_trial(engine, config, image, plan, folder, audio) -> dict:
+    language, end_point = plan["language"], plan["end_point"]
+    speech = load_speech("question", language, plan["question"], folder)
     microphone = Microphone()
     length = len(speech) / 16_000
     # Leave at least 1.5 s of quiet first, then start so that the end lands on `end_point`.
@@ -87,7 +92,7 @@ def run_trial(engine, config, image, language, question, end_point, out) -> dict
     heard = transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language)
     match = compare(trial["written"], heard)
     trial |= {"heard": heard, "share_spoken": round(match.spoken, 3)}
-    save_conversation(out / "audio" / f"{language}_{question}_{end_point}.m4a", session)
+    save_conversation(audio, session)
     return trial
 
 

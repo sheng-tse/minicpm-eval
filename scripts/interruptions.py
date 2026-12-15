@@ -18,6 +18,7 @@ from minicpm_eval.live import join_text, playback, run_live
 from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.results import run_trials, save_conversation, save_json
 from minicpm_eval.timing import (
+    SPEECH,
     Microphone,
     first_sound_after,
     is_sounding,
@@ -41,29 +42,39 @@ def main() -> None:
     parser.add_argument("--languages", nargs="+", default=["en", "zh"])
     parser.add_argument("--kinds", nargs="+", default=KINDS, choices=KINDS)
     parser.add_argument("--quick", action="store_true", help="one trial of each kind per language")
+    parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
+    parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "interruptions")
     args = parser.parse_args()
 
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
+    once = plans(args.languages, args.kinds, args.quick, args.speech)
+    # Swap the two cut-in points every other round, so each line is tried at both.
+    swap = dict(zip(CUT_IN_POINTS, reversed(CUT_IN_POINTS)))
+    everything = [
+        plan | {"round": number, "cut_in_point": swap[plan["cut_in_point"]] if number % 2 == 0 else plan["cut_in_point"]}
+        for number in range(1, args.repeat + 1)
+        for plan in once
+    ]
 
     def run(number, plan):
         audio_path = args.out / "audio" / f"{number:03d}.m4a"
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, audio_path))
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio_path))
 
     with Engine(config["engine"]) as engine:
-        trials = run_trials(plans(args.languages, args.kinds, args.quick), run, args.out, engine)
+        trials = run_trials(everything, run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
-def plans(languages, kinds, quick) -> list[dict]:
+def plans(languages, kinds, quick, folder=SPEECH) -> list[dict]:
     """Pair every line with every long request, alternating where in the second it starts."""
     result = []
     for language in languages:
-        requests = list_speech("long_request", language)
+        requests = list_speech("long_request", language, folder)
         for kind in kinds:
-            lines = list_speech(kind, language) if kind != "nothing" else [None, None]
+            lines = list_speech(kind, language, folder) if kind != "nothing" else [None, None]
             own = [
                 {"language": language, "kind": kind, "line": line, "request": request}
                 for line in lines
@@ -74,11 +85,11 @@ def plans(languages, kinds, quick) -> list[dict]:
     return result
 
 
-def run_trial(engine, config, image, plan, audio_path) -> dict:
+def run_trial(engine, config, image, plan, folder, audio_path) -> dict:
     language = plan["language"]
     microphone = Microphone()
-    request_end = microphone.say(load_speech("long_request", language, plan["request"]), at=1.5)
-    line = load_speech(plan["kind"], language, plan["line"]) if plan["line"] else None
+    request_end = microphone.say(load_speech("long_request", language, plan["request"], folder), at=1.5)
+    line = load_speech(plan["kind"], language, plan["line"], folder) if plan["line"] else None
     moment = {"start": None, "end": None}
 
     def source(i, session):
