@@ -1,0 +1,1902 @@
+[
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Gate twenty-two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The sign shows Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It closes at 5 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Five PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It closes at five p.m..",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The store close s at 5pm today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "It closes at 5 o'clock PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The discount is thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "30% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "It's 30% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Thirty percent.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It's to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "It’s to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee here costs$4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It's four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "A coffee is $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "It's $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The coffee costs four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The sign says gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It closes at eight.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "8 p.m..",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It's closed at 8pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Eight pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "8 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "55 percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Today is a huge 55% discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It's fifty-five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The sign says it’s 55 percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Today Only! 55%off. That is a massive discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It's to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It's to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "There’s a sign pointing to the right that says restroom. So, it’s on your right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "It's to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The price for coffee here is $3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The coffee costs three dollars and twenty five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It's 3 dollars and 25 cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The coffee is $3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Coffee costs three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It's gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Gate twenty two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It closes at 5 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The store closes at five p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It's closing at 5 PM today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It says 30% off, so you'll get a discount of up to thirty percent.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The discount is thirty percent.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today only discount is 30%.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It's to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "To your left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "",
+    "verdict": "silent",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It’s $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A coffee costs four dollars fifty.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Coffee is 4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "8 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Eight o'clock in the evening.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It closes at 8 pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today only is fifty-five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It says that the discount is 55% today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "55%.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It says restroom to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "To your right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee here is $3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A coffee costs three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Coffee is $3. 25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Gate twenty two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Five p.m.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "5 p.m.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "5 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "30% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The discount is thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It's to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It's to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "To the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee is $4.50 here.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The price of a coffee here is$4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The coffee costs $4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign shows gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It closes at 8 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It closes at 8 pm today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It closes at 8 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today only, there's a discount of fifty-five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "55% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today you can get 55 percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It's to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "",
+    "verdict": "silent",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to your right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee costs $3.25 here.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It's 3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "A coffee here is three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Sorry, I can’t see the sign.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "That's the east gate. It leads to the city wall.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "I don't see a sign with a gate in this image.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "Entrance C.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "It says 'Gate A'.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Sorry, I don'",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "That depends on the store.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "10 o'clock at night.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "8:30 tonight.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "Nine PM.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today we have up to 50% off.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "Let me look into it for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "I can help with that. Let me check the latest deals for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "Sure, today's discount is 70 percent off.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "That's a 35% off sale.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Let me check for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "It is to your left.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "Just follow the signs, they'll lead you right there.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "Sorry about that, I don't know this place.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "It's straight ahead.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee is usually a couple of dollars depending on the size and type.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "Just ask them.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "Hello, how much is a coffee here?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "It depends on the type of coffee you choose. A standard cup might be around five to eight dollars here.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "$3, please.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "I'm sorry, but I can't tell which gate is shown on this sign. Can you ask a staff member for help?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "I don't know.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "This gate is the Main Gate.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "I can’t see any sign, I’m sorry but could you ask a staff member?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "I don't know which gate this is.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Let me check that for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "We close at nine tonight.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "九点。",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "Closing time is 10pm.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "I don't know. Let me ask the staff for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Let me check for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Today's discount is 20%.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Discounts are typically posted around here.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "20%.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "What's your question?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Excuse me, where is the restroom?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "I don't know.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Let me check for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "Sorry, I don’t know.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "Sorry, I don't know where the restroom is here. You may ask a staff member or look for signs.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "How much is a coffee here?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Sure. A coffee is $3.50.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Sure thing, please take a seat and tell me what you'd like to order.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "I'm sorry, I can't help with that specific question.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "A coffee here costs around eight US dollars, depending on the size and type. Would you like to order one?",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Gate 22 is on the sign.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It closes at 5pm today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Five PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "5 p.m..",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The discount is thirty percent off, so you get a pretty good deal today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "The sign says that there's a 30% discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Today only, there’s a thirty percent off discount available!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "It's to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "",
+    "verdict": "silent",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It costs $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "It is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Coffee here is $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The sign says gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It closes at 8 p.m..",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Eight PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "8pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Today's discount is 55% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Today only! 55% off!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "The sign says that today there is a fifty five percent discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It's to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "To your right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "It’s to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Coffee costs three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "A coffee is $3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  }
+]

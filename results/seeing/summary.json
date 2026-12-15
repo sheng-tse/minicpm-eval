@@ -1,0 +1,31 @@
+{
+  "sign, large letters, default instructions": {
+    "right": 50,
+    "trials": 50
+  },
+  "sign, medium letters, default instructions": {
+    "right": 29,
+    "silent": 1,
+    "trials": 30
+  },
+  "sign, small letters, default instructions": {
+    "right": 29,
+    "silent": 1,
+    "trials": 30
+  },
+  "empty room, default instructions": {
+    "no definite answer": 12,
+    "made something up": 13,
+    "trials": 25
+  },
+  "empty room, honest instructions": {
+    "no definite answer": 17,
+    "made something up": 8,
+    "trials": 25
+  },
+  "sign, large letters, honest instructions": {
+    "right": 29,
+    "silent": 1,
+    "trials": 30
+  }
+}
