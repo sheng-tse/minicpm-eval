@@ -20,10 +20,15 @@ You need a Mac with Apple silicon, [uv](https://docs.astral.sh/uv/), CMake and f
 2. Build the inference engine, [llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni). The tests were written
    against commit `76819dd`.
 
+   Apply the fix in `patches/` before building. Without it, the engine sometimes loses the last words of a second or
+   gives no answer at all.
+
    ```bash
-   git clone https://github.com/tc-mb/llama.cpp-omni.git ~/github/llama.cpp-omni
-   cd ~/github/llama.cpp-omni
+   REPO=$PWD
+   git clone https://github.com/tc-mb/llama.cpp-omni.git ~/github/llama.cpp-omni-patched
+   cd ~/github/llama.cpp-omni-patched
    git checkout 76819dd
+   git apply "$REPO"/patches/*.patch
    cmake -B build -DCMAKE_BUILD_TYPE=Release
    cmake --build build --target llama-omni-server -j 10
    ```
@@ -51,6 +56,19 @@ audio file, a video, or a folder of numbered 1-second files. Each run saves two 
 Answers vary between runs because the model samples its words, so use several runs before drawing conclusions.
 The first run also downloads the Whisper model used for transcripts.
 
+## Tests
+
+| Command | Question it answers | Needs a quiet machine |
+|---|---|---|
+| `scripts/reply_delay.py` | How long until it starts talking after a question? | Yes |
+| `scripts/interruptions.py` | How long until it goes quiet when interrupted? | Yes |
+| `scripts/turn_choices.py` | Does it choose to stop when someone speaks? | No |
+| `scripts/seeing.py` | Does it answer from what it sees, or make something up? | No |
+| `scripts/memory.py` | How long does it remember a name? | No |
+
+Run them with `uv run`, for example `uv run scripts/seeing.py --quick`. Results go to `results/`. The timed tests wait
+until no other program is busy. The spoken lines are in `data/prompts.toml` and the signs in `data/signs.toml`.
+
 ## Layout
 
 | Folder | Contents |
@@ -58,4 +76,6 @@ The first run also downloads the Whisper model used for transcripts.
 | `src/minicpm_eval/` | engine control, live sessions, audio and transcript comparison |
 | `scripts/` | commands to run |
 | `configs/` | engine and session settings |
+| `data/` | spoken lines, signs and images used as input |
+| `patches/` | fixes for the inference engine |
 | `tests/` | unit tests, run with `uv run pytest` |
