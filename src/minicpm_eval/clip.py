@@ -45,13 +45,16 @@ def load_recording(path: Path, image: Path | None = None) -> Clip:
     """Load an audio or video file. `image` shows one still picture throughout."""
     sounds = split_seconds(read_audio(path))
     if image is not None:
-        images = [_to_jpeg(image)] * len(sounds)
+        images = [to_jpeg(image)] * len(sounds)
     else:
         images = _video_frames(path, len(sounds))
     return Clip(path.stem, sounds, images)
 
 
-def _to_jpeg(path: Path) -> bytes:
+def to_jpeg(path: Path) -> bytes:
+    """Read any image file as JPEG bytes."""
+    if not path.is_file():
+        raise FileNotFoundError(f"no such file: {path}")
     command = ["ffmpeg", "-v", "error", "-i", str(path), "-frames:v", "1", "-f", "mjpeg", "-q:v", "3", "-"]
     return subprocess.run(command, check=True, capture_output=True).stdout
 

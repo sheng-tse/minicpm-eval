@@ -12,6 +12,8 @@ OUTPUT_RATE = 24_000  # what the model speaks
 
 def read_audio(path: Path, rate: int = INPUT_RATE) -> np.ndarray:
     """Read the sound from any audio or video file, resampled to `rate`."""
+    if not Path(path).is_file():
+        raise FileNotFoundError(f"no such file: {path}")
     command = ["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(rate), "-f", "f32le", "-"]
     raw = subprocess.run(command, check=True, capture_output=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
