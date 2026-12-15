@@ -1,0 +1,68 @@
+"""Start and stop the inference engine."""
+
+import socket
+import subprocess
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+from .config import ROOT
+
+
+class Engine:
+    """Runs the engine for as long as a `with` block lasts."""
+
+    def __init__(self, settings: dict, log_dir: Path = ROOT / "logs"):
+        self.settings = settings
+        self.log_path = log_dir / f"engine_{time.strftime('%Y%m%d_%H%M%S')}.log"
+        self.process: subprocess.Popen | None = None
+
+    @property
+    def address(self) -> str:
+        return f"127.0.0.1:{self.settings['port']}"
+
+    def __enter__(self) -> "Engine":
+        s = self.settings
+        for key in ("server", "model", "voice"):
+            if not Path(s[key]).exists():
+                raise FileNotFoundError(f"{key} not found: {s[key]}")
+        with socket.socket() as sock:
+            if sock.connect_ex(("127.0.0.1", s["port"])) == 0:
+                raise RuntimeError(f"port {s['port']} is already in use")
+
+        command = [
+            s["server"], "--model", s["model"],
+            "--host", "127.0.0.1", "--port", str(s["port"]),
+            "-ngl", str(s["gpu_layers"]), "--ctx-size", str(s["context_tokens"]),
+            "--temp", str(s["temperature"]), "--repeat-penalty", str(s["repeat_penalty"]),
+        ]
+        self.log_path.parent.mkdir(parents=True, exist_ok=True)
+        # The engine looks for some files relative to its own source folder.
+        source = Path(s["server"]).parents[2]
+        with open(self.log_path, "wb") as log:
+            self.process = subprocess.Popen(command, cwd=source, stdout=log, stderr=subprocess.STDOUT)
+        self._wait_until_ready()
+        return self
+
+    def __exit__(self, *exc) -> None:
+        if self.process and self.process.poll() is None:
+            self.process.terminate()
+            try:
+                self.process.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                self.process.kill()
+                self.process.wait()
+
+    def _wait_until_ready(self, timeout: float = 60) -> None:
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            if self.process.poll() is not None:
+                raise RuntimeError(f"engine stopped while starting, see {self.log_path}")
+            try:
+                urllib.request.urlopen(f"http://{self.address}/health", timeout=1)
+                return
+            except (urllib.error.URLError, OSError):
+                time.sleep(0.2)
+        self.__exit__()
+        raise TimeoutError(f"engine not ready after {timeout:.0f} s, see {self.log_path}")

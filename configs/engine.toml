@@ -1,0 +1,18 @@
+# Settings for the inference engine and the live session.
+# Every test uses these unless it says otherwise.
+
+[engine]
+server = "~/github/llama.cpp-omni/build/bin/llama-omni-server"
+model = "~/models/MiniCPM-o-4_5-gguf/MiniCPM-o-4_5-Q4_K_M.gguf"
+voice = "~/github/llama.cpp-omni/tools/omni/assets/default_ref_audio/default_ref_audio.wav"
+port = 9062
+gpu_layers = 99
+context_tokens = 8192
+temperature = 0.7
+repeat_penalty = 1.05
+
+[session]
+max_new_speak_tokens_per_chunk = 20
+
+[transcriber]
+model = "mlx-community/whisper-large-v3-turbo"
