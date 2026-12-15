@@ -2,9 +2,9 @@
 # Every test uses these unless it says otherwise.
 
 [engine]
-server = "~/github/llama.cpp-omni/build/bin/llama-omni-server"
+server = "~/github/llama.cpp-omni-patched/build/bin/llama-omni-server"  # with the fixes in patches/
 model = "~/models/MiniCPM-o-4_5-gguf/MiniCPM-o-4_5-Q4_K_M.gguf"
-voice = "~/github/llama.cpp-omni/tools/omni/assets/default_ref_audio/default_ref_audio.wav"
+voice = "~/github/llama.cpp-omni-patched/tools/omni/assets/default_ref_audio/default_ref_audio.wav"
 port = 9062
 gpu_layers = 99
 context_tokens = 8192
