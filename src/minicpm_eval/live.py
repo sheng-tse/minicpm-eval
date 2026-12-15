@@ -22,6 +22,11 @@ import websockets
 
 from .audio import OUTPUT_RATE, read_audio
 from .clip import Clip
+from .engine import Engine
+
+
+class EngineStuck(RuntimeError):
+    """The engine refuses new sessions or stopped answering."""
 
 
 @dataclass
@@ -77,7 +82,7 @@ def from_clip(clip: Clip) -> Source:
 
 def run_live(
     source: Source,
-    address: str,
+    engine: Engine,
     voice: Path,
     options: dict,
     finish: float = 3.0,
@@ -96,7 +101,10 @@ def run_live(
     if instructions:
         # The engine puts this right after the voice sample, so it has to close that part itself.
         setup["system_prompt"] = f"<|audio_end|>{instructions}<|im_end|>\n"
-    return asyncio.run(_run(source, address, setup, finish, realtime, image_tiles))
+    try:
+        return asyncio.run(_run(source, engine.address, setup, finish, realtime, image_tiles))
+    except websockets.ConnectionClosed as error:
+        raise EngineStuck(f"connection closed: {error}") from error
 
 
 def _encode(samples: np.ndarray) -> str:
@@ -111,7 +119,7 @@ async def _run(
         await ws.send(json.dumps({"type": "session.init", "payload": setup}))
         first = json.loads(await asyncio.wait_for(ws.recv(), timeout=120))
         if first["type"] != "session.created":
-            raise RuntimeError(f"session did not start: {first}")
+            raise EngineStuck(f"session did not start: {first}")
 
         start = time.perf_counter()
         receiver = asyncio.create_task(_receive(ws, session, start))
@@ -149,7 +157,7 @@ async def _until_decided(session: Session, second: int, receiver: asyncio.Task, 
     deadline = time.perf_counter() + timeout
     while session.decided[second] is None and not receiver.done():
         if time.perf_counter() > deadline:
-            raise RuntimeError(f"no answer for second {second} after {timeout} s")
+            raise EngineStuck(f"no answer for second {second} after {timeout} s")
         await asyncio.sleep(0.002)
 
 
@@ -158,7 +166,7 @@ async def _receive(ws, session: Session, start: float) -> None:
         now = time.perf_counter() - start
         event = json.loads(raw)
         if event["type"] == "session.closed":
-            raise RuntimeError(f"session closed early: {event.get('reason')}")
+            raise EngineStuck(f"session closed early: {event.get('reason')}")
         if event.get("kind") == "audio":
             samples = np.frombuffer(base64.b64decode(event["audio"]), dtype="<f4")
             session.sounds.append(Sound(now, samples))

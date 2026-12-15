@@ -17,7 +17,7 @@ from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import run_live
 from minicpm_eval.machine import run_undisturbed
-from minicpm_eval.results import save_conversation, save_json
+from minicpm_eval.results import run_trials, save_conversation, save_json
 from minicpm_eval.timing import Microphone, first_sound_after, list_speech, load_speech, reply_spans, summarize
 from minicpm_eval.transcribe import transcribe
 
@@ -35,21 +35,18 @@ def main() -> None:
 
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
-    trials = []
+    plans = [
+        {"language": language, "question": question, "end_point": end_point}
+        for language in args.languages
+        for question in list_speech("question", language)[: args.questions]
+        for end_point in END_POINTS
+    ]
+
+    def run(number, plan):
+        return run_undisturbed(lambda: run_trial(engine, config, image, **plan, out=args.out))
+
     with Engine(config["engine"]) as engine:
-        for language in args.languages:
-            for question in list_speech("question", language)[: args.questions]:
-                for end_point in END_POINTS:
-                    trial = {"language": language, "question": question, "end_point": end_point}
-                    try:
-                        trial |= run_undisturbed(
-                            lambda: run_trial(engine, config, image, language, question, end_point, args.out)
-                        )
-                    except RuntimeError as error:
-                        trial["error"] = str(error)
-                    trials.append(trial)
-                    print(trial, flush=True)
-                    save_json(args.out / "trials.json", trials)
+        trials = run_trials(plans, run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -64,7 +61,7 @@ def run_trial(engine, config, image, language, question, end_point, out) -> dict
     def source(i, session):
         return (microphone.second(i), image) if i < end + LISTEN_FOR else None
 
-    session = run_live(source, engine.address, Path(config["engine"]["voice"]), config["session"], finish=1.5)
+    session = run_live(source, engine, Path(config["engine"]["voice"]), config["session"], finish=1.5)
     spans = reply_spans(session)
     start = first_sound_after(spans, end)
     ended_in = int(end)  # the second in which the question ended

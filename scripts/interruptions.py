@@ -16,7 +16,7 @@ from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, playback, run_live
 from minicpm_eval.machine import run_undisturbed
-from minicpm_eval.results import save_conversation, save_json
+from minicpm_eval.results import run_trials, save_conversation, save_json
 from minicpm_eval.timing import (
     Microphone,
     first_sound_after,
@@ -47,17 +47,13 @@ def main() -> None:
 
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
-    trials = []
+
+    def run(number, plan):
+        audio_path = args.out / "audio" / f"{number:03d}.m4a"
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, audio_path))
+
     with Engine(config["engine"]) as engine:
-        for number, plan in enumerate(plans(args.languages, args.kinds, args.quick)):
-            try:
-                audio_path = args.out / "audio" / f"{number:03d}.m4a"
-                trial = plan | run_undisturbed(lambda: run_trial(engine, config, image, plan, audio_path))
-            except RuntimeError as error:
-                trial = plan | {"error": str(error)}
-            trials.append(trial)
-            print(trial, flush=True)
-            save_json(args.out / "trials.json", trials)
+        trials = run_trials(plans(args.languages, args.kinds, args.quick), run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -101,7 +97,7 @@ def run_trial(engine, config, image, plan, audio_path) -> dict:
             return None
         return microphone.second(i), image
 
-    session = run_live(source, engine.address, Path(config["engine"]["voice"]), config["session"], finish=1.5)
+    session = run_live(source, engine, Path(config["engine"]["voice"]), config["session"], finish=1.5)
     save_conversation(audio_path, session)
     trial = {"text_by_second": session.texts}
     if moment["start"] is None:

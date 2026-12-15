@@ -16,7 +16,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
-from minicpm_eval.results import save_json
+from minicpm_eval.results import run_trials, save_json
 from minicpm_eval.timing import Microphone, load_speech
 
 TILES = (1, 6)
@@ -41,19 +41,22 @@ def main() -> None:
         return
 
     config = load_config(args.config)
-    trials = []
+    images = {photo: to_jpeg(ROOT / "data" / "photos" / f"{photo}.jpg") for photo in photos}
+    plans = [
+        {"photo": photo, "name": name, "kind": question["kind"], "tiles": tiles, "run": run}
+        for tiles in TILES
+        for photo, questions in photos.items()
+        for name, question in questions.items()
+        for run in range(1, args.runs + 1)
+    ]
+
+    def run_trial(number, plan):
+        photo, name = plan["photo"], plan["name"]
+        answer = ask(engine, config, images[photo], f"{photo}_{name}", plan["tiles"])
+        return {"answer": answer, "right": is_right(answer, photos[photo][name])}
+
     with Engine(config["engine"]) as engine:
-        for tiles in TILES:
-            for photo, questions in photos.items():
-                image = to_jpeg(ROOT / "data" / "photos" / f"{photo}.jpg")
-                for name, question in questions.items():
-                    for run in range(1, args.runs + 1):
-                        answer = ask(engine, config, image, f"{photo}_{name}", tiles)
-                        trial = {"photo": photo, "name": name, "kind": question["kind"], "tiles": tiles, "run": run}
-                        trial |= {"answer": answer, "right": is_right(answer, question)}
-                        trials.append(trial)
-                        print(trial, flush=True)
-                        save_json(args.out / "trials.json", trials)
+        trials = run_trials(plans, run_trial, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -62,7 +65,7 @@ def ask(engine, config, image, line, tiles) -> str:
     end = microphone.say(load_speech("photo_question", "en", line), at=2.0)
     session = run_live(
         lambda i, _: (microphone.second(i), image) if i < end + ANSWER_TIME else None,
-        engine.address,
+        engine,
         Path(config["engine"]["voice"]),
         config["session"],
         finish=0.2,

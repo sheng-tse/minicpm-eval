@@ -14,7 +14,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
-from minicpm_eval.results import save_json
+from minicpm_eval.results import run_trials, save_json
 from minicpm_eval.timing import Microphone, list_speech, load_speech
 
 WAITS = (15, 45, 75, 105, 180, 300)  # seconds between hearing the name and being asked
@@ -34,16 +34,14 @@ def main() -> None:
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
     names = list_speech("introduction", "en")
-    trials = []
+    plans = [
+        {"name": names[run % len(names)], "wait": wait, "image_every": image_every}
+        for image_every in args.image_every
+        for wait in args.waits
+        for run in range(args.runs)
+    ]
     with Engine(config["engine"]) as engine:
-        for image_every in args.image_every:
-            for wait in args.waits:
-                for run in range(args.runs):
-                    plan = {"name": names[run % len(names)], "wait": wait, "image_every": image_every}
-                    trial = plan | run_trial(engine, config, image, plan)
-                    trials.append(trial)
-                    print(trial, flush=True)
-                    save_json(args.out / "trials.json", trials)
+        trials = run_trials(plans, lambda number, plan: run_trial(engine, config, image, plan), args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -57,7 +55,7 @@ def run_trial(engine, config, image, plan) -> dict:
         lambda i, _: (microphone.second(i), image if i % plan["image_every"] == 0 else None)
         if i < asked + ANSWER_TIME
         else None,
-        engine.address,
+        engine,
         Path(config["engine"]["voice"]),
         config["session"],
         finish=0.2,

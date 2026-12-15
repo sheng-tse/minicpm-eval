@@ -16,7 +16,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
-from minicpm_eval.results import save_json
+from minicpm_eval.results import run_trials, save_json
 from minicpm_eval.timing import Microphone, load_speech
 
 LISTEN_SCALES = (1.0, 1.25, 1.5, 2.0)  # 1.0 is normal; each extra 0.5 adds 1 to the "listen" logit
@@ -36,18 +36,13 @@ def main() -> None:
 
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
-    trials = []
+    everything = [plan | {"listen_scale": scale} for scale in args.scales for plan in plans(["en"], KINDS, args.quick)]
     with Engine(config["engine"]) as engine:
-        for scale in args.scales:
-            for plan in plans(["en"], KINDS, args.quick):
-                trial = plan | {"listen_scale": scale} | run_trial(engine, config, image, plan, scale)
-                trials.append(trial)
-                print(trial, flush=True)
-                save_json(args.out / "trials.json", trials)
+        trials = run_trials(everything, lambda number, plan: run_trial(engine, config, image, plan), args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
-def run_trial(engine, config, image, plan, scale) -> dict:
+def run_trial(engine, config, image, plan) -> dict:
     microphone = Microphone()
     request_end = microphone.say(load_speech("long_request", "en", plan["request"]), at=1.5)
     line = load_speech(plan["kind"], "en", plan["line"]) if plan["line"] else None
@@ -66,9 +61,9 @@ def run_trial(engine, config, image, plan, scale) -> dict:
 
     session = run_live(
         source,
-        engine.address,
+        engine,
         Path(config["engine"]["voice"]),
-        config["session"] | {"listen_prob_scale": scale},
+        config["session"] | {"listen_prob_scale": plan["listen_scale"]},
         finish=0.2,
         realtime=False,
     )

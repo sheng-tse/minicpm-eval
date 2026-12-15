@@ -2,17 +2,49 @@
 
 import json
 import subprocess
+from collections.abc import Callable
 from pathlib import Path
 
 import numpy as np
 
 from .audio import INPUT_RATE, OUTPUT_RATE, write_wav
-from .live import Session, listener_track
+from .engine import Engine
+from .live import EngineStuck, Session, listener_track
 
 
 def save_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
+def run_trials(
+    plans: list[dict], run: Callable[[int, dict], dict], folder: Path, engine: Engine, attempts: int = 3
+) -> list[dict]:
+    """Run every plan, saving after each one, and return all results.
+
+    An unfinished run continues where it stopped. The engine sometimes gets stuck
+    when a session ends while the model is talking, so restart it and try again.
+    """
+    path = folder / "trials.json"
+    unfinished = path.exists() and not (folder / "summary.json").exists()
+    trials = json.loads(path.read_text()) if unfinished else []
+    if trials:
+        print(f"continuing after {len(trials)} saved trials", flush=True)
+    for number, plan in enumerate(plans):
+        if number < len(trials):
+            continue
+        for attempt in range(1, attempts + 1):
+            try:
+                trial = plan | run(number, plan)
+                break
+            except EngineStuck as error:
+                print(f"trial {number}: {error}; restarting the engine", flush=True)
+                trial = plan | {"error": str(error)}
+                engine.restart()
+        trials.append(trial)
+        print(trial, flush=True)
+        save_json(path, trials)
+    return trials
 
 
 def save_conversation(path: Path, session: Session) -> None:

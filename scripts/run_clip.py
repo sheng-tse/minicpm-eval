@@ -40,7 +40,7 @@ def main() -> None:
 
     with Engine(config["engine"]) as engine:
         for run in range(1, args.runs + 1):
-            session = run_live(from_clip(clip), engine.address, Path(config["engine"]["voice"]), config["session"])
+            session = run_live(from_clip(clip), engine, Path(config["engine"]["voice"]), config["session"])
             save(session, config, args.out / source.name / f"run_{run}", args.language)
 
 

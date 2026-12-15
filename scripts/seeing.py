@@ -17,7 +17,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
-from minicpm_eval.results import save_json
+from minicpm_eval.results import run_trials, save_json
 from minicpm_eval.timing import Microphone, load_speech
 
 ANSWER_TIME = 9  # seconds to wait for the answer
@@ -45,13 +45,9 @@ def main() -> None:
         save_json(args.out / "summary.json", summary(trials))
         return
 
-    trials = []
     with Engine(config["engine"]) as engine:
-        for plan in plans(signs, args.quick):
-            trial = plan | run_trial(engine, config, plan, signs[plan["sign"]])
-            trials.append(trial)
-            print(trial, flush=True)
-            save_json(args.out / "trials.json", trials)
+        run = lambda number, plan: run_trial(engine, config, plan, signs[plan["sign"]])
+        trials = run_trials(plans(signs, args.quick), run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -83,7 +79,7 @@ def run_trial(engine, config, plan, sign) -> dict:
 
     session = run_live(
         lambda i, _: (microphone.second(i), image) if i < end + ANSWER_TIME else None,
-        engine.address,
+        engine,
         Path(config["engine"]["voice"]),
         config["session"],
         finish=0.2,

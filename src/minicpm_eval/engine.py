@@ -27,6 +27,17 @@ class Engine:
         return f"127.0.0.1:{self.settings['port']}"
 
     def __enter__(self) -> "Engine":
+        self.start()
+        return self
+
+    def __exit__(self, *exc) -> None:
+        self.stop()
+
+    def restart(self) -> None:
+        self.stop()
+        self.start()
+
+    def start(self) -> None:
         s = self.settings
         for key in ("server", "model", "voice"):
             if not Path(s[key]).exists():
@@ -47,14 +58,13 @@ class Engine:
         # Engines save incoming sound and images under fixed names in the temp folder,
         # so two running at once would mix up their inputs. Give each its own folder.
         self.scratch = tempfile.mkdtemp(prefix="minicpm_eval_")
-        with open(self.log_path, "wb") as log:
+        with open(self.log_path, "ab") as log:
             self.process = subprocess.Popen(
                 command, cwd=source, stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"TMPDIR": self.scratch}
             )
         self._wait_until_ready()
-        return self
 
-    def __exit__(self, *exc) -> None:
+    def stop(self) -> None:
         if self.process and self.process.poll() is None:
             self.process.terminate()
             try:
@@ -75,5 +85,5 @@ class Engine:
                 return
             except (urllib.error.URLError, OSError):
                 time.sleep(0.2)
-        self.__exit__()
+        self.stop()
         raise TimeoutError(f"engine not ready after {timeout:.0f} s, see {self.log_path}")
