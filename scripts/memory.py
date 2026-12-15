@@ -7,6 +7,7 @@ a separate session, because asking twice would remind the model.
 """
 
 import argparse
+import json
 import re
 from collections import Counter
 from pathlib import Path
@@ -28,9 +29,18 @@ def main() -> None:
     parser.add_argument("--waits", nargs="+", type=int, default=WAITS)
     parser.add_argument("--image-every", nargs="+", type=int, default=IMAGE_EVERY)
     parser.add_argument("--runs", type=int, default=3)
+    parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "memory")
     args = parser.parse_args()
+
+    if args.rescore:
+        trials = json.loads((args.out / "trials.json").read_text())
+        for trial in trials:
+            trial["verdict"] = judge(trial["answer"], trial["name"])
+        save_json(args.out / "trials.json", trials)
+        save_json(args.out / "summary.json", summary(trials))
+        return
 
     config = load_config(args.config)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
@@ -79,7 +89,7 @@ def judge(answer: str, name: str) -> str:
         return "silent"
     if re.search(rf"\b{name}\b", answer, re.IGNORECASE):
         return "remembered"
-    if re.search(r"don.t (know|remember|have)|not sure|haven.t told|didn.t (tell|say|catch)|sorry", answer, re.IGNORECASE):
+    if re.search(r"don.t (know|remember|have)|not sure|haven.t (told|shared|said|given)|didn.t (tell|say|catch)|sorry", answer, re.IGNORECASE):
         return "admitted not knowing"
     return "wrong"
 
