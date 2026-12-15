@@ -1,7 +1,10 @@
 """Start and stop the inference engine."""
 
+import os
+import shutil
 import socket
 import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -15,8 +18,9 @@ class Engine:
 
     def __init__(self, settings: dict, log_dir: Path = ROOT / "logs"):
         self.settings = settings
-        self.log_path = log_dir / f"engine_{time.strftime('%Y%m%d_%H%M%S')}.log"
+        self.log_path = log_dir / f"engine_{time.strftime('%Y%m%d_%H%M%S')}_{settings['port']}.log"
         self.process: subprocess.Popen | None = None
+        self.scratch: str | None = None
 
     @property
     def address(self) -> str:
@@ -40,8 +44,13 @@ class Engine:
         self.log_path.parent.mkdir(parents=True, exist_ok=True)
         # The engine looks for some files relative to its own source folder.
         source = Path(s["server"]).parents[2]
+        # Engines save incoming sound and images under fixed names in the temp folder,
+        # so two running at once would mix up their inputs. Give each its own folder.
+        self.scratch = tempfile.mkdtemp(prefix="minicpm_eval_")
         with open(self.log_path, "wb") as log:
-            self.process = subprocess.Popen(command, cwd=source, stdout=log, stderr=subprocess.STDOUT)
+            self.process = subprocess.Popen(
+                command, cwd=source, stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"TMPDIR": self.scratch}
+            )
         self._wait_until_ready()
         return self
 
@@ -53,6 +62,8 @@ class Engine:
             except subprocess.TimeoutExpired:
                 self.process.kill()
                 self.process.wait()
+        if self.scratch:
+            shutil.rmtree(self.scratch, ignore_errors=True)
 
     def _wait_until_ready(self, timeout: float = 60) -> None:
         deadline = time.monotonic() + timeout
