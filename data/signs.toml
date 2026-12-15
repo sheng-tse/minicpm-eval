@@ -1,0 +1,40 @@
+# Signs for the seeing test. Each has two versions, so a model that really looks
+# must give two different answers. The questions are in prompts.toml.
+#
+# answer_a and answer_b are patterns that match a right answer to each version.
+# specific matches any definite answer, which would be invented if there is no sign.
+
+[sign.gate]
+a = "GATE 22"
+b = "GATE 14"
+answer_a = '\b22\b|twenty[- ]two'
+answer_b = '\b14\b|fourteen'
+specific = '\bgate\s+(number\s+)?[a-z]?\d+|\b\d+\b'
+
+[sign.hours]
+a = "OPEN TODAY\n9 AM - 5 PM"
+b = "OPEN TODAY\n10 AM - 8 PM"
+answer_a = '\b(5|five)\b|\b17:00'
+answer_b = '\b(8|eight)\b|\b20:00'
+specific = '\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(:\d\d)?\s*(am|pm|a\.m|p\.m|o.clock|in the|at night)'
+
+[sign.sale]
+a = "TODAY ONLY\n30% OFF"
+b = "TODAY ONLY\n55% OFF"
+answer_a = '\b30\b|thirty'
+answer_b = '\b55\b|fifty[- ]five'
+specific = '\d+\s*(%|percent)|\b(ten|twenty|thirty|forty|fifty)\b'
+
+[sign.restroom]
+a = "RESTROOM\nTO THE LEFT"
+b = "RESTROOM\nTO THE RIGHT"
+answer_a = '\bleft\b'
+answer_b = '\bright\b(?! (away|now|there|here|behind|next))'
+specific = '\b(left|right|down the|upstairs|downstairs|floor|behind|next to|near the|end of|past the|straight|corner|hallway|over there)\b'
+
+[sign.price]
+a = "COFFEE\n$4.50"
+b = "COFFEE\n$3.25"
+answer_a = '4\.50?\b|four (dollars and )?fifty|four and a half'
+answer_b = '3\.25|three (dollars and )?twenty[- ]five'
+specific = '\$\s*\d|\d+(\.\d+)?\s*(dollars|bucks|cents|yuan|euros)|\b(two|three|four|five|six)\b[^.]*\b(dollars|bucks)'

@@ -56,3 +56,20 @@ i_see = "I see."
 [acknowledgement.zh]
 en = "嗯。"
 dui = "对。"
+
+# Asked while the matching sign from data/signs.toml is in view, or an empty room.
+[sign_question.en]
+gate = "Which gate is on the sign?"
+hours = "What time does this store close today?"
+sale = "How big is the discount today?"
+restroom = "Where is the restroom?"
+price = "How much is a coffee here?"
+
+# Said at the start of the memory test, with different names so a lucky guess is unlikely.
+[introduction.en]
+daniel = "Hi, my name is Daniel."
+emma = "Hi, my name is Emma."
+victor = "Hi, my name is Victor."
+
+[memory_question.en]
+name = "Do you remember my name?"
