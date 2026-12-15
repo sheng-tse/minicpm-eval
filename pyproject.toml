@@ -12,7 +12,10 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=8.0"]
+dev = [
+    "pillow>=13.0.0",
+    "pytest>=8.0",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -23,3 +26,4 @@ packages = ["src/minicpm_eval"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["scripts"]

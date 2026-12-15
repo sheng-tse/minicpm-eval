@@ -2,6 +2,10 @@
 
 All times are in seconds since the session started. Second `i` is sent at time
 `i + 1`, because nobody has heard it in full before then.
+
+Tests that only look at the words can turn off `realtime`. Each second is then
+sent as soon as the model has decided on the previous one, so a busy machine
+can't change what it writes. The sound from such a session is not usable.
 """
 
 import asyncio
@@ -49,11 +53,14 @@ def join_text(pieces: list[str]) -> str:
     """Join what was written each second.
 
     The model often leaves out the space between two English words that fall in
-    different seconds, so add it back.
+    different seconds, so add it back. Digits stay together, because a number
+    can be split across two seconds.
     """
     text = ""
     for piece in pieces:
-        if re.search(r"[A-Za-z0-9,.!?;:]$", text) and re.match(r"[A-Za-z]", piece):
+        after_word = re.search(r"[A-Za-z0-9,.!?;:]$", text) and re.match(r"[A-Za-z]", piece)
+        before_number = re.search(r"[A-Za-z]$", text) and re.match(r"\d", piece)
+        if after_word or before_number:
             text += " "
         text += piece
     return text.strip()
@@ -68,22 +75,34 @@ def from_clip(clip: Clip) -> Source:
     return lambda i, session: (clip.sounds[i], clip.images[i]) if i < len(clip) else None
 
 
-def run_live(source: Source, address: str, voice: Path, options: dict, finish: float = 3.0) -> Session:
+def run_live(
+    source: Source,
+    address: str,
+    voice: Path,
+    options: dict,
+    finish: float = 3.0,
+    instructions: str = "",
+    realtime: bool = True,
+) -> Session:
     """Play `source` to the model and return what came back.
 
     `finish` is how long to keep collecting sound after the last second is sent.
+    `instructions` are added to the system prompt.
     """
-    return asyncio.run(_run(source, address, voice, options, finish))
+    setup = {"mode": "full_duplex", "use_tts": True, "voice": {"ref_audio": _encode(read_audio(voice))}, "config": options}
+    if instructions:
+        # The engine puts this right after the voice sample, so it has to close that part itself.
+        setup["system_prompt"] = f"<|audio_end|>{instructions}<|im_end|>\n"
+    return asyncio.run(_run(source, address, setup, finish, realtime))
 
 
 def _encode(samples: np.ndarray) -> str:
     return base64.b64encode(samples.astype("<f4").tobytes()).decode()
 
 
-async def _run(source: Source, address: str, voice: Path, options: dict, finish: float) -> Session:
+async def _run(source: Source, address: str, setup: dict, finish: float, realtime: bool) -> Session:
     session = Session()
     async with websockets.connect(f"ws://{address}/backend", max_size=None, ping_interval=None) as ws:
-        setup = {"mode": "full_duplex", "use_tts": True, "voice": {"ref_audio": _encode(read_audio(voice))}, "config": options}
         await ws.send(json.dumps({"type": "session.init", "payload": setup}))
         first = json.loads(await asyncio.wait_for(ws.recv(), timeout=120))
         if first["type"] != "session.created":
@@ -93,7 +112,10 @@ async def _run(source: Source, address: str, voice: Path, options: dict, finish:
         receiver = asyncio.create_task(_receive(ws, session, start))
         i = 0
         while True:
-            await asyncio.sleep(max(0.0, start + i + 1 - time.perf_counter()))
+            if realtime:
+                await asyncio.sleep(max(0.0, start + i + 1 - time.perf_counter()))
+            elif i > 0:
+                await _until_decided(session, i - 1, receiver)
             if receiver.done():
                 break
             content = source(i, session)
@@ -114,6 +136,14 @@ async def _run(source: Source, address: str, voice: Path, options: dict, finish:
             receiver.result()  # raises if the session failed
         receiver.cancel()
     return session
+
+
+async def _until_decided(session: Session, second: int, receiver: asyncio.Task, timeout: float = 30) -> None:
+    deadline = time.perf_counter() + timeout
+    while session.decided[second] is None and not receiver.done():
+        if time.perf_counter() > deadline:
+            raise RuntimeError(f"no answer for second {second} after {timeout} s")
+        await asyncio.sleep(0.002)
 
 
 async def _receive(ws, session: Session, start: float) -> None:

@@ -15,4 +15,5 @@ def test_pieces_never_overlap_and_late_ones_leave_a_gap():
 def test_join_text_restores_lost_spaces_in_english_only():
     assert join_text(["", "fast and", "relatively cheap.", "They", " left"]) == "fast and relatively cheap. They left"
     assert join_text(["let'", "s go"]) == "let's go"
+    assert join_text(["It is gate", "14."]) == "It is gate 14."
     assert join_text(["现在是2", "2楼。", "到了"]) == "现在是22楼。到了"
