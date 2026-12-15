@@ -15,6 +15,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, playback, run_live
+from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.results import save_conversation, save_json
 from minicpm_eval.timing import (
     Microphone,
@@ -50,7 +51,8 @@ def main() -> None:
     with Engine(config["engine"]) as engine:
         for number, plan in enumerate(plans(args.languages, args.kinds, args.quick)):
             try:
-                trial = plan | run_trial(engine, config, image, plan, args.out / "audio" / f"{number:03d}.m4a")
+                audio_path = args.out / "audio" / f"{number:03d}.m4a"
+                trial = plan | run_undisturbed(lambda: run_trial(engine, config, image, plan, audio_path))
             except RuntimeError as error:
                 trial = plan | {"error": str(error)}
             trials.append(trial)
@@ -133,11 +135,14 @@ def summary(trials: list[dict]) -> dict:
         result[language] = {}
         for kind in KINDS:
             own = [t for t in trials if t["language"] == language and t["kind"] == kind]
-            valid = [t for t in own if t.get("talked_long_enough") and t["talking_when_cut_in"]]
+            valid = [
+                t for t in own if t.get("undisturbed") and t.get("talked_long_enough") and t["talking_when_cut_in"]
+            ]
             stopped = [t for t in valid if t["quiet_after"] is not None]
             if own:
                 result[language][kind] = {
                     "trials": len(own),
+                    "disturbed_and_left_out": sum(t.get("undisturbed") is False for t in own),
                     "valid": len(valid),
                     "went_quiet": len(stopped),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),

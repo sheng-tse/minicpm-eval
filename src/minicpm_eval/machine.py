@@ -1,0 +1,70 @@
+"""Make sure nothing else is using the Mac while we measure time.
+
+Part of the model's speech is computed on the CPU, so another busy program can
+make replies look several times slower than they are.
+"""
+
+import re
+import subprocess
+import time
+from collections.abc import Callable
+from dataclasses import asdict, dataclass
+
+MAX_CPU = 12  # percent of the whole machine
+MAX_GPU = 20
+
+
+@dataclass
+class Load:
+    cpu: float
+    gpu: float
+
+    @property
+    def quiet(self) -> bool:
+        return self.cpu <= MAX_CPU and self.gpu <= MAX_GPU
+
+
+def current_load() -> Load:
+    """Measure CPU and GPU use over about one second. Call it while the engine is idle."""
+    top = _output("top", "-l", "2", "-n", "0", "-s", "1")
+    idle = float(re.findall(r"([\d.]+)% idle", top)[-1])
+    gpu = re.findall(r'"Device Utilization %"=(\d+)', _output("ioreg", "-r", "-d", "1", "-c", "IOAccelerator"))
+    return Load(cpu=round(100 - idle, 1), gpu=max(map(float, gpu), default=0.0))
+
+
+def wait_until_quiet(measure: Callable[[], Load] = current_load, pause: float = 10) -> Load:
+    """Return once the machine is quiet, saying what is busy while waiting."""
+    load = measure()
+    told = False
+    while not load.quiet:
+        if not told:
+            print(f"waiting: CPU {load.cpu:.0f}%, GPU {load.gpu:.0f}% in use by other programs ({_busiest()})", flush=True)
+            told = True
+        time.sleep(pause)
+        load = measure()
+    return load
+
+
+def run_undisturbed(trial: Callable[[], dict], attempts: int = 3) -> dict:
+    """Run `trial` with the machine quiet before and after, retrying if something else started.
+
+    The result says whether it was `undisturbed`, so a disturbed one can be left out.
+    """
+    for attempt in range(1, attempts + 1):
+        before = wait_until_quiet()
+        result = trial()
+        time.sleep(1)
+        after = current_load()
+        if after.quiet or attempt == attempts:
+            break
+        print(f"another program became busy (CPU {after.cpu:.0f}%, GPU {after.gpu:.0f}%), repeating", flush=True)
+    return result | {"undisturbed": after.quiet, "load_before": asdict(before), "load_after": asdict(after)}
+
+
+def _busiest() -> str:
+    lines = _output("ps", "-Aro", "%cpu=,comm=").splitlines()[:3]
+    return ", ".join(line.split("/")[-1].strip() for line in lines)
+
+
+def _output(*command: str) -> str:
+    return subprocess.run(command, check=True, capture_output=True, text=True).stdout
