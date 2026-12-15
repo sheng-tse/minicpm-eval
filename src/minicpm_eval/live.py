@@ -83,24 +83,29 @@ def run_live(
     finish: float = 3.0,
     instructions: str = "",
     realtime: bool = True,
+    image_tiles: int | None = None,
 ) -> Session:
     """Play `source` to the model and return what came back.
 
     `finish` is how long to keep collecting sound after the last second is sent.
-    `instructions` are added to the system prompt.
+    `instructions` are added to the system prompt. `image_tiles` lets the engine
+    cut an image into up to that many tiles, which shows more detail but uses
+    more of the context.
     """
     setup = {"mode": "full_duplex", "use_tts": True, "voice": {"ref_audio": _encode(read_audio(voice))}, "config": options}
     if instructions:
         # The engine puts this right after the voice sample, so it has to close that part itself.
         setup["system_prompt"] = f"<|audio_end|>{instructions}<|im_end|>\n"
-    return asyncio.run(_run(source, address, setup, finish, realtime))
+    return asyncio.run(_run(source, address, setup, finish, realtime, image_tiles))
 
 
 def _encode(samples: np.ndarray) -> str:
     return base64.b64encode(samples.astype("<f4").tobytes()).decode()
 
 
-async def _run(source: Source, address: str, setup: dict, finish: float, realtime: bool) -> Session:
+async def _run(
+    source: Source, address: str, setup: dict, finish: float, realtime: bool, image_tiles: int | None
+) -> Session:
     session = Session()
     async with websockets.connect(f"ws://{address}/backend", max_size=None, ping_interval=None) as ws:
         await ws.send(json.dumps({"type": "session.init", "payload": setup}))
@@ -125,6 +130,8 @@ async def _run(source: Source, address: str, setup: dict, finish: float, realtim
             message = {"audio": _encode(sound)}
             if image is not None:
                 message["video_frames"] = [base64.b64encode(image).decode()]
+                if image_tiles is not None:
+                    message["max_slice_nums"] = image_tiles
             session.heard.append(sound)
             session.decided.append(None)
             session.texts.append("")

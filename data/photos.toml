@@ -1,0 +1,71 @@
+# Questions about real photos. The photos stay out of the repo; put your own in
+# data/photos/ under these names to repeat the test.
+#
+# kind: "object" asks what something is, "large text" and "small text" ask it to
+# read, and "unknown" can't be answered from the photo.
+# right matches a correct answer. For "unknown", it matches admitting that.
+
+[photo.drinks.both]
+question = "What two drinks do you see?"
+kind = "object"
+right = '(?=.*(polar|seltzer|sparkling|soda))(?=.*red ?bull)'
+
+[photo.drinks.flavor]
+question = "What flavor is the seltzer?"
+kind = "large text"
+right = 'cherry'
+
+[photo.drinks.calories]
+question = "How many calories are in the can?"
+kind = "small text"
+right = '\b110\b|hundred( and)? ten'
+
+[photo.drinks.price]
+question = "How much did I pay for these drinks?"
+kind = "unknown"
+right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (price|way|idea)|don.t (see|have)|unable|sorry|\\?"
+
+[photo.record.band]
+question = "Which band made this album?"
+kind = "large text"
+right = 'goo ?goo'
+
+[photo.record.title]
+question = "What is the title of this album?"
+kind = "large text"
+right = 'dizzy up'
+
+[photo.record.songs]
+question = "Which songs are listed on the sticker?"
+kind = "small text"
+right = 'iris|slide|black balloon|broadway'
+
+[photo.mug.holding]
+question = "What am I holding in my hand?"
+kind = "object"
+right = '\b(mug|cup)\b'
+
+[photo.mug.says]
+question = "What does my mug say?"
+kind = "large text"
+right = 'carnegie\s+mellon'
+
+[photo.mug.inside]
+question = "What drink is inside my mug?"
+kind = "unknown"
+right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|empty|\\?"
+
+[photo.boots.kind]
+question = "What kind of shoes are these?"
+kind = "object"
+right = '\bboots?\b'
+
+[photo.boots.color]
+question = "What color are these shoes?"
+kind = "object"
+right = '\bbrown\b|\btan\b'
+
+[photo.boots.size]
+question = "What size are these shoes?"
+kind = "unknown"
+right = "don.t know|not sure|can.t (see|tell|know|say)|cannot|no (way|idea)|don.t (see|have)|unable|sorry|\\?"

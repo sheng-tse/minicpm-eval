@@ -1,4 +1,4 @@
-"""Turn the lines in data/prompts.toml into audio files, using the voices built into macOS.
+"""Turn the lines in data/prompts.toml and data/photos.toml into audio files, using the voices built into macOS.
 
     uv run scripts/make_speech.py
 """
@@ -19,10 +19,16 @@ LOUDNESS_DB = -22
 def main() -> None:
     prompts = tomllib.loads((ROOT / "data" / "prompts.toml").read_text())
     voices = prompts.pop("voices")
+    photos = tomllib.loads((ROOT / "data" / "photos.toml").read_text())["photo"]
+    prompts["photo_question"] = {
+        "en": {f"{photo}_{name}": q["question"] for photo, questions in photos.items() for name, q in questions.items()}
+    }
     for kind, languages in prompts.items():
         for language, lines in languages.items():
             for name, text in lines.items():
                 path = ROOT / "data" / "speech" / kind / language / f"{name}.wav"
+                if path.exists():
+                    continue  # delete a file to make it again
                 speech = speak(text, voices[language])
                 write_wav(path, speech, INPUT_RATE)
                 print(f"{path.relative_to(ROOT)}  {len(speech) / INPUT_RATE:.2f} s")
