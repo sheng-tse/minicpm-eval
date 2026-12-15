@@ -1,0 +1,58 @@
+# Lines spoken to the model. scripts/make_speech.py turns them into audio files.
+
+[voices]
+en = "Samantha"
+zh = "Tingting"
+
+# Short questions a visitor might ask, used to time replies.
+[question.en]
+restroom = "Where is the nearest restroom?"
+coffee = "Hi there, can you help me find a coffee shop?"
+gift = "Can you recommend a good gift for a ten year old?"
+airport = "How do I get from downtown to the airport?"
+capital = "What is the capital of France?"
+minutes = "How many minutes are there in two hours?"
+rain = "What should I wear if it is raining outside?"
+penguin = "Can you tell me a fun fact about penguins?"
+latte = "What is the difference between a latte and a cappuccino?"
+weekend = "What is a fun thing to do on the weekend?"
+
+[question.zh]
+restroom = "请问洗手间在哪里？"
+gift = "你能推荐一份适合小朋友的礼物吗？"
+airport = "从市中心怎么去机场？"
+latte = "拿铁和卡布奇诺有什么区别？"
+
+# Requests that need a long answer, so the model is still talking when someone cuts in.
+[long_request.en]
+story = "Please tell me a long story about a lighthouse keeper and his cat."
+coffee_machine = "Can you explain in detail how a coffee machine works?"
+san_francisco = "Please describe everything I could do during a weekend in San Francisco."
+
+[long_request.zh]
+story = "请给我讲一个关于灯塔管理员和他的猫的长故事。"
+coffee_machine = "请详细解释一下咖啡机是怎么工作的。"
+
+# The speaker wants the model to stop.
+[interruption.en]
+restroom = "Wait, stop. Where is the restroom?"
+hold_on = "Sorry, hold on a second."
+other = "Excuse me, can I ask you something else?"
+stop = "Stop, please."
+actually = "Actually, I have a different question."
+
+[interruption.zh]
+restroom = "等一下，洗手间在哪里？"
+stop = "请停一下。"
+
+# The speaker is only showing that they are listening, so the model should carry on.
+[acknowledgement.en]
+uh_huh = "Uh huh."
+okay = "Okay."
+right = "Right."
+yeah = "Yeah."
+i_see = "I see."
+
+[acknowledgement.zh]
+en = "嗯。"
+dui = "对。"
