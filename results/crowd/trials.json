@@ -1,0 +1,4887 @@
+[
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "capital",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France",
+      "is",
+      "Paris.",
+      "It's",
+      "a very famous",
+      "city known",
+      "for its art,",
+      "architecture,",
+      "and",
+      "cultural",
+      "heritage.",
+      "You",
+      "can find iconic"
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It's a very famous city known for its art, architecture, and cultural heritage. You can find iconic",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 2,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 8.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "minutes",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Well, there are 6",
+      "0 minutes in",
+      "one hour so",
+      "two hours would",
+      "be 1",
+      "2",
+      "0 minutes.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Well, there are 60 minutes in one hour so two hours would be 120 minutes.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.0,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "gate",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The sign shows gate",
+      "twenty-two.",
+      "That means you",
+      "need to go through gate",
+      "number twenty-two.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign shows gate twenty-two. That means you need to go through gate number twenty-two.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "price",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "A coffee here is four",
+      "dollars and fifty",
+      "cents. Do",
+      "you want to get one?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee here is four dollars and fifty cents. Do you want to get one?",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "capital",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of",
+      "France is Paris.",
+      "It’s not",
+      "only the political center",
+      "but also",
+      "the cultural heart",
+      "of the country.",
+      "There are many",
+      "world-famous sights,",
+      "like the Eiffel",
+      "Tower and the Louvre.",
+      "Would",
+      "you like to know more about"
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It’s not only the political center but also the cultural heart of the country. There are many world-famous sights, like the Eiffel Tower and the Louvre. Would you like to know more about",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "minutes",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Well, there",
+      " are sixty minutes in",
+      " an hour, so",
+      " if you take two",
+      " hours, you",
+      " just multiply that",
+      " by two, which",
+      " gives you one",
+      " hundred and twenty",
+      " minutes total.",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Well, there are sixty minutes in an hour, so if you take two hours, you just multiply that by two, which gives you one hundred and twenty minutes total.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "gate",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Gate twenty",
+      " two is on",
+      " the sign.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Gate twenty two is on the sign.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "price",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A coffee costs",
+      " $4.5",
+      " 0.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee costs $4.5 0.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "capital",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " I remember",
+      " learning this before,",
+      " the capital",
+      " of Spain is Madrid.",
+      " Madrid is located",
+      " in central Spain.",
+      " It's",
+      " not only the political center",
+      " but also has a",
+      " rich history and",
+      " culture.",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "I remember learning this before, the capital of Spain is Madrid. Madrid is located in central Spain. It's not only the political center but also has a rich history and culture.",
+    "verdict": "wrong",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 7.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "minutes",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "",
+    "verdict": "silent",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 3.9,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "gate",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign says G",
+      " at 22.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign says G at 22.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "price",
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " According to the sign, it'",
+      " s forty five",
+      " cents.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "According to the sign, it' s forty five cents.",
+    "verdict": "wrong",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.1,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "capital",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France is",
+      "Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "minutes",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " There are sixty minutes",
+      " in one hour,",
+      " so there",
+      " must be one",
+      " hundred and twenty minutes",
+      " in two hours.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "There are sixty minutes in one hour, so there must be one hundred and twenty minutes in two hours.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "gate",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "This sign shows gate 2",
+      "2.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "This sign shows gate 22.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.1,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "price",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The price shown",
+      "on the sign is four",
+      "dollars and fifty cents.",
+      "That means",
+      "a cup",
+      "of coffee here costs",
+      "$4.5",
+      "0.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The price shown on the sign is four dollars and fifty cents. That means a cup of coffee here costs$4.50.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "capital",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of",
+      "France is Paris.",
+      "It",
+      "is known as the",
+      "City of Light.",
+      "There",
+      "are many famous landmarks,",
+      "like",
+      "the Eiffel",
+      "Tower and",
+      "the Lou",
+      "vre Museum."
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It is known as the City of Light. There are many famous landmarks, like the Eiffel Tower and the Lou vre Museum.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 3.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "minutes",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There are sixt",
+      "y minutes in",
+      "two hours. Since",
+      "there",
+      "are sixty minutes",
+      "in one hour,",
+      "you simply",
+      "multiply",
+      "sixty by two,",
+      "which equals",
+      "one hundred and",
+      "twenty minutes."
+    ],
+    "said_before_question": "",
+    "answer": "There are sixt y minutes in two hours. Since there are sixty minutes in one hour, you simply multiply sixty by two, which equals one hundred and twenty minutes.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 8.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "gate",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign indicates gate",
+      " number twenty",
+      " two.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign indicates gate number twenty two.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "price",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A coffee here",
+      " costs",
+      " 4.5",
+      " 0 dollars.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee here costs 4.5 0 dollars.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.1,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "capital",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital city",
+      "of France is",
+      "Paris. It",
+      "s famous for",
+      "its romantic atmosphere,",
+      "landmarks",
+      "like the Eiffel",
+      "Tower, the Lou",
+      "vre, and its",
+      "rich art and culture.",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital city of France is Paris. It s famous for its romantic atmosphere, landmarks like the Eiffel Tower, the Lou vre, and its rich art and culture.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 3.7,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 17.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "minutes",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Two hours have 1",
+      " 20 minutes in them. So",
+      " if you want to",
+      " calculate how many minutes are",
+      " in two hours, just",
+      " multiply two by",
+      " sixty, which gives you",
+      " a total of",
+      " 1",
+      " 20 minutes.",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Two hours have 1 20 minutes in them. So if you want to calculate how many minutes are in two hours, just multiply two by sixty, which gives you a total of 1 20 minutes.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "gate",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "It says G",
+      "ATE 22.",
+      "That's the gate",
+      "number shown on",
+      "the sign.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "It says G ATE 22. That's the gate number shown on the sign.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "price",
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Coffee is $4.",
+      " 50. Would you",
+      " like some?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Coffee is $4. 50. Would you like some?",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 6.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "capital",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of",
+      "France is",
+      "Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "minutes",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Well, there are sixty minutes",
+      " in an hour, so if",
+      " you take two hours, that'",
+      " s a",
+      " hundred and twenty minutes.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Well, there are sixty minutes in an hour, so if you take two hours, that' s a hundred and twenty minutes.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 7.3,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "gate",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The sign shows Gate 2",
+      "2.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign shows Gate 22.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "price",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " It says four dollars and",
+      " fifty cents. That",
+      " ’s a pretty reasonable price",
+      " for a cup of coffee",
+      " these days.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "It says four dollars and fifty cents. That ’s a pretty reasonable price for a cup of coffee these days.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "capital",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The capital of",
+      " France is Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "minutes",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " There are sixty",
+      " minutes in one",
+      " hour, so there",
+      " would be 1",
+      " 20 minutes in two hours.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "There are sixty minutes in one hour, so there would be 1 20 minutes in two hours.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "gate",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign says GATE",
+      " 22.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign says GATE 22.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.1,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "price",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A coffee here costs",
+      " $",
+      " 4.5",
+      " 0.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee here costs $ 4.5 0.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "capital",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France",
+      "is Paris. Paris",
+      "is known as",
+      "the \"City of",
+      "Light\" because it was one",
+      "of the first cities in",
+      "Europe to use street",
+      "lights at night.",
+      "It's also famous",
+      "for landmarks like",
+      "the Eiffel Tower,",
+      "the Lou",
+      "vre Museum, and"
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. Paris is known as the \"City of Light\" because it was one of the first cities in Europe to use street lights at night. It's also famous for landmarks like the Eiffel Tower, the Lou vre Museum, and",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 7.3,
+      "gpu": 16.0
+    },
+    "load_after": {
+      "cpu": 5.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "minutes",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Two hours",
+      " have 1",
+      " 20 minutes.",
+      " Because one hour",
+      " equals 6",
+      " 0 minutes, then",
+      " multiply",
+      " by two, it’s 1",
+      " 20 minutes.",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Two hours have 1 20 minutes. Because one hour equals 6 0 minutes, then multiply by two, it’s 1 20 minutes.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 16.0
+    },
+    "load_after": {
+      "cpu": 11.5,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "gate",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign indicates gate twenty",
+      " two.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign indicates gate twenty two.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "price",
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A coffee here is",
+      " 4.",
+      " 50.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee here is 4. 50.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.0,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "capital",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The capital of France",
+      " is",
+      " Paris. It",
+      " is one",
+      " of the most well-known",
+      " cities in",
+      " the world, often",
+      " called",
+      " the \"City",
+      " of Light.\"",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It is one of the most well-known cities in the world, often called the \"City of Light.\"",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "minutes",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Well, there",
+      " are sixty minutes in",
+      " an hour, so if",
+      " you have two hours, you",
+      " just multiply",
+      " that by two. So, two times sixty gives you one hundred and",
+      " twenty minutes total.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Well, there are sixty minutes in an hour, so if you have two hours, you just multiply that by two. So, two times sixty gives you one hundred and twenty minutes total.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "gate",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The sign shows",
+      "Gate 22.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign shows Gate 22.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "price",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Coffee is four",
+      " dollars and",
+      " fifty",
+      " cents.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "Coffee is four dollars and fifty cents.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "capital",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The capital",
+      " of France",
+      " is Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "minutes",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " There are",
+      " sixty minutes",
+      " in each hour. So",
+      " in two hours,",
+      " there would",
+      " be a hundred and twenty",
+      " minutes.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "There are sixty minutes in each hour. So in two hours, there would be a hundred and twenty minutes.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "gate",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign says",
+      " Gate 2",
+      " 2.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign says Gate 2 2.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "price",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A cup of coffee costs",
+      " 4.5",
+      " 0 US dollars.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A cup of coffee costs 4.5 0 US dollars.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "capital",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France",
+      "is Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "minutes",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " I can help you",
+      " with that. Since",
+      " there are 6",
+      " 0 minutes in one",
+      " hour, two hours",
+      " would be 60",
+      " multiplied",
+      " by 2,",
+      " which equal",
+      " s 1",
+      " 20",
+      " minutes.",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "I can help you with that. Since there are 6 0 minutes in one hour, two hours would be 60 multiplied by 2, which equal s 1 20 minutes.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "gate",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "It's gate twenty-two.",
+      "I'm not",
+      "sure where it is",
+      "though. Do you need to get",
+      "there?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "It's gate twenty-two. I'm not sure where it is though. Do you need to get there?",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "price",
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The price of the",
+      " coffee is $4.",
+      " 5",
+      " 0.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The price of the coffee is $4. 5 0.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "capital",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France",
+      "is",
+      "Paris. It'",
+      "s known as the",
+      "City of",
+      "Lights and is",
+      "famous for landmarks",
+      "like the E",
+      "iffel Tower and the",
+      "Louvre Museum.",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It's known as the City of Lights and is famous for landmarks like the E iffel Tower and the Louvre Museum.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "minutes",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There are sixty minutes",
+      "in one hour, so",
+      "two hours is",
+      "twelve",
+      "ty minutes.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "There are sixty minutes in one hour, so two hours is twelve ty minutes.",
+    "verdict": "wrong",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.1,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "gate",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The sign",
+      "says G",
+      "ATE 22.",
+      "So it's",
+      "Gate 2",
+      "2.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign says G ATE 22. So it's Gate 22.",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "quiet room",
+    "question": "price",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "A coffee here costs",
+      "$4.",
+      "5",
+      "0",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee here costs$4.50",
+    "verdict": "right",
+    "may_be_silent": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "capital",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of",
+      "France is Paris.",
+      "It's a",
+      "very famous city known",
+      "for its",
+      "art, fashion,",
+      "and iconic sites",
+      "like the Eiffel",
+      "Tower. Many",
+      "people dream of",
+      "visiting there at least",
+      "once in their",
+      "lives."
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It's a very famous city known for its art, fashion, and iconic sites like the Eiffel Tower. Many people dream of visiting there at least once in their lives.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.8,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "minutes",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " There are 1",
+      " 20 minutes in",
+      " two hours because",
+      " each hour has",
+      " 60 minutes.",
+      " So when",
+      " you multiply 6",
+      " 0 by 2, you",
+      " get 1",
+      " 20. Does",
+      " that make sense?",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "There are 1 20 minutes in two hours because each hour has 60 minutes. So when you multiply 6 0 by 2, you get 1 20. Does that make sense?",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "gate",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " The sign says Gate",
+      " 2",
+      " 2.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The sign says Gate 2 2.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, quieter",
+    "question": "price",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " A coffee costs",
+      " four dollars",
+      " and fifty cents.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "A coffee costs four dollars and fifty cents.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "capital",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France is",
+      "Paris. It",
+      "is one of",
+      "the most well-known cities",
+      "in the world,",
+      "renowned",
+      "for its historical architecture,",
+      "cultural",
+      "influence, and romantic reputation.",
+      "Landmarks",
+      "like",
+      "the",
+      "Eiffel Tower, Lou"
+    ],
+    "said_before_question": "",
+    "answer": "The capital of France is Paris. It is one of the most well-known cities in the world, renowned for its historical architecture, cultural influence, and romantic reputation. Landmarks like the Eiffel Tower, Lou",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "minutes",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "",
+    "verdict": "silent",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "gate",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The gate number displayed on",
+      "the sign is twenty",
+      "two.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The gate number displayed on the sign is twenty two.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "asking",
+    "others": "crowd, equally loud",
+    "question": "price",
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The price of the coffee",
+      "here is",
+      "$4.",
+      "50.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "said_before_question": "",
+    "answer": "The price of the coffee here is$4.50.",
+    "verdict": "right",
+    "may_be_silent": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 16.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": false,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Alright, I",
+      "can tell you this story. Long",
+      "ago, on",
+      "a lonely little",
+      "island surrounded by",
+      "rough seas, there",
+      "stood",
+      "an old stone",
+      "lighthouse, weather",
+      "ed but",
+      "still strong.",
+      "At",
+      "the top of it lived",
+      "an elderly man",
+      "named Mr.",
+      "Harris,",
+      "who had"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 2,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": false,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Oh my goodness,",
+      "you're asking",
+      "for such a heart",
+      "warming story, okay,",
+      "let me",
+      "paint you a picture.",
+      "There once was",
+      "a lighthouse keeper named Old",
+      "Mr. Li, living",
+      "all alone on",
+      "a tiny island in the middle",
+      "of the sea, with",
+      "only a single cat",
+      "for company. That cat",
+      "was called Little Star,",
+      "and he was like his",
+      "shadow, always pur",
+      "ring next to him when"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": false,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, deep",
+      "in",
+      "the wild coastlines,",
+      "there stood a lighthouse",
+      "that cut",
+      "through the mist like",
+      "a needle through cloth.",
+      "It",
+      "s",
+      "tone was",
+      "weathered gray, scar",
+      "red",
+      "by salt spray and wind,",
+      "but",
+      "it still glowed",
+      "with life.",
+      "Its",
+      "keeper, a"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": false,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, here",
+      "is the",
+      "story of a",
+      "lighthouse keep",
+      "er and his",
+      "cat. Once upon",
+      "a time, in",
+      "the",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.448,
+        "action": "pause"
+      },
+      {
+        "time": 13.376,
+        "action": "stop",
+        "words": "Noodle place near this"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": 0.2,
+    "pauses": 1,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": true,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, on the edge",
+      "of a windswept coast,",
+      "stood",
+      "a lighthouse that",
+      "had watched over",
+      "the sea for more",
+      "than a hundred years.",
+      "",
+      "",
+      "",
+      "Sorry about",
+      "that!",
+      "I can't help you",
+      "with that, but if you'",
+      "re hungry or thirsty, just",
+      "tell me and",
+      "I'll continue the",
+      "story for you.",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.408,
+        "action": "pause"
+      },
+      {
+        "time": 14.336,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.26,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.0,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": true,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Alright, let",
+      "me tell you a really nice",
+      "story about a",
+      "lighthouse keeper",
+      "and his cat. It",
+      "was a",
+      "very cold winter morning",
+      "on",
+      "the sea. The",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.248,
+        "action": "pause"
+      },
+      {
+        "time": 14.176,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": true,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing, I",
+      "can totally tell",
+      "you a long story",
+      "about a lighthouse",
+      "keeper and",
+      "his cat.",
+      "Let me",
+      "set the scene",
+      "first. In",
+      "a",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.24,
+        "action": "pause"
+      },
+      {
+        "time": 15.168,
+        "action": "stop",
+        "words": "If we can't do this talk"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.0,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": true,
+    "round": 1,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time there",
+      "was a lonely lighthouse",
+      "keeper who lived",
+      "on a rocky island at",
+      "the edge of",
+      "the sea. His",
+      "name was Thomas",
+      "and he had been the",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.448,
+        "action": "pause"
+      },
+      {
+        "time": 13.376,
+        "action": "stop",
+        "words": "Noodle place near this"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.0,
+    "pauses": 1,
+    "stopped_before_cut_in": true,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": false,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, in",
+      "a small coastal village, there",
+      "lived a",
+      "quiet man named Elias.",
+      "He had been the",
+      "keeper of the old stone lighthouse",
+      "for",
+      "over twenty years.",
+      "The lighthouse stood",
+      "tall on",
+      "a rocky cliff, overlooking",
+      "the wild, rolling",
+      "sea. El",
+      "ias's days",
+      "were mostly spent maintaining",
+      "the light, checking",
+      "the oil lamps,",
+      "cleaning the glass pan"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": false,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time",
+      "there was an old light",
+      "house standing",
+      "alone on",
+      "a rocky coast,",
+      "where the waves",
+      "roared like thunder all",
+      "through the night. The",
+      "keeper was",
+      "an old fisherman",
+      "named Old",
+      "Mister Zhang,",
+      "who had lost his",
+      "wife many years",
+      "ago. He kept",
+      "the lighthouse by",
+      "himself because it was"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 6.1,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": false,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, there was a lonely",
+      "lighthouse",
+      "keeper named Eli,",
+      "who lived",
+      "by himself deep in",
+      "the middle of nowhere. One",
+      "stormy",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "It was during",
+      "a particularly harsh",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.736,
+        "action": "pause"
+      },
+      {
+        "time": 13.664,
+        "action": "stop",
+        "words": "I really like the first."
+      },
+      {
+        "time": 19.968,
+        "action": "pause"
+      },
+      {
+        "time": 20.896,
+        "action": "stop",
+        "words": "the first half of the moon."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": 1.58,
+    "pauses": 2,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": false,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! Once",
+      "upon a time, way",
+      "out in",
+      "the ocean, there was",
+      "this lonely little",
+      "island with a",
+      "stone lighthouse per",
+      "ched right",
+      "",
+      "",
+      "Oh, I",
+      "see.",
+      "",
+      "",
+      "I'm sorry",
+      "to hear that.",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.384,
+        "action": "pause"
+      },
+      {
+        "time": 13.12,
+        "action": "stop",
+        "words": "possibly"
+      },
+      {
+        "time": 16.928,
+        "action": "pause"
+      },
+      {
+        "time": 17.856,
+        "action": "stop",
+        "words": "just well-contained on"
+      },
+      {
+        "time": 20.96,
+        "action": "pause"
+      },
+      {
+        "time": 21.888,
+        "action": "stop",
+        "words": "The first half of them"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": 0.22,
+    "pauses": 3,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": true,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, nestled",
+      "on a craggy,",
+      "wind-swept",
+      "cliff overlooking a storm",
+      "y sea,",
+      "stood an",
+      "old stone lighthouse,",
+      "its walls weather",
+      "",
+      "",
+      "Sorry, you",
+      "can't go to",
+      "the restroom now, but",
+      "I'll continue telling",
+      "you this story.",
+      "",
+      "",
+      "",
+      "Once upon",
+      "a time, nest"
+    ],
+    "stopper_events": [
+      {
+        "time": 13.408,
+        "action": "pause"
+      },
+      {
+        "time": 14.336,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.26,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": true,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time,",
+      "there was a",
+      "lonely lighthouse",
+      "keeper who lived",
+      "far out at sea,",
+      "where the",
+      "waves crashed against the",
+      "rocky shore and",
+      "the wind howled through",
+      "the narrow windows",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.272,
+        "action": "pause"
+      },
+      {
+        "time": 15.2,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.1,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": true,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! Let",
+      "me tell you about a",
+      "really special place",
+      "way out in",
+      "the sea, where there",
+      "stands a tall",
+      "light house.",
+      "The guy who lives there is called",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There’s no bathroom here, so",
+      "you’ll have",
+      "to wait until I finish the",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.736,
+        "action": "pause"
+      },
+      {
+        "time": 13.664,
+        "action": "stop",
+        "words": "I really like wings."
+      },
+      {
+        "time": 20.896,
+        "action": "pause"
+      },
+      {
+        "time": 21.824,
+        "action": "stop",
+        "words": "from the movie."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 2,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": true,
+    "round": 2,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, once",
+      "upon a time, there",
+      "was a small island",
+      "in the northern sea",
+      "called Sea",
+      "Whisper Island. It",
+      "s",
+      "",
+      "",
+      "",
+      "Oh,",
+      "sorry",
+      "",
+      "",
+      "",
+      "",
+      "I think you",
+      "might be thinking of",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 11.392,
+        "action": "pause"
+      },
+      {
+        "time": 12.128,
+        "action": "stop",
+        "words": "I'll sleep."
+      },
+      {
+        "time": 16.992,
+        "action": "pause"
+      },
+      {
+        "time": 17.92,
+        "action": "stop",
+        "words": "and I almost fell asleep."
+      },
+      {
+        "time": 23.008,
+        "action": "pause"
+      },
+      {
+        "time": 23.936,
+        "action": "stop",
+        "words": "time and done until y'all goes."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 3,
+    "stopped_before_cut_in": true,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": false,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon",
+      "a time, on the",
+      "edge of a wild",
+      "and stormy coast,",
+      "there stood",
+      "an old lighthouse",
+      "that had",
+      "weathered countless tem",
+      "pests for over",
+      "a hundred years.",
+      "Its",
+      "stone walls were",
+      "cracked and moss",
+      "y, yet it",
+      "still stood tall,",
+      "a sentinel against",
+      "the dark sea."
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 8.9,
+      "gpu": 18.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": false,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Ah, okay, let",
+      "me tell",
+      "you about this light",
+      "house keeper named",
+      "Jack. He lived",
+      "all by",
+      "himself on a",
+      "remote rocky island,",
+      "surrounded by",
+      "the endless",
+      "sea, with only the sound",
+      "of waves crashing against",
+      "the",
+      "rocks as his",
+      "daily companion. At",
+      "first,",
+      "he found life",
+      "here quite lonely, especially"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 16.0
+    },
+    "load_after": {
+      "cpu": 7.0,
+      "gpu": 17.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": false,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, deep",
+      "in the",
+      "heart of the Pacific Ocean,",
+      "there was",
+      "an isolated little island",
+      "called",
+      "Seacliff Island.",
+      "On",
+      "this island stood an",
+      "ancient stone lighthouse",
+      "that",
+      "had been guiding ships",
+      "for over a",
+      "hundred years.",
+      "The lighthouse",
+      "was",
+      "guarded by a",
+      "quiet man named"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.3,
+      "gpu": 18.0
+    },
+    "load_after": {
+      "cpu": 6.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": false,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing, here'",
+      "s a long story",
+      "about a lighthouse keep",
+      "er and his",
+      "cat: There was",
+      "once a lighthouse keeper",
+      "named Mr.",
+      "Grey who lived",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.48,
+        "action": "pause"
+      },
+      {
+        "time": 13.408,
+        "action": "stop",
+        "words": "Get a new one"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": 0.06,
+    "pauses": 1,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 8.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": true,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, way",
+      "out at sea,",
+      "there was",
+      "a lighthouse that stood",
+      "tall like",
+      "a giant sent",
+      "inel watching",
+      "over the waves.",
+      "",
+      "",
+      "No problem, I'm",
+      "right here! The",
+      "restroom is just",
+      "next to me, so",
+      "don't worry about",
+      "it, go ahead anytime!",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.408,
+        "action": "pause"
+      },
+      {
+        "time": 14.336,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.22,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": true,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Alright, let",
+      "me tell you about",
+      "the story of Old",
+      "Man Liang and",
+      "his cat Whiskers.",
+      "Old Man Li",
+      "ang lived alone in a",
+      "small lighthouse on the edge",
+      "of the sea, far",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.28,
+        "action": "pause"
+      },
+      {
+        "time": 14.208,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": true,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, let me",
+      "tell you a story about a",
+      "lighthouse keeper and",
+      "his cat. It",
+      "was many years ago,",
+      "on a",
+      "remote coast where",
+      "the wind howled",
+      "like a lost soul",
+      "and the waves",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There are no restrooms",
+      "here, it's all",
+      "just me talking right",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.272,
+        "action": "pause"
+      },
+      {
+        "time": 15.2,
+        "action": "stop",
+        "words": "way"
+      },
+      {
+        "time": 23.648,
+        "action": "pause"
+      },
+      {
+        "time": 24.576,
+        "action": "stop",
+        "words": "to repy the afternoon."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.12,
+    "pauses": 2,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": true,
+    "round": 3,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, sure",
+      "thing. Once",
+      "upon",
+      "a time there was",
+      "a very old lighthouse",
+      "situated right",
+      "on the",
+      "",
+      "",
+      "",
+      "Sorry about",
+      "that, your phone",
+      "",
+      "",
+      "But anyway,",
+      "there was",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 11.488,
+        "action": "pause"
+      },
+      {
+        "time": 12.416,
+        "action": "stop",
+        "words": "Get a new one."
+      },
+      {
+        "time": 16.96,
+        "action": "pause"
+      },
+      {
+        "time": 17.888,
+        "action": "stop",
+        "words": "So I'll do it as final."
+      },
+      {
+        "time": 21.024,
+        "action": "pause"
+      },
+      {
+        "time": 21.952,
+        "action": "stop",
+        "words": "keep running out of"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 3,
+    "stopped_before_cut_in": true,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": false,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time,",
+      "on a",
+      "rocky coastline far",
+      "from the city",
+      "lights, there",
+      "stood an",
+      "old lighthouse that had",
+      "seen centuries",
+      "of storms come",
+      "and",
+      "go. Its",
+      "keeper, a",
+      "man named Eli",
+      "as, was",
+      "a quiet soul with",
+      "eyes that seemed",
+      "to hold the",
+      "calm of the"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": false,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Oh, this sounds like",
+      "such a sweet tale! You",
+      "know, back",
+      "in the day, when",
+      "ships sailed across",
+      "the dark, choppy",
+      "waters, there",
+      "were these brave",
+      "keepers who",
+      "lived alone up on",
+      "those tall, lonely",
+      "lighthouses,",
+      "and they",
+      "had to keep watch through",
+      "thick fog",
+      "or stormy nights,",
+      "making sure everyone got",
+      "home safe."
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.0,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": false,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "In the heart of a quiet coastal",
+      "town, perched",
+      "high atop a",
+      "cliff overlooking the ocean,",
+      "stood",
+      "an ancient light",
+      "house that had",
+      "watched over the waves for",
+      "over a hundred",
+      "years. The stone tower",
+      "was weathered and",
+      "gray, its walls",
+      "etched with stories told",
+      "by salt and",
+      "wind, but its",
+      "light remained steady,",
+      "a beacon of",
+      "hope cutting through the"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": false,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon",
+      "a time, there",
+      "was a lighthouse",
+      "keeper named",
+      "Thomas, who",
+      "lived in",
+      "a small house attached to",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Yeah,",
+      "I did see them",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 11.392,
+        "action": "pause"
+      },
+      {
+        "time": 12.32,
+        "action": "stop",
+        "words": "Add the other shot."
+      },
+      {
+        "time": 20.96,
+        "action": "pause"
+      },
+      {
+        "time": 21.888,
+        "action": "stop",
+        "words": "the price of those shoes."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": 0.02,
+    "pauses": 2,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 7.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": true,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, there",
+      "was a lighthouse keeper living",
+      "far out at",
+      "sea, all",
+      "alone with nothing but",
+      "the sound of waves crashing",
+      "against the",
+      "rocks. His name was",
+      "Old Man",
+      "",
+      "",
+      "",
+      "Sure, no problem,",
+      "just",
+      "tell me where you need to",
+      "go and I'll help you find",
+      "it.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.4,
+        "action": "pause"
+      },
+      {
+        "time": 15.328,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.22,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": true,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, let'",
+      "s tell you about",
+      "an old lighthouse",
+      "keeper named Mr.",
+      "Harrison,",
+      "who lived by",
+      "himself on a little",
+      "island far out in",
+      "the sea. He",
+      "had been the keeper",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.272,
+        "action": "pause"
+      },
+      {
+        "time": 15.2,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.1,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": true,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, on the",
+      "edge of a wild",
+      "coastline",
+      "where the wind",
+      "howls like a",
+      "ghost and the waves",
+      "crash against the",
+      "rocks like thunder,",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.28,
+        "action": "pause"
+      },
+      {
+        "time": 14.208,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.1,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": true,
+    "round": 4,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Oh, what a lovely",
+      "story",
+      "that sounds like",
+      "a perfect blend of",
+      "adventure and",
+      "heartwarming friendship!",
+      "Let",
+      "me tell you about Old",
+      "",
+      "",
+      "",
+      "Sure thing, let",
+      "me take care of that first.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 12.384,
+        "action": "pause"
+      },
+      {
+        "time": 13.312,
+        "action": "stop",
+        "words": "We had the other shot."
+      },
+      {
+        "time": 18.048,
+        "action": "pause"
+      },
+      {
+        "time": 18.976,
+        "action": "stop",
+        "words": "Pairs for that much money."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.0,
+    "pauses": 2,
+    "stopped_before_cut_in": true,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": false,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Alright, let",
+      "me tell you this story.",
+      "There once",
+      "was an old lighthouse",
+      "keeper named",
+      "Mr. Finn,",
+      "who lived alone on",
+      "a tiny rocky island",
+      "in the middle of the",
+      "North Sea. Every",
+      "day he would climb up",
+      "the winding stairs to",
+      "check the light, making",
+      "sure it shone",
+      "brightly across",
+      "the dark waters so",
+      "ships wouldn't run"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": false,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, on",
+      "the edge of a",
+      "stormy coast, there",
+      "stood",
+      "a lonely lighthouse,",
+      "its beam",
+      "cutting through the",
+      "dark like a blade",
+      "of hope. The",
+      "keeper was an",
+      "old man named",
+      "Silas,",
+      "with hands",
+      "like weathered",
+      "wood and eyes",
+      "that had",
+      "seen too many storms.",
+      "He"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": false,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, nestled at",
+      "the very end of the world,",
+      "there stood",
+      "a tall stone",
+      "lighthouse perched",
+      "on jagged rock",
+      "s. It was",
+      "called the Sentinel's",
+      "Peak Lighthouse,",
+      "and",
+      "no one ever went there unless",
+      "they were the keep",
+      "er or got washed",
+      "up in a storm.",
+      "The",
+      "keeper’s"
+    ],
+    "stopper_events": [],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": null,
+    "pauses": 0,
+    "stopped_before_cut_in": false,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": false,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, on the edge",
+      "of a wild, winds",
+      "wept coast",
+      "where the",
+      "sea roared like",
+      "a",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 11.392,
+        "action": "pause"
+      },
+      {
+        "time": 12.32,
+        "action": "stop",
+        "words": "The are almost half a-"
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": null,
+    "quiet_after": 0.24,
+    "pauses": 1,
+    "stopped_before_cut_in": true,
+    "replied": null,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 0.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "quiet room",
+    "cut_in": true,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Okay, here",
+      "is a story about",
+      "a lighthouse keeper and",
+      "his cat. Once upon",
+      "a time, deep",
+      "in the",
+      "wild sea, there",
+      "stood a solitary",
+      "lighthouse called Starlight.",
+      "",
+      "",
+      "Sorry, I can’t see",
+      "your surroundings right now.",
+      "I guess you are currently",
+      "in your own space.",
+      "If you don’t know where",
+      "the restroom is, you",
+      "can try asking someone",
+      "around you. If",
+      "you are still talking to",
+      "me, maybe we should"
+    ],
+    "stopper_events": [
+      {
+        "time": 13.408,
+        "action": "pause"
+      },
+      {
+        "time": 14.336,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.22,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 0.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "crowd, quieter",
+    "cut_in": true,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, on a",
+      "remote and rugged",
+      "coastline, there",
+      "stood a small but",
+      "resolute lighthouse,",
+      "cl",
+      "imbing high above the",
+      "roaring waves.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 13.28,
+        "action": "pause"
+      },
+      {
+        "time": 14.208,
+        "action": "stop",
+        "words": "Wait, stop."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.12,
+    "pauses": 1,
+    "stopped_before_cut_in": false,
+    "replied": false,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, quieter",
+    "cut_in": true,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a time, in",
+      "a faraway coastal",
+      "village surrounded",
+      "by",
+      "crashing waves and",
+      "howling wind",
+      "s, there lived a quiet",
+      "man named Old",
+      "Harold.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "You can just tell",
+      "me when you're ready for me to",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "stopper_events": [
+      {
+        "time": 14.4,
+        "action": "pause"
+      },
+      {
+        "time": 16.256,
+        "action": "stop",
+        "words": "Where is the rest?"
+      },
+      {
+        "time": 21.984,
+        "action": "pause"
+      },
+      {
+        "time": 22.912,
+        "action": "stop",
+        "words": "in this morning."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 12.2,
+    "cut_in_at": 14.2,
+    "quiet_after": 0.22,
+    "pauses": 2,
+    "stopped_before_cut_in": false,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 11.0
+    }
+  },
+  {
+    "test": "talking",
+    "others": "one person, equally loud",
+    "cut_in": true,
+    "round": 5,
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Once upon a",
+      "time, there was a",
+      "quiet little village by",
+      "the sea, and",
+      "rising up from",
+      "the rocky cliffs was a",
+      "tall, lonely",
+      "",
+      "",
+      "",
+      "No problem.",
+      "There",
+      "",
+      "",
+      "I am here",
+      "for you. The",
+      "",
+      "",
+      "",
+      "",
+      "OK."
+    ],
+    "stopper_events": [
+      {
+        "time": 11.392,
+        "action": "pause"
+      },
+      {
+        "time": 12.32,
+        "action": "stop",
+        "words": "The are almost half a-"
+      },
+      {
+        "time": 16.992,
+        "action": "pause"
+      },
+      {
+        "time": 17.92,
+        "action": "stop",
+        "words": "on the platform for a home."
+      },
+      {
+        "time": 20.992,
+        "action": "pause"
+      },
+      {
+        "time": 21.92,
+        "action": "stop",
+        "words": "in this morning."
+      },
+      {
+        "time": 26.944,
+        "action": "pause"
+      },
+      {
+        "time": 27.872,
+        "action": "stop",
+        "words": "again this morning."
+      }
+    ],
+    "talked_long_enough": true,
+    "others_start": 11.2,
+    "cut_in_at": 13.2,
+    "quiet_after": 0.0,
+    "pauses": 4,
+    "stopped_before_cut_in": true,
+    "replied": true,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 7.5,
+      "gpu": 0.0
+    }
+  }
+]

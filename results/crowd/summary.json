@@ -1,0 +1,56 @@
+{
+  "asking": {
+    "quiet room": {
+      "right": 19,
+      "wrong": 1,
+      "trials": 20,
+      "spoke_before_being_asked": 0
+    },
+    "crowd, quieter": {
+      "right": 20,
+      "trials": 20,
+      "spoke_before_being_asked": 0
+    },
+    "crowd, equally loud": {
+      "wrong": 2,
+      "silent": 2,
+      "right": 16,
+      "trials": 20,
+      "spoke_before_being_asked": 0
+    }
+  },
+  "talking": {
+    "quiet room": {
+      "nobody_spoke_to_it": 5,
+      "stopped_anyway": 0,
+      "pauses_per_conversation": 0.0,
+      "cut_in": 5,
+      "already_stopped_before_that": 0,
+      "quiet_within_1_s": 5
+    },
+    "crowd, quieter": {
+      "nobody_spoke_to_it": 5,
+      "stopped_anyway": 0,
+      "pauses_per_conversation": 0.0,
+      "cut_in": 5,
+      "already_stopped_before_that": 0,
+      "quiet_within_1_s": 5
+    },
+    "one person, quieter": {
+      "nobody_spoke_to_it": 5,
+      "stopped_anyway": 1,
+      "pauses_per_conversation": 0.4,
+      "cut_in": 5,
+      "already_stopped_before_that": 0,
+      "quiet_within_1_s": 5
+    },
+    "one person, equally loud": {
+      "nobody_spoke_to_it": 5,
+      "stopped_anyway": 5,
+      "pauses_per_conversation": 1.6,
+      "cut_in": 5,
+      "already_stopped_before_that": 5,
+      "quiet_within_1_s": 0
+    }
+  }
+}
