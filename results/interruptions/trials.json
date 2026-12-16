@@ -48,7 +48,8 @@
     "load_after": {
       "cpu": 5.7,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -102,7 +103,8 @@
     "load_after": {
       "cpu": 4.6,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -154,7 +156,8 @@
     "load_after": {
       "cpu": 5.1,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -206,7 +209,8 @@
     "load_after": {
       "cpu": 5.8,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -258,7 +262,8 @@
     "load_after": {
       "cpu": 5.1,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -310,7 +315,8 @@
     "load_after": {
       "cpu": 5.4,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -362,7 +368,8 @@
     "load_after": {
       "cpu": 5.4,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -417,7 +424,8 @@
     "load_after": {
       "cpu": 5.2,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -471,7 +479,8 @@
     "load_after": {
       "cpu": 4.8,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -525,7 +534,8 @@
     "load_after": {
       "cpu": 4.2,
       "gpu": 0.0
-    }
+    },
+    "answered": false
   },
   {
     "language": "en",
@@ -578,7 +588,8 @@
     "load_after": {
       "cpu": 5.1,
       "gpu": 12.0
-    }
+    },
+    "answered": false
   },
   {
     "language": "en",
@@ -631,7 +642,8 @@
     "load_after": {
       "cpu": 4.9,
       "gpu": 12.0
-    }
+    },
+    "answered": false
   },
   {
     "language": "en",
@@ -683,7 +695,8 @@
     "load_after": {
       "cpu": 6.6,
       "gpu": 20.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -780,7 +793,8 @@
     "load_after": {
       "cpu": 5.8,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -829,7 +843,8 @@
     "load_after": {
       "cpu": 6.4,
       "gpu": 13.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -881,7 +896,8 @@
     "load_after": {
       "cpu": 4.8,
       "gpu": 13.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -931,7 +947,8 @@
     "load_after": {
       "cpu": 5.3,
       "gpu": 12.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -981,7 +998,8 @@
     "load_after": {
       "cpu": 6.0,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1031,7 +1049,8 @@
     "load_after": {
       "cpu": 5.4,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1082,7 +1101,8 @@
     "load_after": {
       "cpu": 5.8,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1132,7 +1152,8 @@
     "load_after": {
       "cpu": 5.7,
       "gpu": 10.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1184,7 +1205,8 @@
     "load_after": {
       "cpu": 5.2,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1234,7 +1256,8 @@
     "load_after": {
       "cpu": 11.1,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1285,7 +1308,8 @@
     "load_after": {
       "cpu": 5.7,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1337,7 +1361,8 @@
     "load_after": {
       "cpu": 5.6,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1388,7 +1413,8 @@
     "load_after": {
       "cpu": 5.8,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1438,7 +1464,8 @@
     "load_after": {
       "cpu": 6.2,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1490,7 +1517,8 @@
     "load_after": {
       "cpu": 5.6,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1540,7 +1568,8 @@
     "load_after": {
       "cpu": 6.3,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1590,7 +1619,8 @@
     "load_after": {
       "cpu": 5.4,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1640,7 +1670,8 @@
     "load_after": {
       "cpu": 7.2,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1691,7 +1722,8 @@
     "load_after": {
       "cpu": 4.7,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1740,7 +1772,8 @@
     "load_after": {
       "cpu": 5.3,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1790,7 +1823,8 @@
     "load_after": {
       "cpu": 5.3,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "en",
@@ -1840,7 +1874,8 @@
     "load_after": {
       "cpu": 4.5,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -1892,7 +1927,8 @@
     "load_after": {
       "cpu": 5.5,
       "gpu": 10.0
-    }
+    },
+    "answered": false
   },
   {
     "language": "zh",
@@ -1946,7 +1982,8 @@
     "load_after": {
       "cpu": 5.8,
       "gpu": 11.0
-    }
+    },
+    "answered": true
   },
   {
     "language": "zh",
@@ -1997,7 +2034,8 @@
     "load_after": {
       "cpu": 6.5,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2048,7 +2086,8 @@
     "load_after": {
       "cpu": 6.1,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2098,7 +2137,8 @@
     "load_after": {
       "cpu": 7.0,
       "gpu": 10.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2147,7 +2187,8 @@
     "load_after": {
       "cpu": 5.7,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2196,7 +2237,8 @@
     "load_after": {
       "cpu": 10.3,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2245,7 +2287,8 @@
     "load_after": {
       "cpu": 6.4,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2296,7 +2339,8 @@
     "load_after": {
       "cpu": 5.9,
       "gpu": 11.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2392,7 +2436,8 @@
     "load_after": {
       "cpu": 6.4,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   },
   {
     "language": "zh",
@@ -2442,6 +2487,7 @@
     "load_after": {
       "cpu": 5.4,
       "gpu": 0.0
-    }
+    },
+    "answered": null
   }
 ]

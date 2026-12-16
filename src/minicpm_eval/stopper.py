@@ -30,7 +30,7 @@ CARRY_ON = re.compile(
     r"i see|got it|cool|nice|wow|great|good|really|alright|all right)\b\W*)*$",
     re.IGNORECASE,
 )
-CARRY_ON_CHINESE = re.compile(r"^[\s阿嗯啊哦噢喔唔呃哈对是的好行知道了，。、！？,.!?]*$")
+CARRY_ON_CHINESE = re.compile(r"^[\s阿嗯啊哦噢喔唔呃哈对對是的好行知道了解原来來如此这這样樣，。、！？,.!?]*$")
 
 
 def means_carry_on(words: str) -> bool:

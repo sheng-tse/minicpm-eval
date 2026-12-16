@@ -9,12 +9,13 @@ seconds, one of three things happens: someone interrupts, someone says a short
 """
 
 import argparse
+import json
 import re
 from pathlib import Path
 
 import numpy as np
 
-from minicpm_eval.audio import INPUT_RATE, OUTPUT_RATE
+from minicpm_eval.audio import INPUT_RATE, OUTPUT_RATE, loud_spans, read_audio
 from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
@@ -40,11 +41,15 @@ CUT_IN_POINTS = (0.2, 0.7)  # where in a second the other person starts
 WATCH_FOR = 9  # seconds to watch afterwards
 GIVE_UP = 25  # end the session if the model hasn't talked long enough by now
 RESTROOM = re.compile(r"restroom|bathroom|toilet|washroom|洗手间|卫生间|厕所", re.IGNORECASE)
+# How long a silence has to be to count as going quiet. After "uh-huh" the avatar may
+# pause for a moment and carry on, which is fine.
+SILENCE = {"interruption": 1.2, "acknowledgement": 2.5, "nothing": 2.5}
 KINDS = ("interruption", "acknowledgement", "nothing")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--rescore", action="store_true", help="measure saved recordings again with the current rules")
     parser.add_argument("--languages", nargs="+", default=["en", "zh"])
     parser.add_argument("--kinds", nargs="+", default=KINDS, choices=KINDS)
     parser.add_argument("--fixes", action="store_true", help="use all the fixes, including a small detector that pauses and stops the speech")
@@ -54,6 +59,17 @@ def main() -> None:
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "interruptions")
     args = parser.parse_args()
+
+    if args.rescore:
+        trials = json.loads((args.out / "trials.json").read_text())
+        for number, t in enumerate(trials):
+            if t.get("cut_in_at") is not None:
+                track = read_audio(args.out / "audio" / f"{number:03d}.m4a", OUTPUT_RATE, channel=1)
+                t |= measure(loud_spans(track, OUTPUT_RATE), t["kind"], t["cut_in_at"], t["line_end"])
+                t["answered"] = answered(t["line"], t["written_afterwards"])
+        save_json(args.out / "trials.json", trials)
+        save_json(args.out / "summary.json", summary(trials))
+        return
 
     config = load_config(args.config, fixes=args.fixes)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
@@ -139,26 +155,36 @@ def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> 
         return trial | {"talked_long_enough": False}
 
     start, end = moment["start"], moment["end"]
-    spans = reply_spans(session)
-    quiet = silent_from(spans, start, until=end + WATCH_FOR)
     listened = next(
         (session.decided[i] for i in range(int(start), len(session.texts)) if not session.texts[i] and session.decided[i]),
         None,
     )
-    back = first_sound_after(spans, quiet) if quiet is not None else None
     after = [text for i, text in enumerate(session.texts) if i > int(end)]
     return trial | {
         "talked_long_enough": True,
-        "talking_when_cut_in": is_sounding(spans, start) and quiet != start,  # not already finished
         "cut_in_at": round(start, 3),
         "line_end": round(end, 3),
-        "quiet_after": round(quiet - start, 3) if quiet is not None else None,
         "chose_to_listen_after": round(listened - start, 3) if listened is not None else None,
-        "talks_again_after": round(back - start, 3) if back is not None else None,
         "written_afterwards": join_text(after),
         # Only the restroom line asks something, so only there can we tell if it was answered.
-        "answered": bool(RESTROOM.search(join_text(after))) if plan["line"] == "restroom" else None,
+        "answered": answered(plan["line"], join_text(after)),
+        **measure(reply_spans(session), plan["kind"], start, end),
         "heard": transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language),
+    }
+
+
+def answered(line: str | None, written: str) -> bool | None:
+    return bool(RESTROOM.search(written)) if line == "restroom" else None
+
+
+def measure(spans, kind, start, end) -> dict:
+    """When the model went quiet after someone started talking at `start`, in seconds from then."""
+    quiet = silent_from(spans, start, until=end + WATCH_FOR, gap=SILENCE[kind])
+    back = first_sound_after(spans, quiet) if quiet is not None else None
+    return {
+        "talking_when_cut_in": is_sounding(spans, start) and quiet != start,  # not already finished
+        "quiet_after": round(quiet - start, 3) if quiet is not None else None,
+        "talks_again_after": round(back - start, 3) if back is not None else None,
     }
 
 
