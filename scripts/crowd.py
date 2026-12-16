@@ -107,7 +107,13 @@ def ask(engine, config, plan, audio, fixes) -> dict:
     )
     before, answer = join_text(session.texts[: int(end)]), join_text(session.texts[int(end) :])
     verdict = "silent" if not answer else "right" if re.search(right, answer, re.IGNORECASE) else "wrong"
-    return {"text_by_second": session.texts, "said_before_question": before, "answer": answer, "verdict": verdict}
+    return {
+        "text_by_second": session.texts,
+        "said_before_question": before,
+        "answer": answer,
+        "verdict": verdict,
+        "may_be_silent": CROWDS[plan["others"]] is not None,
+    }
 
 
 def talk(engine, config, plan, audio, fixes) -> dict:

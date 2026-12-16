@@ -47,6 +47,11 @@ class ResultsLookWrong(SystemExit):
 
 
 def said_nothing(trial: dict) -> bool:
+    """Whether the model said nothing, unless the trial says that this can happen, for example in loud noise."""
+    return is_silent(trial) and not trial.get("may_be_silent")
+
+
+def is_silent(trial: dict) -> bool:
     return "text_by_second" in trial and not any(trial["text_by_second"])
 
 
@@ -56,6 +61,8 @@ def find_problem(trials: list[dict], usable: Callable[[dict], bool] = lambda t: 
         return "the model said nothing, even after trying again"
     recent = trials[-8:]
     if len(recent) == 8:
+        if all(is_silent(t) for t in recent):
+            return "the model said nothing in the last 8 trials"
         if sum("error" in t for t in recent) >= 3:
             return "3 of the last 8 trials failed"
         if sum(t.get("undisturbed") is False for t in recent) >= 3:

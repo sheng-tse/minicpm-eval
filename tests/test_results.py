@@ -113,3 +113,10 @@ def test_redo_repeats_only_disturbed_trials(tmp_path):
     trials = run_trials([{"a": i} for i in range(3)], run, tmp_path, FakeEngine(), redo_disturbed=True)
     assert calls == [1]
     assert all(t["undisturbed"] for t in trials) and [t["a"] for t in trials] == [0, 1, 2]
+
+
+def test_silence_can_be_a_result():
+    silent = {"text_by_second": ["", ""], "may_be_silent": True}
+    assert find_problem([SPOKE, silent]) is None
+    assert find_problem([SPOKE, silent | {"may_be_silent": False}])
+    assert find_problem([silent] * 8)
