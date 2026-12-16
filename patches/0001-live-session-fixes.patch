@@ -162,7 +162,7 @@ index 6c34a53..d9242f2 100644
 +// loudness over the conversation. Forgets everything heard before. Pass false to turn it off.
 +void audition_live_hearing(struct audition_ctx * ctx, bool on);
 diff --git a/tools/omni/omni.cpp b/tools/omni/omni.cpp
-index 76d0655..4bb4d27 100644
+index 76d0655..b32699c 100644
 --- a/tools/omni/omni.cpp
 +++ b/tools/omni/omni.cpp
 @@ -1322,6 +1322,26 @@ static const char * llama_loop(struct omni_context * ctx_omni, common_params *pa
@@ -230,7 +230,7 @@ index 76d0655..4bb4d27 100644
      print_with_timestamp("TTS Local: mode=%s, max_audio_tokens=%d\n", 
                           ctx_omni->duplex_mode ? "duplex" : "simplex", max_audio_tokens);
      
-@@ -9883,7 +9916,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+@@ -9883,7 +9916,30 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
      // ---- force_listen：会话开局强制 LISTEN N 次 ----
      if (ctx_omni->force_listen_used < ctx_omni->force_listen_count) {
          ctx_omni->force_listen_used++;
@@ -243,11 +243,26 @@ index 76d0655..4bb4d27 100644
 +        if (cut_off) {
 +            std::vector<llama_token> tokens = {ctx_omni->special_token_turn_eos, ctx_omni->special_token_chunk_eos};
 +            eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
++            // The voice part still holds the last words of that reply. Let it finish them now,
++            // while nobody is listening, or it says them at the start of the next reply.
++            if (ctx_omni->use_tts && ctx_omni->tts_thread_info) {
++                LLMOut * rest = new LLMOut();
++                rest->n_past         = ctx_omni->n_past;
++                rest->llm_finish     = true;
++                rest->debug_dir      = debug_dir;
++                rest->n_embd         = llama_n_embd(llama_get_model(ctx_omni->ctx_llama));
++                rest->is_end_of_turn = true;
++                {
++                    std::lock_guard<std::mutex> lock(ctx_omni->tts_thread_info->mtx);
++                    ctx_omni->tts_thread_info->queue.push(rest);
++                }
++                ctx_omni->tts_thread_info->cv.notify_all();
++            }
 +        } else if (ctx_omni->special_token_listen >= 0) {
              common_sampler_accept(ctx_omni->ctx_sampler, ctx_omni->special_token_listen, true);
              std::vector<llama_token> tokens = {ctx_omni->special_token_listen};
              eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
-@@ -10018,7 +10059,7 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+@@ -10018,7 +10074,7 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
          }
  
          // duplex chunk 末尾写入 </unit>
@@ -256,7 +271,7 @@ index 76d0655..4bb4d27 100644
              std::vector<llama_token> t = {ctx_omni->special_token_unit_end};
              eval_tokens(ctx_omni, params, t, params->n_batch, &ctx_omni->n_past);
          }
-@@ -10444,7 +10485,16 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+@@ -10444,7 +10500,16 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
              } else {
              }
              
@@ -273,7 +288,7 @@ index 76d0655..4bb4d27 100644
              eval_string(ctx_omni, ctx_omni->params, assistant_prompt.c_str(), ctx_omni->params->n_batch, &ctx_omni->n_past, false);
          } else {
              const bool has_ref_audio_slot =
-@@ -10495,7 +10545,7 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+@@ -10495,7 +10560,7 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
          print_with_timestamp("🔒 n_keep 设置为 %d (system prompt tokens)，这部分永远不会被滑动窗口删除\n", ctx_omni->n_keep);
          // 双工模式：assistant_prompt 不含 <|im_start|>user\n，需要 eval_prefix 补充
          // 非双工模式：assistant_prompt 末尾已含 <|im_start|>user\n，无需重复添加

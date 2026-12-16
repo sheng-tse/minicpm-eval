@@ -17,9 +17,10 @@ import numpy as np
 
 from minicpm_eval.audio import INPUT_RATE, OUTPUT_RATE, loud_spans, read_audio
 from minicpm_eval.clip import to_jpeg
+from minicpm_eval.compare import split_words
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
-from minicpm_eval.live import join_text, playback, run_live
+from minicpm_eval.live import join_text, listener_track, playback, run_live
 from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.stopper import quick_stopper
 from minicpm_eval.results import run_trials, sample, save_conversation, save_json
@@ -186,7 +187,26 @@ def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> 
         "replied": replied(session.texts, start),
         **measure(reply_spans(session), plan["kind"], start, end, paused=bool(stopper and stopper.events)),
         "heard": transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language),
+        "old_words_first": old_words_first(session, start, config["transcriber"]["model"], language),
     }
+
+
+def old_words_first(session, start: float, model: str, language: str) -> bool | None:
+    """Whether the new reply begins with words left over from the old one. None if there is no new reply."""
+    if not replied(session.texts, start):
+        return None
+    track = listener_track(session)
+    later = first_sound_after(loud_spans(track, OUTPUT_RATE), start + 1)
+    if later is None:
+        return None
+    heard = transcribe(track[int(max(0, later - 0.2) * OUTPUT_RATE) :], OUTPUT_RATE, model, language)
+    return not starts_like(heard, join_text(session.texts[int(start) + 2 :]))
+
+
+def starts_like(heard: str, written: str) -> bool:
+    """Whether the first words heard are the first words written, allowing for one misheard word."""
+    first, wanted = split_words(heard)[:4], split_words(written)[:12]
+    return sum(word in wanted for word in first) >= max(1, len(first) - 1)
 
 
 def went_back(texts: list[str], start: float) -> bool:
@@ -247,6 +267,7 @@ def summary(trials: list[dict]) -> dict:
                     ),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),
                     "replied": sum(t.get("replied", False) for t in valid),
+                "started_with_old_words": sum(bool(t.get("old_words_first")) for t in valid),
                     "replied_to_restroom_line": f"{sum(t.get('replied', False) for t in asked)} of {len(asked)}",
                     "answered": f"{sum(t['answered'] for t in asked)} of {len(asked)}",
                     "quiet_after": summarize([t["quiet_after"] for t in stopped]),

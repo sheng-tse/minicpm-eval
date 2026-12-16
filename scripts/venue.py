@@ -16,7 +16,7 @@ from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
-from minicpm_eval.results import run_trials, sample, save_json
+from minicpm_eval.results import run_trials, sample, save_conversation, save_json
 from minicpm_eval.timing import SPEECH, Microphone, load_speech
 
 FACTS = (
@@ -48,6 +48,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--fixes", action="store_true", help="use the engine fixes")
     parser.add_argument("--repeat", type=int, default=15)
+    parser.add_argument("--record", action="store_true", help="talk at real speed and save the sound")
     parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
     parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -77,9 +78,11 @@ def main() -> None:
         end = microphone.say(load_speech(kind, "en", line, folder), at=3.0 + 0.1 * (plan["round"] % 10))
         session = run_live(
             lambda i, _: (microphone.second(i), image) if i < end + ANSWER_TIME else None,
-            engine, Path(config["engine"]["voice"]), config["session"], finish=0.2,
-            instructions=FACTS if plan["facts"] else "", realtime=False,
+            engine, Path(config["engine"]["voice"]), config["session"], finish=1.5 if args.record else 0.2,
+            instructions=FACTS if plan["facts"] else "", realtime=args.record,
         )
+        if args.record:
+            save_conversation(args.out / "audio" / f"{number:03d}.m4a", session)
         answer = join_text(session.texts[int(end) :])
         return {"text_by_second": session.texts, "answer": answer, "verdict": judge(answer, plan["question"])}
 

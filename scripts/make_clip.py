@@ -75,7 +75,8 @@ def spoken_words(samples: np.ndarray, model: str) -> list[tuple[float, float, st
         path = Path(tmp) / "side.wav"
         write_wav(path, samples, INPUT_RATE)
         result = mlx_whisper.transcribe(
-            str(path), path_or_hf_repo=model, language="en", word_timestamps=True, condition_on_previous_text=False
+            str(path), path_or_hf_repo=model, language="en", word_timestamps=True, condition_on_previous_text=False,
+            initial_prompt="Hello! This is a conversation. It has full sentences, with capital letters and punctuation.",
         )
     heard = loud_spans(samples, INPUT_RATE)
     words = [(w["start"], w["end"], w["word"]) for s in result["segments"] for w in s["words"]]
@@ -126,11 +127,28 @@ def draw_moment(still, now, spans, words, length) -> Image.Image:
         draw.rounded_rectangle([540, top + 4, 552, top + 30], 4, fill=color if talking else HAIR)
         draw.text((566, top), name, font=font(24, bold=True), fill=INK)
         draw.text((660, top + 3), "talking" if talking else "quiet", font=font(20), fill=SOFT)
-        said = "".join(w for start, _, w in words[lane] if start <= now).strip()
+        said = latest(words[lane], spans[lane], now)
         for i, line in enumerate(wrap(draw, said, font(26), 640)[-4:]):
             draw.text((566, top + 40 + 34 * i), line, font=font(26), fill=INK)
         top += 200
     return image
+
+
+def latest(words: list[tuple[float, float, str]], spans: list[tuple[float, float]], now: float, pause: float = 1.2) -> str:
+    """What has been said since the last longer pause, so a new reply starts on an empty line."""
+    turns: list[list[float]] = []
+    for start, end in spans:
+        if turns and start - turns[-1][1] <= pause:
+            turns[-1][1] = end
+        else:
+            turns.append([start, end])
+    current = max((i for i, (start, _) in enumerate(turns) if start <= now), default=None)
+    if current is None:
+        return ""
+    # The times of single words are only roughly right, so go by the closest stretch of sound.
+    distance = lambda turn, t: max(turn[0] - t, 0, t - turn[1])
+    turn_of = lambda word: min(range(len(turns)), key=lambda i: distance(turns[i], word[1]))
+    return "".join(word[2] for word in words if word[0] <= now and turn_of(word) == current).strip()
 
 
 def wrap(draw, text: str, face, width: int) -> list[str]:
