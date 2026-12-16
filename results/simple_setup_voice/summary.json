@@ -1,0 +1,46 @@
+{
+  "trials": 30,
+  "counted": 30,
+  "delay_to_first_word": {
+    "count": 30,
+    "median": 2.44,
+    "p10": 2.4,
+    "p90": 2.84,
+    "min": 2.39,
+    "max": 2.95
+  },
+  "parts": {
+    "waiting_until_they_have_finished": {
+      "count": 30,
+      "median": 0.59,
+      "p10": 0.56,
+      "p90": 0.61,
+      "min": 0.56,
+      "max": 0.61
+    },
+    "writing_down_the_words": {
+      "count": 30,
+      "median": 0.31,
+      "p10": 0.3,
+      "p90": 0.32,
+      "min": 0.29,
+      "max": 0.32
+    },
+    "writing_the_first_sentence": {
+      "count": 30,
+      "median": 0.71,
+      "p10": 0.68,
+      "p90": 1.0,
+      "min": 0.67,
+      "max": 1.08
+    },
+    "making_the_voice": {
+      "count": 30,
+      "median": 0.87,
+      "p10": 0.78,
+      "p90": 0.94,
+      "min": 0.78,
+      "max": 0.97
+    }
+  }
+}

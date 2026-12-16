@@ -1,0 +1,1252 @@
+[
+  {
+    "question": "airport",
+    "round": 1,
+    "heard_question": "How do I get from downtown to the airport?",
+    "written": "Take the airport shuttle or use a ride-sharing app from downtown to the airport.",
+    "first_sentence": "Take the airport shuttle or use a ride-sharing app from downtown to the airport.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.644,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.804,
+      "making_the_voice": 0.918
+    },
+    "delay_to_first_word": 2.672,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "capital",
+    "round": 1,
+    "heard_question": "What is the capital of France?",
+    "written": "The capital of France is Paris.",
+    "first_sentence": "The capital of France is Paris.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.608,
+      "writing_down_the_words": 0.302,
+      "writing_the_first_sentence": 0.689,
+      "making_the_voice": 0.874
+    },
+    "delay_to_first_word": 2.473,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "question": "coffee",
+    "round": 1,
+    "heard_question": "Hi there, can you help me find a coffee shop?",
+    "written": "Of course! Do you have a specific location or area in mind?",
+    "first_sentence": "Of course!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.636,
+      "writing_down_the_words": 0.311,
+      "writing_the_first_sentence": 0.699,
+      "making_the_voice": 0.813
+    },
+    "delay_to_first_word": 2.46,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 7.6,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 1,
+    "heard_question": "Can you recommend a good gift for a 10-year-old?",
+    "written": "Sure! A good gift for a 10-year-old could be a science kit, a fun board game, or a book series they enjoy—something that sparks curiosity and creativity.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.656,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.701,
+      "making_the_voice": 0.804
+    },
+    "delay_to_first_word": 2.471,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "latte",
+    "round": 1,
+    "heard_question": "What is the difference between a latte and a cappuccino?",
+    "written": "A latte has more steamed milk and less foam than a cappuccino, which typically features equal parts espresso, steamed milk, and foam with a dusting of cocoa powder on top.",
+    "first_sentence": "A latte has more steamed milk and less foam than a cappuccino, which typically features equal parts espresso, steamed milk, and foam with a dusting of cocoa powder on top.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.64,
+      "writing_down_the_words": 0.313,
+      "writing_the_first_sentence": 1.287,
+      "making_the_voice": 0.98
+    },
+    "delay_to_first_word": 3.22,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "minutes",
+    "round": 1,
+    "heard_question": "How many minutes are there in two hours?",
+    "written": "There are 120 minutes in two hours.",
+    "first_sentence": "There are 120 minutes in two hours.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.744,
+      "making_the_voice": 0.867
+    },
+    "delay_to_first_word": 2.569,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "question": "penguin",
+    "round": 1,
+    "heard_question": "Can you tell me a fun fact about penguins?",
+    "written": "Sure! Emperor penguins are the only penguin species that breed during the Antarctic winter. They huddle together to keep warm while their eggs incubate under one parent's feet covered by feathered skin patches called brood pouches.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.679,
+      "making_the_voice": 0.775
+    },
+    "delay_to_first_word": 2.412,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "rain",
+    "round": 1,
+    "heard_question": "What should I wear if it is raining outside?",
+    "written": "Wear a raincoat or waterproof jacket along with water-resistant shoes to stay dry.",
+    "first_sentence": "Wear a raincoat or waterproof jacket along with water-resistant shoes to stay dry.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.628,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.86,
+      "making_the_voice": 0.922
+    },
+    "delay_to_first_word": 2.72,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 1,
+    "heard_question": "Where is the nearest restroom?",
+    "written": "The nearest restroom is located just down the hallway to your left.",
+    "first_sentence": "The nearest restroom is located just down the hallway to your left.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.624,
+      "writing_down_the_words": 0.298,
+      "writing_the_first_sentence": 0.743,
+      "making_the_voice": 0.89
+    },
+    "delay_to_first_word": 2.555,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "weekend",
+    "round": 1,
+    "heard_question": "What is a fun thing to do on the weekend?",
+    "written": "Going for a hike or trying out a new restaurant can be really fun weekend activities!",
+    "first_sentence": "Going for a hike or trying out a new restaurant can be really fun weekend activities!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.307,
+      "writing_the_first_sentence": 0.807,
+      "making_the_voice": 0.918
+    },
+    "delay_to_first_word": 2.643,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "airport",
+    "round": 2,
+    "heard_question": "How do I get from downtown to the airport?",
+    "written": "You can take a taxi, rideshare, or public transit like a bus or train depending on where exactly \"downtown\" is relative to your city’s airport. Check local options for best routes.",
+    "first_sentence": "You can take a taxi, rideshare, or public transit like a bus or train depending on where exactly \"downtown\" is relative to your city’s airport.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.644,
+      "writing_down_the_words": 0.302,
+      "writing_the_first_sentence": 1.162,
+      "making_the_voice": 0.937
+    },
+    "delay_to_first_word": 3.045,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "capital",
+    "round": 2,
+    "heard_question": "What is the capital of France?",
+    "written": "The capital of France is Paris.",
+    "first_sentence": "The capital of France is Paris.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.608,
+      "writing_down_the_words": 0.303,
+      "writing_the_first_sentence": 0.668,
+      "making_the_voice": 0.864
+    },
+    "delay_to_first_word": 2.443,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "coffee",
+    "round": 2,
+    "heard_question": "Hi there, can you help me find a coffee shop?",
+    "written": "Of course! Where are you looking? I can help you find one nearby.",
+    "first_sentence": "Of course!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.636,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.708,
+      "making_the_voice": 0.809
+    },
+    "delay_to_first_word": 2.463,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 2,
+    "heard_question": "Can you recommend a good gift for a 10-year-old?",
+    "written": "Sure! Consider a STEM toy like a coding robot or a science experiment kit—it encourages learning and hands-on fun. If they love art, a sketchbook with colored pencils might spark creativity too!",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.656,
+      "writing_down_the_words": 0.315,
+      "writing_the_first_sentence": 0.679,
+      "making_the_voice": 0.787
+    },
+    "delay_to_first_word": 2.438,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 11.0,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 0.0
+    }
+  },
+  {
+    "question": "latte",
+    "round": 2,
+    "heard_question": "What is the difference between a latte and a cappuccino?",
+    "written": "A latte has more steamed milk and less foam than a cappuccino, which traditionally consists of equal parts espresso, steamed milk, and foam.",
+    "first_sentence": "A latte has more steamed milk and less foam than a cappuccino, which traditionally consists of equal parts espresso, steamed milk, and foam.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.64,
+      "writing_down_the_words": 0.318,
+      "writing_the_first_sentence": 1.12,
+      "making_the_voice": 0.948
+    },
+    "delay_to_first_word": 3.027,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 3.8,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "minutes",
+    "round": 2,
+    "heard_question": "How many minutes are there in two hours?",
+    "written": "There are 120 minutes in two hours.",
+    "first_sentence": "There are 120 minutes in two hours.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.298,
+      "writing_the_first_sentence": 0.736,
+      "making_the_voice": 0.883
+    },
+    "delay_to_first_word": 2.565,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "penguin",
+    "round": 2,
+    "heard_question": "Can you tell me a fun fact about penguins?",
+    "written": "Sure! Emperor penguins are the only birds that don't fly but instead waddle around because they evolved flightlessness as an adaptation to life at sea ice level.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.704,
+      "making_the_voice": 0.793
+    },
+    "delay_to_first_word": 2.454,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 8.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "rain",
+    "round": 2,
+    "heard_question": "What should I wear if it is raining outside?",
+    "written": "If it is raining outside, wear a waterproof jacket and comfortable waterproof shoes to stay dry.",
+    "first_sentence": "If it is raining outside, wear a waterproof jacket and comfortable waterproof shoes to stay dry.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.628,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.822,
+      "making_the_voice": 0.93
+    },
+    "delay_to_first_word": 2.69,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 2,
+    "heard_question": "Where is the nearest restroom?",
+    "written": "The nearest restroom is likely marked with a sign or symbol near this entrance. Please look for a restroom icon or follow directional signs if available.",
+    "first_sentence": "The nearest restroom is likely marked with a sign or symbol near this entrance.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.624,
+      "writing_down_the_words": 0.296,
+      "writing_the_first_sentence": 0.838,
+      "making_the_voice": 0.903
+    },
+    "delay_to_first_word": 2.661,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "weekend",
+    "round": 2,
+    "heard_question": "What is a fun thing to do on the weekend?",
+    "written": "Go hiking or try a new hobby like painting or cooking!",
+    "first_sentence": "Go hiking or try a new hobby like painting or cooking!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.762,
+      "making_the_voice": 0.873
+    },
+    "delay_to_first_word": 2.553,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "airport",
+    "round": 3,
+    "heard_question": "How do I get from downtown to the airport?",
+    "written": "You can take a taxi, rideshare, or public transit directly from downtown to the airport.",
+    "first_sentence": "You can take a taxi, rideshare, or public transit directly from downtown to the airport.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.644,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.892,
+      "making_the_voice": 0.932
+    },
+    "delay_to_first_word": 2.777,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "capital",
+    "round": 3,
+    "heard_question": "What is the capital of France?",
+    "written": "The capital of France is Paris.",
+    "first_sentence": "The capital of France is Paris.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.608,
+      "writing_down_the_words": 0.3,
+      "writing_the_first_sentence": 0.663,
+      "making_the_voice": 0.867
+    },
+    "delay_to_first_word": 2.438,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "coffee",
+    "round": 3,
+    "heard_question": "Hi there, can you help me find a coffee shop?",
+    "written": "Of course! Where are you looking? I can help you find one nearby.",
+    "first_sentence": "Of course!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.636,
+      "writing_down_the_words": 0.314,
+      "writing_the_first_sentence": 0.68,
+      "making_the_voice": 0.79
+    },
+    "delay_to_first_word": 2.419,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 3,
+    "heard_question": "Can you recommend a good gift for a 10-year-old?",
+    "written": "Sure! A thoughtful gift for a 10-year-old could be a science kit, a creative arts set, or a cool gadget like a handheld video game console—they often enjoy things that let them explore and have fun.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.656,
+      "writing_down_the_words": 0.316,
+      "writing_the_first_sentence": 0.706,
+      "making_the_voice": 0.785
+    },
+    "delay_to_first_word": 2.463,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "latte",
+    "round": 3,
+    "heard_question": "What is the difference between a latte and a cappuccino?",
+    "written": "A latte has more steamed milk and a thinner layer of foam compared to a cappuccino, which has equal parts espresso, steamed milk, and thick foam.",
+    "first_sentence": "A latte has more steamed milk and a thinner layer of foam compared to a cappuccino, which has equal parts espresso, steamed milk, and thick foam.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.64,
+      "writing_down_the_words": 0.313,
+      "writing_the_first_sentence": 1.12,
+      "making_the_voice": 0.946
+    },
+    "delay_to_first_word": 3.019,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "minutes",
+    "round": 3,
+    "heard_question": "How many minutes are there in two hours?",
+    "written": "There are 120 minutes in two hours.",
+    "first_sentence": "There are 120 minutes in two hours.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.749,
+      "making_the_voice": 0.863
+    },
+    "delay_to_first_word": 2.566,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.0,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "penguin",
+    "round": 3,
+    "heard_question": "Can you tell me a fun fact about penguins?",
+    "written": "Sure! Emperor penguins are the only penguins that live in Antarctica year-round.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.679,
+      "making_the_voice": 0.777
+    },
+    "delay_to_first_word": 2.41,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "rain",
+    "round": 3,
+    "heard_question": "What should I wear if it is raining outside?",
+    "written": "You should wear a raincoat or umbrella if it is raining outside.",
+    "first_sentence": "You should wear a raincoat or umbrella if it is raining outside.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.628,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.758,
+      "making_the_voice": 0.893
+    },
+    "delay_to_first_word": 2.585,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 3,
+    "heard_question": "Where is the nearest restroom?",
+    "written": "The image shows no visible restrooms; check signs or ask staff for directions.",
+    "first_sentence": "The image shows no visible restrooms; check signs or ask staff for directions.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.624,
+      "writing_down_the_words": 0.293,
+      "writing_the_first_sentence": 0.793,
+      "making_the_voice": 0.901
+    },
+    "delay_to_first_word": 2.61,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 7.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "weekend",
+    "round": 3,
+    "heard_question": "What is a fun thing to do on the weekend?",
+    "written": "Going for a hike or exploring a new park is a fun way to spend a weekend while getting some fresh air and exercise.",
+    "first_sentence": "Going for a hike or exploring a new park is a fun way to spend a weekend while getting some fresh air and exercise.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.308,
+      "writing_the_first_sentence": 0.937,
+      "making_the_voice": 0.927
+    },
+    "delay_to_first_word": 2.784,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "airport",
+    "round": 4,
+    "heard_question": "How do I get from downtown to the airport?",
+    "written": "Take the subway red line to airport station.",
+    "first_sentence": "Take the subway red line to airport station.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.644,
+      "writing_down_the_words": 0.299,
+      "writing_the_first_sentence": 0.679,
+      "making_the_voice": 0.88
+    },
+    "delay_to_first_word": 2.502,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 0.0
+    }
+  },
+  {
+    "question": "capital",
+    "round": 4,
+    "heard_question": "What is the capital of France?",
+    "written": "The capital of France is Paris.",
+    "first_sentence": "The capital of France is Paris.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.608,
+      "writing_down_the_words": 0.304,
+      "writing_the_first_sentence": 0.683,
+      "making_the_voice": 0.868
+    },
+    "delay_to_first_word": 2.464,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "coffee",
+    "round": 4,
+    "heard_question": "Hi there, can you help me find a coffee shop?",
+    "written": "Of course! What area are you in or what's nearby?",
+    "first_sentence": "Of course!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.636,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.68,
+      "making_the_voice": 0.785
+    },
+    "delay_to_first_word": 2.41,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 11.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 4,
+    "heard_question": "Can you recommend a good gift for a 10-year-old?",
+    "written": "Sure! A good gift for a 10-year-old could be a board game, a book series they enjoy, or a craft kit—something fun and age-appropriate.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.656,
+      "writing_down_the_words": 0.312,
+      "writing_the_first_sentence": 0.681,
+      "making_the_voice": 0.777
+    },
+    "delay_to_first_word": 2.427,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 11.0
+    }
+  },
+  {
+    "question": "latte",
+    "round": 4,
+    "heard_question": "What is the difference between a latte and a cappuccino?",
+    "written": "A latte has more steamed milk and less foam than a cappuccino. A cappuccino typically has equal parts espresso, steamed milk, and foam on top.",
+    "first_sentence": "A latte has more steamed milk and less foam than a cappuccino.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.64,
+      "writing_down_the_words": 0.312,
+      "writing_the_first_sentence": 0.896,
+      "making_the_voice": 0.909
+    },
+    "delay_to_first_word": 2.756,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "minutes",
+    "round": 4,
+    "heard_question": "How many minutes are there in two hours?",
+    "written": "There are 120 minutes in two hours.",
+    "first_sentence": "There are 120 minutes in two hours.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.303,
+      "writing_the_first_sentence": 0.712,
+      "making_the_voice": 0.854
+    },
+    "delay_to_first_word": 2.517,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "question": "penguin",
+    "round": 4,
+    "heard_question": "Can you tell me a fun fact about penguins?",
+    "written": "Sure! Emperor penguins are the only penguins that breed during the Antarctic winter. They brave freezing temperatures by huddling together to keep warm until their chicks hatch.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.308,
+      "writing_the_first_sentence": 0.707,
+      "making_the_voice": 0.79
+    },
+    "delay_to_first_word": 2.454,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "rain",
+    "round": 4,
+    "heard_question": "What should I wear if it is raining outside?",
+    "written": "Wear a raincoat or umbrella to stay dry.",
+    "first_sentence": "Wear a raincoat or umbrella to stay dry.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.628,
+      "writing_down_the_words": 0.312,
+      "writing_the_first_sentence": 0.71,
+      "making_the_voice": 0.878
+    },
+    "delay_to_first_word": 2.528,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 4,
+    "heard_question": "Where is the nearest restroom?",
+    "written": "The closest restroom appears to be just down the hall past these doors.",
+    "first_sentence": "The closest restroom appears to be just down the hall past these doors.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.624,
+      "writing_down_the_words": 0.306,
+      "writing_the_first_sentence": 0.792,
+      "making_the_voice": 0.907
+    },
+    "delay_to_first_word": 2.629,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.9,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "weekend",
+    "round": 4,
+    "heard_question": "What is a fun thing to do on the weekend?",
+    "written": "Going for a hike or trying a new recipe can be really fun ways to spend a weekend!",
+    "first_sentence": "Going for a hike or trying a new recipe can be really fun ways to spend a weekend!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.308,
+      "writing_the_first_sentence": 0.84,
+      "making_the_voice": 0.912
+    },
+    "delay_to_first_word": 2.671,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 3.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "airport",
+    "round": 5,
+    "heard_question": "How do I get from downtown to the airport?",
+    "written": "You can take a taxi, ride-share, or use public transit depending on your location and budget. Check local options for the best route.",
+    "first_sentence": "You can take a taxi, ride-share, or use public transit depending on your location and budget.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.644,
+      "writing_down_the_words": 0.302,
+      "writing_the_first_sentence": 0.892,
+      "making_the_voice": 0.926
+    },
+    "delay_to_first_word": 2.763,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "capital",
+    "round": 5,
+    "heard_question": "What is the capital of France?",
+    "written": "The capital of France is Paris.",
+    "first_sentence": "The capital of France is Paris.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.608,
+      "writing_down_the_words": 0.294,
+      "writing_the_first_sentence": 0.686,
+      "making_the_voice": 0.885
+    },
+    "delay_to_first_word": 2.473,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 3.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "coffee",
+    "round": 5,
+    "heard_question": "Hi there, can you help me find a coffee shop?",
+    "written": "Of course! Do you know the city or neighborhood you're looking for?",
+    "first_sentence": "Of course!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.636,
+      "writing_down_the_words": 0.316,
+      "writing_the_first_sentence": 0.699,
+      "making_the_voice": 0.808
+    },
+    "delay_to_first_word": 2.459,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 5,
+    "heard_question": "Can you recommend a good gift for a 10-year-old?",
+    "written": "Sure! Consider a STEM toy like a coding robot or a chemistry set—it’s educational and fun! If they love art, a sketchbook with colored pencils would be great too.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.656,
+      "writing_down_the_words": 0.316,
+      "writing_the_first_sentence": 0.714,
+      "making_the_voice": 0.793
+    },
+    "delay_to_first_word": 2.479,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "latte",
+    "round": 5,
+    "heard_question": "What is the difference between a latte and a cappuccino?",
+    "written": "A latte has more steamed milk and a thinner layer of foam, while a cappuccino has equal parts espresso, steamed milk, and thick foam.",
+    "first_sentence": "A latte has more steamed milk and a thinner layer of foam, while a cappuccino has equal parts espresso, steamed milk, and thick foam.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.64,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 1.164,
+      "making_the_voice": 0.957
+    },
+    "delay_to_first_word": 3.071,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "minutes",
+    "round": 5,
+    "heard_question": "How many minutes are there in two hours?",
+    "written": "There are 120 minutes in two hours.",
+    "first_sentence": "There are 120 minutes in two hours.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.308,
+      "writing_the_first_sentence": 0.711,
+      "making_the_voice": 0.859
+    },
+    "delay_to_first_word": 2.527,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "penguin",
+    "round": 5,
+    "heard_question": "Can you tell me a fun fact about penguins?",
+    "written": "Sure! Emperor penguins are the tallest and heaviest of all penguin species, standing up to 4 feet tall.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.648,
+      "writing_down_the_words": 0.317,
+      "writing_the_first_sentence": 0.708,
+      "making_the_voice": 0.794
+    },
+    "delay_to_first_word": 2.467,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "rain",
+    "round": 5,
+    "heard_question": "What should I wear if it is raining outside?",
+    "written": "You should wear a raincoat or waterproof jacket when it's raining outside.",
+    "first_sentence": "You should wear a raincoat or waterproof jacket when it's raining outside.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.628,
+      "writing_down_the_words": 0.307,
+      "writing_the_first_sentence": 0.811,
+      "making_the_voice": 0.912
+    },
+    "delay_to_first_word": 2.658,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 5,
+    "heard_question": "Where is the nearest restroom?",
+    "written": "I don't know where the nearest restroom is. Could you please provide more context or information?",
+    "first_sentence": "I don't know where the nearest restroom is.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.624,
+      "writing_down_the_words": 0.302,
+      "writing_the_first_sentence": 0.703,
+      "making_the_voice": 0.884
+    },
+    "delay_to_first_word": 2.512,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "weekend",
+    "round": 5,
+    "heard_question": "What is a fun thing to do on the weekend?",
+    "written": "Going for a hike or having a picnic outdoors is a fun thing to do on the weekend. It helps you relax and enjoy nature.",
+    "first_sentence": "Going for a hike or having a picnic outdoors is a fun thing to do on the weekend.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.886,
+      "making_the_voice": 0.908
+    },
+    "delay_to_first_word": 2.715,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    }
+  }
+]

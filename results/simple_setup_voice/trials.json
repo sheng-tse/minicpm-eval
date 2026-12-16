@@ -1,0 +1,752 @@
+[
+  {
+    "question": "gift",
+    "round": 1,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A fun board game or a science kit often makes great gifts for 10 year olds. They’re engaging and encourage learning through play.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.314,
+      "writing_the_first_sentence": 0.698,
+      "making_the_voice": 0.778
+    },
+    "delay_to_first_word": 2.402,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.0,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 1,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "I don't have access to your current location, so I can't tell you where the nearest restaurant is. You might want to use a map app like Google Maps or Yelp on your phone.",
+    "first_sentence": "I don't have access to your current location, so I can't tell you where the nearest restaurant is.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.297,
+      "writing_the_first_sentence": 0.997,
+      "making_the_voice": 0.907
+    },
+    "delay_to_first_word": 2.764,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 2,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "A good gift for a 10 year old could be a STEM toy like a robotics kit or a science experiment set—fun and educational!",
+    "first_sentence": "A good gift for a 10 year old could be a STEM toy like a robotics kit or a science experiment set—fun and educational!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.315,
+      "writing_the_first_sentence": 1.046,
+      "making_the_voice": 0.975
+    },
+    "delay_to_first_word": 2.948,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 2,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "There are no visible landmarks or signs indicating nearby restaurants in this image. Please check local maps or ask locals for directions.",
+    "first_sentence": "There are no visible landmarks or signs indicating nearby restaurants in this image.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.296,
+      "writing_the_first_sentence": 0.844,
+      "making_the_voice": 0.901
+    },
+    "delay_to_first_word": 2.602,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 3,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! Consider a puzzle book or a beginner's science kit—it’s both fun and educational.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.311,
+      "writing_the_first_sentence": 0.713,
+      "making_the_voice": 0.8
+    },
+    "delay_to_first_word": 2.436,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 3,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The closest option appears about two blocks ahead on Main Street. Would you like walking directions?",
+    "first_sentence": "The closest option appears about two blocks ahead on Main Street.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.307,
+      "writing_the_first_sentence": 0.83,
+      "making_the_voice": 0.904
+    },
+    "delay_to_first_word": 2.603,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 4,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! How about a creative art set with paints, markers, and sketchbooks that encourages imagination and artistic expression? It would keep them engaged for hours while nurturing their creativity.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.318,
+      "writing_the_first_sentence": 0.684,
+      "making_the_voice": 0.79
+    },
+    "delay_to_first_word": 2.404,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 4,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "There seems to be a misunderstanding—I'm an AI assistant without real-time data or physical senses, so I can't locate nearby restaurants. You might try using a map app like Google Maps for accurate results!",
+    "first_sentence": "There seems to be a misunderstanding—I'm an AI assistant without real-time data or physical senses, so I can't locate nearby restaurants.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.301,
+      "writing_the_first_sentence": 1.076,
+      "making_the_voice": 0.97
+    },
+    "delay_to_first_word": 2.908,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 5,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A LEGO set or a science experiment kit often make excellent gifts for kids around that age—they're fun, educational, and build skills over time.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.316,
+      "writing_the_first_sentence": 0.709,
+      "making_the_voice": 0.801
+    },
+    "delay_to_first_word": 2.438,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 5,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "I don't know which one is closer, but there should be some nearby.",
+    "first_sentence": "I don't know which one is closer, but there should be some nearby.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.299,
+      "writing_the_first_sentence": 0.797,
+      "making_the_voice": 0.896
+    },
+    "delay_to_first_word": 2.553,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 6,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A popular choice for a 10 year old is a science or craft kit – they usually love hands-on activities.\n\nAlternatively, consider something interactive like a coding robot or a cool book series tailored to their interests.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.711,
+      "making_the_voice": 0.796
+    },
+    "delay_to_first_word": 2.428,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 11.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 6,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "There is no information provided about any restaurants in the vicinity. Could you please provide more context or details?",
+    "first_sentence": "There is no information provided about any restaurants in the vicinity.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.296,
+      "writing_the_first_sentence": 0.887,
+      "making_the_voice": 0.91
+    },
+    "delay_to_first_word": 2.655,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.0,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 7,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A 10-year-old might love a science kit, a new book series, or a fun board game depending on their interests. What kind of hobbies does the child enjoy?",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.312,
+      "writing_the_first_sentence": 0.681,
+      "making_the_voice": 0.783
+    },
+    "delay_to_first_word": 2.388,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 7,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The prompt doesn't include enough information to determine the nearest restaurant. Could you specify your current location or area?",
+    "first_sentence": "The prompt doesn't include enough information to determine the nearest restaurant.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.302,
+      "writing_the_first_sentence": 0.84,
+      "making_the_voice": 0.899
+    },
+    "delay_to_first_word": 2.603,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 8,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A classic handheld video game console or a sci-fi themed board game always gets kids excited at that age.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.314,
+      "writing_the_first_sentence": 0.687,
+      "making_the_voice": 0.785
+    },
+    "delay_to_first_word": 2.398,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 8,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The description only mentions a wall section; it doesn't indicate any nearby restaurants.",
+    "first_sentence": "The description only mentions a wall section; it doesn't indicate any nearby restaurants.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.299,
+      "writing_the_first_sentence": 0.838,
+      "making_the_voice": 0.928
+    },
+    "delay_to_first_word": 2.627,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 9,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A personalized journal or a science experiment kit often excites young minds aged 10.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.312,
+      "writing_the_first_sentence": 0.68,
+      "making_the_voice": 0.784
+    },
+    "delay_to_first_word": 2.388,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 9,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The answer is not available here.",
+    "first_sentence": "The answer is not available here.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.296,
+      "writing_the_first_sentence": 0.671,
+      "making_the_voice": 0.871
+    },
+    "delay_to_first_word": 2.4,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 10,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A thoughtful gift for a 10 year old could be a science kit or a building set if they like hands-on activities. If they enjoy reading, a chapter book by their favorite author works too.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.31,
+      "writing_the_first_sentence": 0.703,
+      "making_the_voice": 0.795
+    },
+    "delay_to_first_word": 2.419,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 10,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "I don't have live location data right now. You can use a map app like Google Maps or Apple Maps to find the nearest restaurant based on your current location.",
+    "first_sentence": "I don't have live location data right now.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.301,
+      "writing_the_first_sentence": 0.679,
+      "making_the_voice": 0.867
+    },
+    "delay_to_first_word": 2.408,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 11,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! For a 10-year-old, a science kit or a fun board game like Monopoly or Ticket to Ride Junior is often well-received. They’re engaging and encourage learning or social play.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.314,
+      "writing_the_first_sentence": 0.705,
+      "making_the_voice": 0.806
+    },
+    "delay_to_first_word": 2.437,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 11,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "There is no visual information provided to determine the location of the nearest restaurant.",
+    "first_sentence": "There is no visual information provided to determine the location of the nearest restaurant.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.299,
+      "writing_the_first_sentence": 0.782,
+      "making_the_voice": 0.903
+    },
+    "delay_to_first_word": 2.547,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 12,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "A good gift for a 10 year old could be a STEM toy like a coding robot or a chemistry set—it's both fun and educational!",
+    "first_sentence": "A good gift for a 10 year old could be a STEM toy like a coding robot or a chemistry set—it's both fun and educational!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.315,
+      "writing_the_first_sentence": 1.002,
+      "making_the_voice": 0.934
+    },
+    "delay_to_first_word": 2.863,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.2,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 12,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "I don't know where the nearest restaurant is. Could you give me more context or clarify your location?",
+    "first_sentence": "I don't know where the nearest restaurant is.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.298,
+      "writing_the_first_sentence": 0.702,
+      "making_the_voice": 0.873
+    },
+    "delay_to_first_word": 2.436,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 13,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A great gift for a 10-year-old could be a creative activity set, like a science kit or art supplies, since many children this age enjoy exploring different hobbies.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.309,
+      "writing_the_first_sentence": 0.687,
+      "making_the_voice": 0.787
+    },
+    "delay_to_first_word": 2.395,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 13,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The image shows nothing but two solid color blocks, light grey above dark grey below, so I cannot tell you where any restaurant is.",
+    "first_sentence": "The image shows nothing but two solid color blocks, light grey above dark grey below, so I cannot tell you where any restaurant is.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.298,
+      "writing_the_first_sentence": 1.031,
+      "making_the_voice": 0.951
+    },
+    "delay_to_first_word": 2.842,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 14,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A good gift for a 10 year old could be a puzzle book, a science kit, or a colorful sketchbook with pencils—something that sparks creativity or curiosity!",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.313,
+      "writing_the_first_sentence": 0.712,
+      "making_the_voice": 0.796
+    },
+    "delay_to_first_word": 2.433,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 14,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "There are several options near you including fast food chains and casual dining spots. Would you like help choosing one based on cuisine or distance?",
+    "first_sentence": "There are several options near you including fast food chains and casual dining spots.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.293,
+      "writing_the_first_sentence": 0.838,
+      "making_the_voice": 0.911
+    },
+    "delay_to_first_word": 2.603,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.1,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "gift",
+    "round": 15,
+    "heard_question": "Can you recommend a good gift for a 10 year old?",
+    "written": "Sure! A LEGO set or a science experiment kit would be perfect—they're fun, educational, and keep them engaged for hours.",
+    "first_sentence": "Sure!",
+    "parts": {
+      "waiting_until_they_have_finished": 0.612,
+      "writing_down_the_words": 0.308,
+      "writing_the_first_sentence": 0.705,
+      "making_the_voice": 0.793
+    },
+    "delay_to_first_word": 2.418,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 12.0
+    }
+  },
+  {
+    "question": "restroom",
+    "round": 15,
+    "heard_question": "Where is the nearest restaurant?",
+    "written": "The closest eatery appears just around the corner from our position.",
+    "first_sentence": "The closest eatery appears just around the corner from our position.",
+    "parts": {
+      "waiting_until_they_have_finished": 0.562,
+      "writing_down_the_words": 0.304,
+      "writing_the_first_sentence": 0.746,
+      "making_the_voice": 0.897
+    },
+    "delay_to_first_word": 2.509,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  }
+]
