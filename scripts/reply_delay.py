@@ -4,21 +4,24 @@ Each question is asked several times, ending at a different point within a
 second, because the model only takes in sound once per second.
 
     uv run scripts/reply_delay.py
+    uv run scripts/reply_delay.py --fixes --out results/reply_delay_fixed
 """
 
 import argparse
+import json
 import math
 from pathlib import Path
 
-from minicpm_eval.audio import OUTPUT_RATE
+from minicpm_eval.audio import OUTPUT_RATE, read_audio
 from minicpm_eval.clip import to_jpeg
 from minicpm_eval.compare import compare
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
-from minicpm_eval.live import run_live
+from minicpm_eval.live import listener_track, run_live
 from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.results import run_trials, save_conversation, save_json
-from minicpm_eval.timing import SPEECH, Microphone, first_sound_after, list_speech, load_speech, reply_spans, summarize
+from minicpm_eval.stopper import quick_stopper
+from minicpm_eval.timing import SPEECH, Microphone, first_sound_after, first_word_after, list_speech, load_speech, reply_spans, summarize
 from minicpm_eval.transcribe import transcribe
 
 END_POINTS = (0.1, 0.3, 0.5, 0.7, 0.9)  # where in a second the question ends
@@ -27,6 +30,8 @@ LISTEN_FOR = 9  # seconds to wait for a reply
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--fixes", action="store_true", help="use the reference word choice and clean up the playback")
+    parser.add_argument("--rescore", action="store_true", help="measure saved recordings again with the current rules")
     parser.add_argument("--languages", nargs="+", default=["en", "zh"])
     parser.add_argument("--questions", type=int, help="use only the first N questions per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
@@ -35,7 +40,17 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "reply_delay")
     args = parser.parse_args()
 
-    config = load_config(args.config)
+    if args.rescore:
+        trials = json.loads((args.out / "trials.json").read_text())
+        for t in trials:
+            track = read_audio(audio_path(args.out, t), OUTPUT_RATE, channel=1)
+            word = first_word_after(track, t["question_end"])
+            t["delay_to_first_word"] = round(word - t["question_end"], 3) if word else None
+        save_json(args.out / "trials.json", trials)
+        save_json(args.out / "summary.json", summary(trials))
+        return
+
+    config = load_config(args.config, fixes=args.fixes)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
     plans = [
         {"language": language, "question": question, "end_point": end_point, "round": number}
@@ -46,15 +61,19 @@ def main() -> None:
     ]
 
     def run(number, plan):
-        audio = args.out / "audio" / "{language}_{question}_{end_point}_{round}.m4a".format(**plan)
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio))
+        audio = audio_path(args.out, plan)
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes))
 
     with Engine(config["engine"]) as engine:
         trials = run_trials(plans, run, args.out, engine)
     save_json(args.out / "summary.json", summary(trials))
 
 
-def run_trial(engine, config, image, plan, folder, audio) -> dict:
+def audio_path(out: Path, plan: dict) -> Path:
+    return out / "audio" / "{language}_{question}_{end_point}_{round}.m4a".format(**plan)
+
+
+def run_trial(engine, config, image, plan, folder, audio, fixes=False) -> dict:
     language, end_point = plan["language"], plan["end_point"]
     speech = load_speech("question", language, plan["question"], folder)
     microphone = Microphone()
@@ -66,8 +85,17 @@ def run_trial(engine, config, image, plan, folder, audio) -> dict:
     def source(i, session):
         return (microphone.second(i), image) if i < end + LISTEN_FOR else None
 
-    session = run_live(source, engine, Path(config["engine"]["voice"]), config["session"], finish=1.5)
+    session = run_live(
+        source,
+        engine,
+        Path(config["engine"]["voice"]),
+        config["session"],
+        finish=1.5,
+        microphone=microphone.between,
+        stopper=quick_stopper(config) if fixes else None,
+    )
     spans = reply_spans(session)
+    word = first_word_after(listener_track(session), end)
     start = first_sound_after(spans, end)
     ended_in = int(end)  # the second in which the question ended
     spoke = [i for i, text in enumerate(session.texts) if text]
@@ -76,6 +104,7 @@ def run_trial(engine, config, image, plan, folder, audio) -> dict:
     trial = {
         "question_end": round(end, 3),
         "delay": round(start - end, 3) if start else None,
+        "delay_to_first_word": round(word - end, 3) if word else None,
         "talked_before_question_ended": any(i < ended_in for i in spoke),
         "written": session.written,
         "text_by_second": session.texts,
@@ -89,7 +118,7 @@ def run_trial(engine, config, image, plan, folder, audio) -> dict:
                 "computing_the_first_sound": round(piece.arrived - session.sent[replied_in], 3),
                 "quiet_before_the_first_word": round(max(0.0, start - piece.arrived), 3),
             }
-    heard = transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language)
+    heard = transcribe(listener_track(session), OUTPUT_RATE, config["transcriber"]["model"], language)
     match = compare(trial["written"], heard)
     trial |= {"heard": heard, "share_spoken": round(match.spoken, 3)}
     save_conversation(audio, session)
@@ -113,6 +142,9 @@ def summary(trials: list[dict]) -> dict:
             "no_reply": sum("error" not in t and t["delay"] is None for t in own),
             "errors": sum("error" in t for t in own),
             "delay": summarize([t["delay"] for t in clean]),
+            "delay_to_first_word": summarize(
+                [t["delay_to_first_word"] for t in clean if t.get("delay_to_first_word") is not None]
+            ),
             "delay_by_end_point": {
                 str(p): summarize([t["delay"] for t in clean if t["end_point"] == p]) for p in END_POINTS
             },

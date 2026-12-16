@@ -13,6 +13,14 @@
       "min": 1.18,
       "max": 4.6
     },
+    "delay_to_first_word": {
+      "count": 49,
+      "median": 2.86,
+      "p10": 2.02,
+      "p90": 3.64,
+      "min": 1.48,
+      "max": 4.6
+    },
     "delay_by_end_point": {
       "0.1": {
         "count": 10,
@@ -111,6 +119,14 @@
       "p90": 3.12,
       "min": 1.48,
       "max": 4.08
+    },
+    "delay_to_first_word": {
+      "count": 20,
+      "median": 2.62,
+      "p10": 1.99,
+      "p90": 3.32,
+      "min": 1.74,
+      "max": 4.5
     },
     "delay_by_end_point": {
       "0.1": {
