@@ -1,0 +1,3754 @@
+{
+ "likeness_per_second": {
+  "picture": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sound": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.999,
+   1.0,
+   0.999,
+   0.997,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "moments": [
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "The",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "The best",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "The best way",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 4,
+   "said": "The best way to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way toget",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way toget from",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way toget from downtown",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way toget from downtown to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 5,
+   "said": "The best way toget from downtown to the",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 6,
+   "said": "The best way toget from downtown to the",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 6,
+   "said": "The best way toget from downtown to the",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 6,
+   "said": "The best way toget from downtown to theairport",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 6,
+   "said": "The best way toget from downtown to theairport depends",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "The best way toget from downtown to theairport depends",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "The best way toget from downtown to theairport depends",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "The best way toget from downtown to theairport dependson",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "he best way toget from downtown to theairport dependson your",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "ay toget from downtown to theairport dependson your location",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "y toget from downtown to theairport dependson your location,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 7,
+   "said": "get from downtown to theairport dependson your location, but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "get from downtown to theairport dependson your location, but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "get from downtown to theairport dependson your location, but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "t from downtown to theairport dependson your location, butin",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "m downtown to theairport dependson your location, butin most",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "own to theairport dependson your location, butin most cities",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 8,
+   "said": "to theairport dependson your location, butin most cities you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "to theairport dependson your location, butin most cities you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "to theairport dependson your location, butin most cities you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "theairport dependson your location, butin most cities youcan",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "rport dependson your location, butin most cities youcan take",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "ort dependson your location, butin most cities youcan take a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 9,
+   "said": "ependson your location, butin most cities youcan take a taxi",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": "ependson your location, butin most cities youcan take a taxi",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": "ependson your location, butin most cities youcan take a taxi",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": "endson your location, butin most cities youcan take a taxior",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": "n your location, butin most cities youcan take a taxior ride",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": " location, butin most cities youcan take a taxior ride share",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": "n, butin most cities youcan take a taxior ride share service",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 10,
+   "said": ", butin most cities youcan take a taxior ride share service.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 11,
+   "said": ", butin most cities youcan take a taxior ride share service.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 11,
+   "said": ", butin most cities youcan take a taxior ride share service.",
+   "engine": 0.001,
+   "original": 0.0012
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 11,
+   "said": "butin most cities youcan take a taxior ride share service.If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "butin most cities youcan take a taxior ride share service.If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "butin most cities youcan take a taxior ride share service.If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "in most cities youcan take a taxior ride share service.Ifyou",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "st cities youcan take a taxior ride share service.Ifyou want",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "cities youcan take a taxior ride share service.Ifyou want to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_airport_0.9_1",
+   "second": 12,
+   "said": "s youcan take a taxior ride share service.Ifyou want to save",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": " The",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": " The capital",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": " The capital of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 4,
+   "said": " The capital of France",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 5,
+   "said": " The capital of France",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 5,
+   "said": " The capital of France",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 5,
+   "said": " The capital of France is",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 5,
+   "said": " The capital of France is Paris",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 5,
+   "said": " The capital of France is Paris.",
+   "engine": 0.0063,
+   "original": 0.0028
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 6,
+   "said": " The capital of France is Paris.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 6,
+   "said": " The capital of France is Paris.",
+   "engine": 0.536,
+   "original": 0.2022
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_capital_0.7_1",
+   "second": 6,
+   "said": " The capital of France is Paris.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": " Of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": " Of course",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": " Of course!",
+   "engine": 0.0002,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 5,
+   "said": " Of course! Do",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do you have",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do you have a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 6,
+   "said": " Of course! Do you have a preferred",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 7,
+   "said": " Of course! Do you have a preferred",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 7,
+   "said": " Of course! Do you have a preferred",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 7,
+   "said": " Of course! Do you have a preferred area",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 7,
+   "said": " Of course! Do you have a preferred area or",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 7,
+   "said": " Of course! Do you have a preferred area or neighborhood",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 8,
+   "said": " Of course! Do you have a preferred area or neighborhood",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 8,
+   "said": " Of course! Do you have a preferred area or neighborhood",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 8,
+   "said": " Of course! Do you have a preferred area or neighborhood in",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 9,
+   "said": " Of course! Do you have a preferred area or neighborhood in",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 9,
+   "said": " Of course! Do you have a preferred area or neighborhood in",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 9,
+   "said": "course! Do you have a preferred area or neighborhood in mind",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 9,
+   "said": "ourse! Do you have a preferred area or neighborhood in mind?",
+   "engine": 0.4835,
+   "original": 0.4853
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 9,
+   "said": "! Do you have a preferred area or neighborhood in mind? That",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "! Do you have a preferred area or neighborhood in mind? That",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "! Do you have a preferred area or neighborhood in mind? That",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "ou have a preferred area or neighborhood in mind? That would",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "ve a preferred area or neighborhood in mind? That would help",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "a preferred area or neighborhood in mind? That would help me",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 10,
+   "said": "rred area or neighborhood in mind? That would help me narrow",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 11,
+   "said": "rred area or neighborhood in mind? That would help me narrow",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 11,
+   "said": "rred area or neighborhood in mind? That would help me narrow",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 11,
+   "said": "d area or neighborhood in mind? That would help me narrow it",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 11,
+   "said": "a or neighborhood in mind? That would help me narrow it down",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 11,
+   "said": " neighborhood in mind? That would help me narrow it down for",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 12,
+   "said": " neighborhood in mind? That would help me narrow it down for",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 12,
+   "said": " neighborhood in mind? That would help me narrow it down for",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 12,
+   "said": "ghborhood in mind? That would help me narrow it down for you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 12,
+   "said": "hborhood in mind? That would help me narrow it down for you.",
+   "engine": 0.7388,
+   "original": 0.7452
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_coffee_0.7_1",
+   "second": 12,
+   "said": "hborhood in mind? That would help me narrow it down for you.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 4,
+   "said": " That",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 4,
+   "said": " That's",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 4,
+   "said": " That's a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a great",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a great question",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a great question.",
+   "engine": 0.0001,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 5,
+   "said": " That's a great question. A",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A ",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A 1",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A 10",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A 10-year",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A 10-year-old",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 6,
+   "said": " That's a great question. A 10-year-old usually",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 7,
+   "said": " That's a great question. A 10-year-old usually",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 7,
+   "said": " That's a great question. A 10-year-old usually",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 7,
+   "said": " That's a great question. A 10-year-old usually has",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 7,
+   "said": " That's a great question. A 10-year-old usually has lots",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 8,
+   "said": " That's a great question. A 10-year-old usually has lots",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 8,
+   "said": " That's a great question. A 10-year-old usually has lots",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 8,
+   "said": " That's a great question. A 10-year-old usually has lots of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 8,
+   "said": " great question. A 10-year-old usually has lots of interests",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 8,
+   "said": "at question. A 10-year-old usually has lots of interests and",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 9,
+   "said": "at question. A 10-year-old usually has lots of interests and",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 9,
+   "said": "at question. A 10-year-old usually has lots of interests and",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 9,
+   "said": "estion. A 10-year-old usually has lots of interests and they",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 9,
+   "said": " A 10-year-old usually has lots of interests and they really",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 9,
+   "said": "year-old usually has lots of interests and they really enjoy",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 10,
+   "said": "year-old usually has lots of interests and they really enjoy",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 10,
+   "said": "year-old usually has lots of interests and they really enjoy",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 10,
+   "said": "d usually has lots of interests and they really enjoy things",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 10,
+   "said": "ally has lots of interests and they really enjoy things that",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 10,
+   "said": " has lots of interests and they really enjoy things that let",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": " has lots of interests and they really enjoy things that let",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": " has lots of interests and they really enjoy things that let",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": "lots of interests and they really enjoy things that let them",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": " of interests and they really enjoy things that let them use",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": "terests and they really enjoy things that let them use their",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 11,
+   "said": "they really enjoy things that let them use their imagination",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 12,
+   "said": "they really enjoy things that let them use their imagination",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 12,
+   "said": "they really enjoy things that let them use their imagination",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 12,
+   "said": " really enjoy things that let them use their imagination and",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 12,
+   "said": "ly enjoy things that let them use their imagination and play",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 12,
+   "said": "y enjoy things that let them use their imagination and play.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 13,
+   "said": "y enjoy things that let them use their imagination and play.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 13,
+   "said": "y enjoy things that let them use their imagination and play.",
+   "engine": 0.0005,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_gift_0.3_1",
+   "second": 13,
+   "said": "joy things that let them use their imagination and play. One",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "A",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "A lat",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "A latte",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "A latte is",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 5,
+   "said": "A latte is made",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 6,
+   "said": "A latte is made",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 6,
+   "said": "A latte is made",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 6,
+   "said": "A latte is madewith",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 6,
+   "said": "A latte is madewith espresso",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 7,
+   "said": "A latte is madewith espresso",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 7,
+   "said": "A latte is madewith espresso",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 7,
+   "said": "A latte is madewith espressoand",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 7,
+   "said": "A latte is madewith espressoand a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot of ste",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot of steamed",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot of steamed milk",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 8,
+   "said": "A latte is madewith espressoand alot of steamed milk,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 9,
+   "said": "A latte is madewith espressoand alot of steamed milk,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 9,
+   "said": "A latte is madewith espressoand alot of steamed milk,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 9,
+   "said": "A latte is madewith espressoand alot of steamed milk,usually",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 9,
+   "said": "te is madewith espressoand alot of steamed milk,usually with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "te is madewith espressoand alot of steamed milk,usually with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "te is madewith espressoand alot of steamed milk,usually with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "e is madewith espressoand alot of steamed milk,usually witha",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "madewith espressoand alot of steamed milk,usually witha thin",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "th espressoand alot of steamed milk,usually witha thin layer",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "espressoand alot of steamed milk,usually witha thin layer of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 10,
+   "said": "ressoand alot of steamed milk,usually witha thin layer of fo",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "ressoand alot of steamed milk,usually witha thin layer of fo",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "ressoand alot of steamed milk,usually witha thin layer of fo",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "ssoand alot of steamed milk,usually witha thin layer of foam",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "and alot of steamed milk,usually witha thin layer of foam on",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "alot of steamed milk,usually witha thin layer of foam on top",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "lot of steamed milk,usually witha thin layer of foam on top.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": " of steamed milk,usually witha thin layer of foam on top. It",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 11,
+   "said": "of steamed milk,usually witha thin layer of foam on top. It'",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 12,
+   "said": "of steamed milk,usually witha thin layer of foam on top. It'",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 12,
+   "said": "of steamed milk,usually witha thin layer of foam on top. It'",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 12,
+   "said": "f steamed milk,usually witha thin layer of foam on top. It's",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 12,
+   "said": "amed milk,usually witha thin layer of foam on top. It's much",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "amed milk,usually witha thin layer of foam on top. It's much",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "amed milk,usually witha thin layer of foam on top. It's much",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "med milk,usually witha thin layer of foam on top. It's muchm",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": " milk,usually witha thin layer of foam on top. It's muchmilk",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "lk,usually witha thin layer of foam on top. It's muchmilkier",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "ually witha thin layer of foam on top. It's muchmilkier than",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_latte_0.9_1",
+   "second": 13,
+   "said": "lly witha thin layer of foam on top. It's muchmilkier than a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There are",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There are sixty",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There are sixty minutes",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There are sixty minutes in",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 4,
+   "said": " There are sixty minutes in an",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 5,
+   "said": " There are sixty minutes in an",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 5,
+   "said": " There are sixty minutes in an",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 5,
+   "said": " There are sixty minutes in an hour",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 5,
+   "said": " There are sixty minutes in an hour so",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 5,
+   "said": " There are sixty minutes in an hour so two",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": " There are sixty minutes in an hour so two",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": " There are sixty minutes in an hour so two",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": " There are sixty minutes in an hour so two hours",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": " There are sixty minutes in an hour so two hours would",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": " There are sixty minutes in an hour so two hours would be",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 6,
+   "said": "re are sixty minutes in an hour so two hours would be twelve",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 7,
+   "said": "re are sixty minutes in an hour so two hours would be twelve",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 7,
+   "said": "re are sixty minutes in an hour so two hours would be twelve",
+   "engine": 0.0002,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 7,
+   "said": "e sixty minutes in an hour so two hours would be twelve zero",
+   "engine": 0.0001,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 7,
+   "said": "minutes in an hour so two hours would be twelve zero minutes",
+   "engine": 0.0002,
+   "original": 0.0002
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 7,
+   "said": "inutes in an hour so two hours would be twelve zero minutes.",
+   "engine": 0.013,
+   "original": 0.012
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 8,
+   "said": "inutes in an hour so two hours would be twelve zero minutes.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 8,
+   "said": "inutes in an hour so two hours would be twelve zero minutes.",
+   "engine": 0.9096,
+   "original": 0.8871
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_minutes_0.7_1",
+   "second": 8,
+   "said": "inutes in an hour so two hours would be twelve zero minutes.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0001,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 4,
+   "said": "Sure",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 4,
+   "said": "Sure!",
+   "engine": 0.0026,
+   "original": 0.0009
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 5,
+   "said": "Sure!",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 5,
+   "said": "Sure!",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 5,
+   "said": "Sure!P",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 5,
+   "said": "Sure!Penguin",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguin",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguin",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguins",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguins are",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguins are birds",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 6,
+   "said": "Sure!Penguins are birds but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds but",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds butthey",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds butthey can",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds butthey can't",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds butthey can't fly",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 7,
+   "said": "Sure!Penguins are birds butthey can't fly because",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": "Sure!Penguins are birds butthey can't fly because",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": "Sure!Penguins are birds butthey can't fly because",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": "Sure!Penguins are birds butthey can't fly becausetheir",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": "Sure!Penguins are birds butthey can't fly becausetheir wings",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": "Penguins are birds butthey can't fly becausetheir wings have",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 8,
+   "said": " are birds butthey can't fly becausetheir wings have evolved",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 9,
+   "said": " are birds butthey can't fly becausetheir wings have evolved",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 9,
+   "said": " are birds butthey can't fly becausetheir wings have evolved",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 9,
+   "said": " birds butthey can't fly becausetheir wings have evolvedinto",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 9,
+   "said": "rds butthey can't fly becausetheir wings have evolvedinto fl",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 9,
+   "said": "tthey can't fly becausetheir wings have evolvedinto flippers",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "tthey can't fly becausetheir wings have evolvedinto flippers",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "tthey can't fly becausetheir wings have evolvedinto flippers",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "y can't fly becausetheir wings have evolvedinto flippersthat",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "'t fly becausetheir wings have evolvedinto flippersthat help",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "y becausetheir wings have evolvedinto flippersthat help them",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "ausetheir wings have evolvedinto flippersthat help them swim",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 10,
+   "said": "heir wings have evolvedinto flippersthat help them swim like",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 11,
+   "said": "heir wings have evolvedinto flippersthat help them swim like",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 11,
+   "said": "heir wings have evolvedinto flippersthat help them swim like",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 11,
+   "said": " wings have evolvedinto flippersthat help them swim likerock",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 11,
+   "said": " have evolvedinto flippersthat help them swim likerock stars",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 11,
+   "said": "olvedinto flippersthat help them swim likerock stars through",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "olvedinto flippersthat help them swim likerock stars through",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "olvedinto flippersthat help them swim likerock stars through",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "edinto flippersthat help them swim likerock stars throughthe",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": " flippersthat help them swim likerock stars throughthe water",
+   "engine": 0.0,
+   "original": 0.0002
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "flippersthat help them swim likerock stars throughthe water.",
+   "engine": 0.0516,
+   "original": 0.0287
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "ersthat help them swim likerock stars throughthe water. They",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "that help them swim likerock stars throughthe water. They’re",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 12,
+   "said": "them swim likerock stars throughthe water. They’re basically",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 13,
+   "said": "them swim likerock stars throughthe water. They’re basically",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 13,
+   "said": "them swim likerock stars throughthe water. They’re basically",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 13,
+   "said": "swim likerock stars throughthe water. They’re basicallybuilt",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_penguin_0.3_1",
+   "second": 13,
+   "said": " likerock stars throughthe water. They’re basicallybuilt for",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": " If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": " If it",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": " If it’s",
+   "engine": 0.0001,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 4,
+   "said": " If it’s rain",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain ing",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain ing outside",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain ing outside,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 5,
+   "said": " If it’s rain ing outside, you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 6,
+   "said": " If it’s rain ing outside, you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 6,
+   "said": " If it’s rain ing outside, you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 6,
+   "said": " If it’s rain ing outside, you should",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 6,
+   "said": " If it’s rain ing outside, you should wear",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 6,
+   "said": " If it’s rain ing outside, you should wear something",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 7,
+   "said": " If it’s rain ing outside, you should wear something",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 7,
+   "said": " If it’s rain ing outside, you should wear something",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 7,
+   "said": " it’s rain ing outside, you should wear something waterproof",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 7,
+   "said": "it’s rain ing outside, you should wear something waterproof.",
+   "engine": 0.0005,
+   "original": 0.0004
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 8,
+   "said": "it’s rain ing outside, you should wear something waterproof.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 8,
+   "said": "it’s rain ing outside, you should wear something waterproof.",
+   "engine": 0.0074,
+   "original": 0.0046
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 8,
+   "said": " rain ing outside, you should wear something waterproof. You",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": " rain ing outside, you should wear something waterproof. You",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": " rain ing outside, you should wear something waterproof. You",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": "ing outside, you should wear something waterproof. You might",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": "utside, you should wear something waterproof. You might want",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": "ide, you should wear something waterproof. You might want to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 9,
+   "said": " you should wear something waterproof. You might want to put",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": " you should wear something waterproof. You might want to put",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": " you should wear something waterproof. You might want to put",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": "u should wear something waterproof. You might want to put on",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": "should wear something waterproof. You might want to put on a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": "d wear something waterproof. You might want to put on a rain",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 10,
+   "said": "ar something waterproof. You might want to put on a raincoat",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "ar something waterproof. You might want to put on a raincoat",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "ar something waterproof. You might want to put on a raincoat",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "something waterproof. You might want to put on a raincoat or",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "ing waterproof. You might want to put on a raincoat or bring",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": " waterproof. You might want to put on a raincoat or bring an",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "of. You might want to put on a raincoat or bring an umbrella",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 11,
+   "said": "f. You might want to put on a raincoat or bring an umbrella.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 12,
+   "said": "f. You might want to put on a raincoat or bring an umbrella.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 12,
+   "said": "f. You might want to put on a raincoat or bring an umbrella.",
+   "engine": 0.0017,
+   "original": 0.0008
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 12,
+   "said": "You might want to put on a raincoat or bring an umbrella. If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 12,
+   "said": "might want to put on a raincoat or bring an umbrella. If you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 12,
+   "said": "t want to put on a raincoat or bring an umbrella. If you don",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "t want to put on a raincoat or bring an umbrella. If you don",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "t want to put on a raincoat or bring an umbrella. If you don",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "want to put on a raincoat or bring an umbrella. If you don ’",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "ant to put on a raincoat or bring an umbrella. If you don ’t",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "o put on a raincoat or bring an umbrella. If you don ’t have",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "t on a raincoat or bring an umbrella. If you don ’t have one",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": " on a raincoat or bring an umbrella. If you don ’t have one,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": " raincoat or bring an umbrella. If you don ’t have one, even",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "aincoat or bring an umbrella. If you don ’t have one, even a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_rain_0.3_1",
+   "second": 13,
+   "said": "or bring an umbrella. If you don ’t have one, even a plastic",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 3,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 3,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 3,
+   "said": " There",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 3,
+   "said": " There is",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 3,
+   "said": " There is a",
+   "engine": 0.0001,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a restroom",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a restroom to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a restroom to the",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a restroom to the left",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 4,
+   "said": " There is a restroom to the left,",
+   "engine": 0.0001,
+   "original": 0.0001
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left,",
+   "engine": 0.0007,
+   "original": 0.0007
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left, just",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left, just ahead",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left, just ahead of",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left, just ahead of you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 5,
+   "said": " There is a restroom to the left, just ahead of you.",
+   "engine": 0.0016,
+   "original": 0.0021
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 6,
+   "said": " There is a restroom to the left, just ahead of you.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 6,
+   "said": " There is a restroom to the left, just ahead of you.",
+   "engine": 0.6945,
+   "original": 0.6703
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_restroom_0.3_1",
+   "second": 6,
+   "said": " There is a restroom to the left, just ahead of you.",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "If",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "If you",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "If you're",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 4,
+   "said": "If you're looking",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're looking",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're looking",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're lookingfor",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're lookingfor something",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're lookingfor something fun",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 5,
+   "said": "If you're lookingfor something fun on",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun on",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun on",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun onthe",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun onthe weekend",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun onthe weekend,",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 6,
+   "said": "If you're lookingfor something fun onthe weekend, how",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "If you're lookingfor something fun onthe weekend, how",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "If you're lookingfor something fun onthe weekend, how",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "If you're lookingfor something fun onthe weekend, howabout",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "ou're lookingfor something fun onthe weekend, howabout going",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "e lookingfor something fun onthe weekend, howabout going out",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 7,
+   "said": "kingfor something fun onthe weekend, howabout going out with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 8,
+   "said": "kingfor something fun onthe weekend, howabout going out with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 8,
+   "said": "kingfor something fun onthe weekend, howabout going out with",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 8,
+   "said": " something fun onthe weekend, howabout going out withfriends",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 8,
+   "said": "mething fun onthe weekend, howabout going out withfriends or",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 8,
+   "said": " fun onthe weekend, howabout going out withfriends or family",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 9,
+   "said": " fun onthe weekend, howabout going out withfriends or family",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 9,
+   "said": " fun onthe weekend, howabout going out withfriends or family",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 9,
+   "said": "un onthe weekend, howabout going out withfriends or familyto",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 9,
+   "said": "the weekend, howabout going out withfriends or familyto grab",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 9,
+   "said": "e weekend, howabout going out withfriends or familyto grab a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": "e weekend, howabout going out withfriends or familyto grab a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": "e weekend, howabout going out withfriends or familyto grab a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": "kend, howabout going out withfriends or familyto grab aquick",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": " howabout going out withfriends or familyto grab aquick bite",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": "about going out withfriends or familyto grab aquick bite and",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 10,
+   "said": "going out withfriends or familyto grab aquick bite and catch",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "going out withfriends or familyto grab aquick bite and catch",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "going out withfriends or familyto grab aquick bite and catch",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "ing out withfriends or familyto grab aquick bite and catchup",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "ng out withfriends or familyto grab aquick bite and catchup?",
+   "engine": 0.0159,
+   "original": 0.0163
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "ut withfriends or familyto grab aquick bite and catchup? You",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 11,
+   "said": "hfriends or familyto grab aquick bite and catchup? You could",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "hfriends or familyto grab aquick bite and catchup? You could",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "hfriends or familyto grab aquick bite and catchup? You could",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "ends or familyto grab aquick bite and catchup? You couldalso",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "or familyto grab aquick bite and catchup? You couldalso head",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "milyto grab aquick bite and catchup? You couldalso head over",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "yto grab aquick bite and catchup? You couldalso head over to",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": "o grab aquick bite and catchup? You couldalso head over to a",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 12,
+   "said": " aquick bite and catchup? You couldalso head over to a local",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 13,
+   "said": " aquick bite and catchup? You couldalso head over to a local",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 13,
+   "said": " aquick bite and catchup? You couldalso head over to a local",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 13,
+   "said": "ick bite and catchup? You couldalso head over to a localmall",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 13,
+   "said": "bite and catchup? You couldalso head over to a localmall for",
+   "engine": 0.0,
+   "original": 0.0
+  },
+  {
+   "using_the_engines": "nothing",
+   "conversation": "computer_weekend_0.1_1",
+   "second": 13,
+   "said": "and catchup? You couldalso head over to a localmall for some",
+   "engine": 0.0,
+   "original": 0.0
+  }
+ ]
+}

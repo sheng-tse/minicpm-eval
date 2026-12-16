@@ -36,7 +36,7 @@
  // ========== RAS (Repetition Aware Sampling) Implementation ==========
  // Ported from Python: tts_streaming_generate.py
  // Key idea: Use nucleus sampling (top_p + top_k), but if too many recent tokens repeat,
-@@ -9697,6 +9712,16 @@
+@@ -9701,6 +9716,16 @@
  //
  // 如果 emb_cache 未初始化，回退到原始多段路径（duplex_do_prefill_one）。
  // ---------------------------------------------------------------------------
@@ -53,7 +53,7 @@
  static bool duplex_do_prefill_one_fused(omni_context * ctx_omni, common_params * params,
                                          DuplexPrefillPacket * packet,
                                          int hidden_size) {
-@@ -9761,6 +9786,7 @@
+@@ -9765,6 +9790,7 @@
          return false;
      }
  
@@ -61,7 +61,7 @@
      // One shot prefill: 77 tokens 远小于 n_batch(512)，实际只会 1 次 llama_decode。
      if (!prefill_with_emb(ctx_omni, params, fused.data(),
                            fused_ntok, params->n_batch, &ctx_omni->n_past)) {
-@@ -10475,6 +10501,7 @@
+@@ -10494,6 +10520,7 @@
              // Step 2: 获取并 prefill 参考音频的 APM embedding
              auto * audio_embeds = omni_audio_embed_make_with_filename(ctx_omni->ctx_audio, ctx_omni->params->cpuparams.n_threads, aud_fname);
              if (audio_embeds != nullptr && audio_embeds->n_pos > 0) {

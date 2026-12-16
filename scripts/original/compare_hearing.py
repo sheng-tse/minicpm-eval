@@ -36,18 +36,23 @@ def main() -> None:
     parser.add_argument("--voice", type=Path, required=True)
     parser.add_argument("--device", default="cuda", choices=("cuda", "mps", "cpu"))
     parser.add_argument("--recorded", action="store_true", help="the run used recordings of a real voice")
+    parser.add_argument("--swap", nargs="*", default=PARTS[1:], choices=PARTS[1:], help="inputs to swap, one at a time")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
     trials = json.loads(args.trials.read_text())
     inputs, odds = read_inputs(args.inputs), read_odds(args.odds)
+    # A silent conversation is tried twice, and only the second try is in trials.json.
+    for i, trial in enumerate(trials):
+        if trial.get("first_try_was_silent"):
+            del inputs[i], odds[i]
     if not len(trials) == len(inputs) == len(odds):
         raise SystemExit(f"{len(trials)} trials, but inputs of {len(inputs)} and odds of {len(odds)} conversations")
     model = load(args.model.expanduser(), args.device, generate_audio=False)
     picture = Image.open(args.folder / "room.jpg").convert("RGB")
     swap = Swap(model)
     likeness, moments = {"picture": [], "sound": []}, []
-    for part in PARTS:
+    for part in (PARTS[0], *args.swap):
         swap.use = part
         for trial, given, words in zip(trials, inputs, odds):
             voice = "recorded" if args.recorded else "computer"

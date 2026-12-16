@@ -23,10 +23,11 @@ def main() -> None:
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--voice", type=Path, required=True, help="sample of the voice to speak with")
     parser.add_argument("--device", default="cuda", choices=("cuda", "mps", "cpu"))
+    parser.add_argument("--text-only", action="store_true", help="don't make the voice, which is faster")
     parser.add_argument("--only", nargs="*", default=[""], help="start of the names to run")
     args = parser.parse_args()
 
-    model = load(args.model.expanduser(), args.device)
+    model = load(args.model.expanduser(), args.device, generate_audio=not args.text_only)
     picture = Image.open(args.folder / "room.jpg").convert("RGB")
     for number, plan in enumerate(json.loads((args.folder / "plans.json").read_text())):
         out = args.folder / f"{plan['name']}.json"
@@ -34,11 +35,11 @@ def main() -> None:
             continue
         torch.manual_seed(number)
         began = time.time()
-        start(model, args.voice)
+        start(model, args.voice, speak=not args.text_only)
         texts, sounds, seconds = [], [], []
         for sound in np.load(args.folder / f"{plan['name']}.npy"):
             take_in(model, sound, picture)
-            reply = model.streaming_generate(prompt_wav_path=str(args.voice), max_new_speak_tokens_per_chunk=20)
+            reply = model.streaming_generate(prompt_wav_path=None if args.text_only else str(args.voice), max_new_speak_tokens_per_chunk=20)
             spoken = None if reply["is_listen"] else reply["audio_waveform"]
             texts.append(reply["text"])
             sounds += [] if spoken is None else [spoken]
