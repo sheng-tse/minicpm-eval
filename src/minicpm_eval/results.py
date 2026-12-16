@@ -2,6 +2,7 @@
 
 import json
 import subprocess
+import traceback
 from collections.abc import Callable
 from pathlib import Path
 
@@ -24,10 +25,14 @@ def run_trials(
 
     An unfinished run continues where it stopped. The engine sometimes gets stuck
     when a session ends while the model is talking, so restart it and try again.
+    Any other failure is also retried and then recorded, so one bad trial can't
+    end a long run.
     """
     path = folder / "trials.json"
     unfinished = path.exists() and not (folder / "summary.json").exists()
     trials = json.loads(path.read_text()) if unfinished else []
+    # An old summary would make a crash look like a finished run.
+    (folder / "summary.json").unlink(missing_ok=True)
     if trials:
         print(f"continuing after {len(trials)} saved trials", flush=True)
     for number, plan in enumerate(plans):
@@ -37,9 +42,11 @@ def run_trials(
             try:
                 trial = plan | run(number, plan)
                 break
-            except EngineStuck as error:
+            except Exception as error:
+                if not isinstance(error, EngineStuck):
+                    traceback.print_exc()
                 print(f"trial {number}: {error}; restarting the engine", flush=True)
-                trial = plan | {"error": str(error)}
+                trial = plan | {"error": f"{type(error).__name__}: {error}"}
                 engine.restart()
         trials.append(trial)
         print(trial, flush=True)

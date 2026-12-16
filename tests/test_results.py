@@ -31,7 +31,17 @@ def test_records_an_error_after_the_last_attempt(tmp_path):
     def run(number, plan):
         raise EngineStuck("refused")
 
-    assert run_trials([{"a": 1}], run, tmp_path, FakeEngine())[0]["error"] == "refused"
+    assert run_trials([{"a": 1}], run, tmp_path, FakeEngine())[0]["error"] == "EngineStuck: refused"
+
+
+def test_an_unexpected_failure_does_not_end_the_run(tmp_path):
+    def run(number, plan):
+        if number == 0:
+            raise ValueError("surprise")
+        return {"answer": number}
+
+    trials = run_trials([{"a": 1}, {"a": 2}], run, tmp_path, FakeEngine())
+    assert trials[0]["error"] == "ValueError: surprise" and trials[1]["answer"] == 1
 
 
 @pytest.mark.parametrize("finished, expected", [(False, [1]), (True, [0, 1])])
@@ -42,3 +52,4 @@ def test_continues_only_an_unfinished_run(tmp_path, finished, expected):
     calls = []
     run_trials([{"a": 1}, {"a": 2}], lambda number, plan: calls.append(number) or {}, tmp_path, FakeEngine())
     assert calls == expected
+    assert not (tmp_path / "summary.json").exists()

@@ -111,8 +111,8 @@ def run_live(
         setup["system_prompt"] = f"<|audio_end|>{instructions}<|im_end|>\n"
     try:
         return asyncio.run(_run(source, engine.address, setup, finish, realtime, image_tiles, microphone, stopper))
-    except websockets.ConnectionClosed as error:
-        raise EngineStuck(f"connection closed: {error}") from error
+    except (websockets.WebSocketException, OSError) as error:
+        raise EngineStuck(f"lost the engine: {error}") from error
 
 
 def _encode(samples: np.ndarray) -> str:
