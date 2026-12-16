@@ -16,10 +16,15 @@ max_new_speak_tokens_per_chunk = 20
 
 # Added by --fixes. These match the original Python code, which the engine does not by default.
 [fixes.engine]
-top_k = 20
+samplers = "penalties;temperature;top_k;top_p"  # sharpen the odds first, then drop unlikely words
+top_k = 100
 top_p = 0.8
+min_p = 0
+repeat_last_n = 512
 
 [fixes.session]
+reference_hearing = true  # turn sound into tokens like the original; needs patches/
+reference_prompt = true  # leave out a chat header that the original doesn't send; needs patches/
 reference_chunk_end = true  # decide whether a second ends before choosing each word; needs patches/
 finish_last_words = true  # keep speaking until the text of a reply is finished; needs patches/
 

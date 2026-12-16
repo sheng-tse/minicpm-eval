@@ -1,6 +1,6 @@
 #!/bin/bash
-# Run every timed test with the fixes, and redo disturbed ones without them.
-# Needs about 100 minutes with nothing else running.
+# Run every timed test with and without the fixes. Finished parts are skipped.
+# Needs about 200 minutes with nothing else running, or 100 if one half is done.
 #
 # It starts with a few conversations and stops if they don't look right. If a test
 # crashes it continues from its last saved trial, and if results stop making sense
@@ -45,13 +45,15 @@ run() {
 }
 
 rm -rf logs/check
-keep_trying check_reply scripts/reply_delay.py --fixes --questions 5 --sample 9 --out logs/check/reply
+keep_trying check_reply scripts/reply_delay.py --fixes --listen-for 20 --questions 5 --sample 9 --out logs/check/reply
 keep_trying check_stop scripts/interruptions.py --fixes "${voice[@]}" --repeat 4 --sample 6 --out logs/check/stop
 keep_trying check_ready scripts/check_ready.py logs/check/reply logs/check/stop
 
 run interruptions_fixed scripts/interruptions.py --fixes
 run interruptions_voice_fixed scripts/interruptions.py --fixes "${voice[@]}" --repeat 4
-run reply_delay_fixed scripts/reply_delay.py --fixes
-run reply_delay_voice_fixed scripts/reply_delay.py --fixes "${voice[@]}" --repeat 3
-keep_trying redo_interruptions scripts/interruptions.py --redo-disturbed --out results/interruptions
-keep_trying redo_interruptions_voice scripts/interruptions.py --redo-disturbed "${voice[@]}" --repeat 4 --out results/interruptions_voice
+run reply_delay_fixed scripts/reply_delay.py --fixes --listen-for 20
+run reply_delay_voice_fixed scripts/reply_delay.py --fixes --listen-for 20 "${voice[@]}" --repeat 3
+run interruptions scripts/interruptions.py
+run interruptions_voice scripts/interruptions.py "${voice[@]}" --repeat 4
+run reply_delay scripts/reply_delay.py --listen-for 20
+run reply_delay_voice scripts/reply_delay.py --listen-for 20 "${voice[@]}" --repeat 3

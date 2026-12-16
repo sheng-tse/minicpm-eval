@@ -53,9 +53,9 @@ class Engine:
             "-ngl", str(s["gpu_layers"]), "--ctx-size", str(s["context_tokens"]),
             "--temp", str(s["temperature"]), "--repeat-penalty", str(s["repeat_penalty"]),
         ]
-        for key, flag in (("top_k", "--top-k"), ("top_p", "--top-p")):
+        for key in ("samplers", "top_k", "top_p", "min_p", "repeat_last_n"):
             if key in s:
-                command += [flag, str(s[key])]
+                command += ["--" + key.replace("_", "-"), str(s[key])]
         self.log_path.parent.mkdir(parents=True, exist_ok=True)
         # The engine looks for some files relative to its own source folder.
         source = Path(s["server"]).parents[2]

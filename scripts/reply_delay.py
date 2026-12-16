@@ -25,7 +25,6 @@ from minicpm_eval.timing import SPEECH, Microphone, first_sound_after, first_wor
 from minicpm_eval.transcribe import transcribe
 
 END_POINTS = (0.1, 0.3, 0.5, 0.7, 0.9)  # where in a second the question ends
-LISTEN_FOR = 9  # seconds to wait for a reply
 
 
 def main() -> None:
@@ -37,6 +36,7 @@ def main() -> None:
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
     parser.add_argument("--redo-disturbed", action="store_true", help="repeat only the saved trials that were disturbed")
+    parser.add_argument("--listen-for", type=int, default=9, help="seconds to wait for the reply to finish")
     parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
     parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine; timings won't count")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -66,7 +66,7 @@ def main() -> None:
 
     def run(number, plan):
         audio = audio_path(args.out, plan)
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes), allow_busy=args.allow_busy, engine=engine)
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes, args.listen_for), allow_busy=args.allow_busy, engine=engine)
 
     with Engine(config["engine"]) as engine:
         trials = run_trials(sample(plans, args.sample, line=lambda p: (p["language"], p["question"])), run, args.out, engine, redo_disturbed=args.redo_disturbed, usable=lambda t: t.get("delay_to_first_word") is not None)
@@ -77,7 +77,7 @@ def audio_path(out: Path, plan: dict) -> Path:
     return out / "audio" / "{language}_{question}_{end_point}_{round}.m4a".format(**plan)
 
 
-def run_trial(engine, config, image, plan, folder, audio, fixes=False) -> dict:
+def run_trial(engine, config, image, plan, folder, audio, fixes=False, listen_for=9) -> dict:
     language, end_point = plan["language"], plan["end_point"]
     speech = load_speech("question", language, plan["question"], folder)
     microphone = Microphone()
@@ -87,7 +87,7 @@ def run_trial(engine, config, image, plan, folder, audio, fixes=False) -> dict:
     end = microphone.say(speech, at=end - length)
 
     def source(i, session):
-        return (microphone.second(i), image) if i < end + LISTEN_FOR else None
+        return (microphone.second(i), image) if i < end + listen_for else None
 
     session = run_live(
         source,

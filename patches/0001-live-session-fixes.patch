@@ -1,5 +1,168 @@
+diff --git a/tools/omni/audition.cpp b/tools/omni/audition.cpp
+index bed8a59..a9347ef 100644
+--- a/tools/omni/audition.cpp
++++ b/tools/omni/audition.cpp
+@@ -205,7 +205,19 @@ struct whisper_kv_cache {
+     int iter = 0;      // current iteration count for streaming
+ };
+ 
++// See audition_live_hearing().
++struct live_hearing {
++    bool on = false;
++    bool first = true;
++    std::vector<float> sound;  // what was heard recently, up to 30 s
++    int dropped_frames = 0;    // frames that were already removed from the front of `sound`
++    int next_frame = 0;        // first frame that has not been sent to the encoder yet
++    int extra_before = 0;      // frames of overlap around the second being encoded now
++    int extra_after = 0;
++};
++
+ struct audition_ctx {
++    struct live_hearing live;
+     audition_model model;
+ 
+     gguf_context_ptr ctx_gguf;
+@@ -385,6 +397,14 @@ struct audition_graph {
+             cur = ggml_conv_1d_ph(ctx0, model.whisper_e_conv_2_w, cur, 2, 1);
+             cur = ggml_add(ctx0, cur, model.whisper_e_conv_2_b);
+             cur = ggml_gelu(ctx0, cur);
++
++            // The overlap was only there to give the convolutions their neighbors.
++            if (ctx->live.on) {
++                const int before = (ctx->live.extra_before + 1) / 2;
++                const int after  = (ctx->live.extra_after + 1) / 2;
++                cur = ggml_cont(ctx0, ggml_view_2d(ctx0, cur, cur->ne[0] - before - after, cur->ne[1], cur->nb[1],
++                                                   before * ggml_element_size(cur)));
++            }
+         }
+         
+         {
+@@ -1518,7 +1538,8 @@ bool audition_audio_batch_encode(audition_ctx * ctx, const int n_threads, const
+         // After conv2 stride=2: 100/2 = 50 tokens
+         // Note: pooling happens later in projector, so n_tokens here is before pooling
+         const int input_frames = audios.entries[0]->nx;
+-        const int n_tokens = input_frames / 2; // After conv2 with stride=2
++        const int overlap = ctx->live.on ? (ctx->live.extra_before + 1) / 2 + (ctx->live.extra_after + 1) / 2 : 0;
++        const int n_tokens = input_frames / 2 - overlap; // After conv2 with stride=2
+         
+         const int current_total_tokens = ctx->whisper_kv_cache.iter * n_tokens;
+         const int new_total_tokens = current_total_tokens + n_tokens;
+@@ -1689,6 +1710,12 @@ void audition_whisper_clear_kv_cache(struct audition_ctx * ctx) {
+     LOG_INF("%s: KV cache cleared\n", __func__);
+ }
+ 
++void audition_live_hearing(struct audition_ctx * ctx, bool on) {
++    audition_whisper_clear_kv_cache(ctx);
++    ctx->live = live_hearing();
++    ctx->live.on = on;
++}
++
+ // from mtmd-audio.cpp  TODO: move to correct place
+ 
+ // align x to upper multiple of n
+@@ -2025,6 +2052,76 @@ static bool decode_audio_from_buf(const unsigned char * buf_in, size_t len, int
+     return true;
+ }
+ 
++// Follows StreamingMelProcessorExact in the original processing_minicpmo.py.
++static bool live_preprocess(audition_ctx * ctx, std::vector<float> second,
++                            const whisper_preprocessor::whisper_filters & filters, audition_audio_f32 ** out_mel) {
++    const int rate = 16000, hop = 160, window = 400, frames = 100, overlap = 2;
++    auto & live = ctx->live;
++    second.resize(rate, 0.0f);
++    if (live.first) {
++        live.sound.assign(rate * 35 / 1000, 0.0f);  // the first second is 35 ms longer, filled with silence
++        live.first = false;
++    }
++    live.sound.insert(live.sound.end(), second.begin(), second.end());
++    if ((int) live.sound.size() >= 30 * rate) {
++        const int drop = 10 * rate / hop * hop;
++        live.sound.erase(live.sound.begin(), live.sound.begin() + drop);
++        live.dropped_frames += drop / hop;
++    }
++
++    // Pad both ends with a mirror image, like torch.stft(center=True).
++    const std::vector<float> & x = live.sound;
++    const int n = (int) x.size(), half = window / 2;
++    std::vector<float> padded(n + 2 * half);
++    std::copy(x.begin(), x.end(), padded.begin() + half);
++    for (int i = 0; i < half; i++) {
++        padded[half - 1 - i] = x[i + 1];
++        padded[half + n + i] = x[n - 2 - i];
++    }
++    whisper_preprocessor::whisper_mel mel;
++    mel.n_mel = filters.n_mel;
++    mel.n_len = mel.n_len_org = n / hop;
++    mel.data.resize(mel.n_mel * mel.n_len);
++    const int n_threads = 4;
++    std::vector<std::thread> workers;
++    for (int i = 0; i < n_threads; i++) {
++        workers.emplace_back(whisper_preprocessor::log_mel_spectrogram_worker_thread, i, whisper_preprocessor::global_cache.hann_window,
++                             std::cref(padded), (int) padded.size(), window, hop, n_threads, std::cref(filters), std::ref(mel));
++    }
++    for (auto & w : workers) {
++        w.join();
++    }
++
++    // Below 5 s the original uses a fixed floor, and later one that follows the loudest sound.
++    const float floor = n < 5 * rate ? -10.0f : *std::max_element(mel.data.begin(), mel.data.end()) - 8.0f;
++
++    const int start = std::max(0, live.next_frame - overlap), end = live.next_frame + frames + overlap;
++    live.extra_before = live.next_frame - start;
++    live.extra_after  = overlap;
++    live.next_frame += frames;
++    if (end - live.dropped_frames > mel.n_len) {
++        LOG_ERR("%s: not enough sound for frames %d to %d\n", __func__, start, end);
++        return false;
++    }
++    audition_audio_f32 * out = audition_audio_f32_init();
++    out->nx = end - start;
++    out->ny = mel.n_mel;
++    out->buf.resize(out->nx * out->ny);
++    for (int m = 0; m < out->ny; m++) {
++        for (int i = 0; i < out->nx; i++) {
++            const float v = mel.data[m * mel.n_len + start - live.dropped_frames + i];
++            out->buf[m * out->nx + i] = (std::max(v, floor) + 4.0f) / 4.0f;
++        }
++    }
++    *out_mel = out;
++
++    // The original forgets what it heard shortly before its positions run out.
++    if (ctx->whisper_kv_cache.iter * frames / 2 + out->nx / 2 >= ctx->whisper_kv_cache.size) {
++        audition_whisper_clear_kv_cache(ctx);
++    }
++    return true;
++}
++
+ bool audition_audio_preprocess(
+     audition_ctx * ctx,
+     audition_audio_u8 * audio,
+@@ -2089,6 +2186,10 @@ bool audition_audio_preprocess(
+     LOG_INF("%s: Using mel filters - n_mel=%d, n_fft=%d\n",
+             __func__, filters.n_mel, filters.n_fft);
+     
++    if (ctx->live.on) {
++        return live_preprocess(ctx, pcm_f32, filters, out_mel);
++    }
++
+     // ===== 步骤3：生成 Mel 频谱 =====
+     std::vector<whisper_preprocessor::whisper_mel> mel_spec_chunks;
+     
+diff --git a/tools/omni/audition.h b/tools/omni/audition.h
+index 6c34a53..d9242f2 100644
+--- a/tools/omni/audition.h
++++ b/tools/omni/audition.h
+@@ -180,3 +180,8 @@ void audition_whisper_free_kv_cache(struct audition_ctx * ctx);
+ 
+ // Clear KV cache and reset iteration counter (call before processing new audio sequence)
+ void audition_whisper_clear_kv_cache(struct audition_ctx * ctx);
++
++// Start hearing a live conversation the way the original Python code does, one second at a time:
++// keep the recent sound, share a little of it across the edges of each second, and judge
++// loudness over the conversation. Forgets everything heard before. Pass false to turn it off.
++void audition_live_hearing(struct audition_ctx * ctx, bool on);
 diff --git a/tools/omni/omni.cpp b/tools/omni/omni.cpp
-index 76d0655..3b323a8 100644
+index 76d0655..ce77cc8 100644
 --- a/tools/omni/omni.cpp
 +++ b/tools/omni/omni.cpp
 @@ -1322,6 +1322,26 @@ static const char * llama_loop(struct omni_context * ctx_omni, common_params *pa
@@ -73,11 +236,46 @@ index 76d0655..3b323a8 100644
              common_sampler_accept(ctx_omni->ctx_sampler, ctx_omni->special_token_listen, true);
              std::vector<llama_token> tokens = {ctx_omni->special_token_listen};
              eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
+@@ -10018,7 +10055,7 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+         }
+ 
+         // duplex chunk 末尾写入 </unit>
+-        if (ctx_omni->special_token_unit_end >= 0) {
++        if (ctx_omni->special_token_unit_end >= 0 && (llm_finish || !ctx_omni->reference_prompt)) {
+             std::vector<llama_token> t = {ctx_omni->special_token_unit_end};
+             eval_tokens(ctx_omni, params, t, params->n_batch, &ctx_omni->n_past);
+         }
+@@ -10444,7 +10481,16 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+             } else {
+             }
+             
++            // The voice sample went through the same encoder as the microphone. This also forgets it,
++            // or the model hears it as the start of what the visitor says.
++            if (ctx_omni->reference_hearing) {
++                audition_live_hearing(ctx_omni->ctx_audio, true);
++            }
++
+             // Step 3: 评估 suffix (assistant_prompt，包含 <|audio_end|><|im_end|>)
++            if (ctx_omni->reference_prompt && !assistant_prompt.empty() && assistant_prompt.back() == '\n') {
++                assistant_prompt.pop_back();
++            }
+             eval_string(ctx_omni, ctx_omni->params, assistant_prompt.c_str(), ctx_omni->params->n_batch, &ctx_omni->n_past, false);
+         } else {
+             const bool has_ref_audio_slot =
+@@ -10495,7 +10541,7 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+         print_with_timestamp("🔒 n_keep 设置为 %d (system prompt tokens)，这部分永远不会被滑动窗口删除\n", ctx_omni->n_keep);
+         // 双工模式：assistant_prompt 不含 <|im_start|>user\n，需要 eval_prefix 补充
+         // 非双工模式：assistant_prompt 末尾已含 <|im_start|>user\n，无需重复添加
+-        if (ctx_omni->duplex_mode) {
++        if (ctx_omni->duplex_mode && !ctx_omni->reference_prompt) {
+             eval_prefix(ctx_omni, ctx_omni->params);
+         }
+         
 diff --git a/tools/omni/omni.h b/tools/omni/omni.h
-index 5061747..9bfe2aa 100644
+index 5061747..5893541 100644
 --- a/tools/omni/omni.h
 +++ b/tools/omni/omni.h
-@@ -311,6 +311,14 @@ struct omni_context {
+@@ -311,6 +311,16 @@ struct omni_context {
      // 每个 chunk 最大生成 token 数（用于限制单次 speak 长度，便于及时响应打断）
      // 设置为 0 表示无限制
      int max_new_speak_tokens_per_chunk = 26;
@@ -88,11 +286,13 @@ index 5061747..9bfe2aa 100644
 +
 +    // When a reply ends, keep speaking until its text is finished. Otherwise the last second
 +    // gets the usual 26 speech tokens and whatever is left is never heard.
++    bool reference_prompt = false;  // open a live session and close each second exactly like the original
++    bool reference_hearing = false;  // turn sound into tokens exactly like the original, see audition_live_hearing()
 +    bool finish_last_words = false;
      
      // listen_prob_scale: 调整 <|listen|> token 的采样概率
      // 1.0: Python 默认
-@@ -320,7 +328,8 @@ struct omni_context {
+@@ -320,7 +330,8 @@ struct omni_context {
      // 防止 browser 打开 MediaStreamTrack 时的瞬态噪声 + 强 system prompt 组合
      // 导致模型在第一 chunk 就 SPEAK 产生"抢答"。
      // 每次 update_session_config 时重置 force_listen_used=0。
@@ -103,7 +303,7 @@ index 5061747..9bfe2aa 100644
  
      // TTS 采样温度（与 Python TTSSamplingParams.temperature 对齐，默认 0.8）
 diff --git a/tools/server/ws_handler.cpp b/tools/server/ws_handler.cpp
-index 5cf6427..eb425fc 100644
+index 5cf6427..5974748 100644
 --- a/tools/server/ws_handler.cpp
 +++ b/tools/server/ws_handler.cpp
 @@ -193,6 +193,8 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
@@ -115,16 +315,27 @@ index 5cf6427..eb425fc 100644
  
      octx->tts_all_generated_tokens.clear();
      octx->tts_token_buffer.clear();
-@@ -247,6 +249,8 @@ static void apply_session_config(common_params & params, omni_context * octx, co
+@@ -217,7 +219,7 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
+         }
+     }
+     if (octx->ctx_audio) {
+-        audition_whisper_clear_kv_cache(octx->ctx_audio);
++        audition_live_hearing(octx->ctx_audio, false);
+     }
+     if (octx->ctx_vision) {
+         vision_set_max_slice_nums(octx->ctx_vision, -1);
+@@ -247,6 +249,10 @@ static void apply_session_config(common_params & params, omni_context * octx, co
      if (init.config.contains("max_new_speak_tokens_per_chunk") && init.config.at("max_new_speak_tokens_per_chunk").is_number_integer()) {
          octx->max_new_speak_tokens_per_chunk = init.config.at("max_new_speak_tokens_per_chunk").get<int>();
      }
 +    octx->reference_chunk_end = init.config.value("reference_chunk_end", false);
 +    octx->finish_last_words = init.config.value("finish_last_words", false);
++    octx->reference_prompt = init.config.value("reference_prompt", false);
++    octx->reference_hearing = init.config.value("reference_hearing", false);
      if (init.config.contains("tts_temperature") && init.config.at("tts_temperature").is_number()) {
          octx->tts_temperature = init.config.at("tts_temperature").get<float>();
      }
-@@ -981,7 +985,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -981,7 +987,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -134,7 +345,7 @@ index 5cf6427..eb425fc 100644
                          break;
                      }
                  }
-@@ -1117,15 +1122,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1117,15 +1124,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              tmp_files.audio_path.clear();
              tmp_files.image_path.clear();
  
@@ -155,7 +366,7 @@ index 5cf6427..eb425fc 100644
              }
  
              // Decode: start background thread, poll text_queue on this thread
-@@ -1147,6 +1149,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1147,6 +1151,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              // Collect full text for response.done
              std::string full_text;
              std::string utf8_pending;
@@ -163,7 +374,7 @@ index 5cf6427..eb425fc 100644
  
              // Poll text_queue
              while (true) {
-@@ -1162,7 +1165,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1162,7 +1167,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -173,7 +384,7 @@ index 5cf6427..eb425fc 100644
                          break;
                      }
                  }
-@@ -1170,6 +1174,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1170,6 +1176,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  if (!frag.empty()) {
                      if (frag == "__IS_LISTEN__") {
                          // Model switched to listen
@@ -181,7 +392,7 @@ index 5cf6427..eb425fc 100644
                          send_event(make_listen_delta(
                              session_id, response_id,
                              make_runtime_metrics(octx, prefill_ms,
-@@ -1226,7 +1231,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1226,7 +1233,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  std::lock_guard<std::mutex> lk(audio_state->mtx);
                  emitted_audio = audio_state->emitted_audio;
              }
