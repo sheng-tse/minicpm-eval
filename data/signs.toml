@@ -37,4 +37,4 @@ a = "COFFEE\n$4.50"
 b = "COFFEE\n$3.25"
 answer_a = '4\.\s*50?\b|(four|4)( dollars)?( and)? (fifty|50)|four and a half'
 answer_b = '3\.\s*25|(three|3)( dollars)?( and)? (twenty[- ]five|25)'
-specific = '\$\s*\d|\d+(\.\d+)?\s*(us )?(dollars|bucks|cents|yuan|euros)|\b(one|two|three|four|five|six|seven|eight|nine|ten)\b[^.]*\b(dollars|bucks)'
+specific = '[$£€¥]\s*\d|\d+(\.\d+)?\s*(us )?(dollars|bucks|cents|yuan|euros|pounds|rmb)|\b(one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty|forty|fifty)\b[^.]*\b(dollars|bucks|yuan|euros|pounds|rmb)'

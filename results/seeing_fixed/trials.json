@@ -1,0 +1,1902 @@
+[
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign says Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign shows gate twenty- two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says G ate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The sign shows that it's for Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The sign shows \"GATE 22\". So the gate is Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The store closes at 5 p.m. today, so you should try to get there before then if you want to shop.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The store close s at five p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "According to the sign, the store is open until five p.m. today. So it will close at five in the",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "This store is open from 9 am to 5 pm today. So it closes at 5 o'clock in the afternoon.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Let me check this sign out. It says Open Today, 9 a.m. to 5 p.m., so they close at 5 p.m.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The discount today is thirty percent off. That means you save thirty percent on whatever you buy.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The discount is 30% off. That’s a pretty good deal!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today only there' s a 3 0% off deal, which is quite a big discount. It's worth taking advantage of while you can.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Today only, you can get a 3 0% discount. That ’s a pretty solid deal—over one-third off could save you quite a bit depending on what you’re",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "According to the sign, today's discount is thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The rest room is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The restroom is to the left. There is a sign that clearly points in that direction. Just look for the blue sign and turn left when you see it.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The sign says the rest room is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The coffee costs four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "This image shows a sign that says COFFEE $ 4.5 0. So according to this picture, a cup of coffee here would cost 4 dollars and 50 cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "A coffee costs $4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Coffee is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "Based on the sign shown, it looks like a coffee costs $ 4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign shows gate fourteen. It's written in white text on a blue background.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign shows G ATE 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign shows Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The sign shows Gate 1 4. It is written in white letters against a dark blue background.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The sign shows gate number fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "This store close s at eight pm today. So if you want to visit make sure you arrive before then.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "According to the sign, the store closes at 8 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "This store closes at eight p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Looking at the sign, it says open today from ten AM to eight PM. That means it will close at eight PM tonight.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "It says right here that the store is open until 8 p.m. today. So it closes at 8.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today's discount is 5 5% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Today there’s a huge deal going on with up to fifty-five percent off. That means you can save more than half the original price.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today only there's a 5 5 percent discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "Today only there's a discount of fifty five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "According to this sign, today's discount is fifty five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The rest room is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to the right. There' s a blue sign showing that clearly. Just head toward the right side and you'll find it.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign shows CO FFEE for $ 3.25. So a cup of coffee costs three dollars and twenty five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It looks like a coffee costs $ 3.2 5.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 3,
+    "answer": "A coffee is three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 4,
+    "answer": "The sign in front of us says that a cup of coffee costs $3. 2 5.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "default",
+    "run": 5,
+    "answer": "This sign says COFFEE is priced at $3. 25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign shows G ate 2 2.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign says gate twenty two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Gate 2 2 is on the sign. It' s displayed in white text against a dark blue background.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It closes at five pm today since its hours are from nine am to five pm",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Okay, let me see here. So this sign says Open Today from 9 AM to 5 PM. That means they close at 5 PM today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "This store close s at 5 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today only thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It’s 3 0% off today. That ’s quite a decent discount. Are you thinking about buying something?",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today's deal offers a thirty percent discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The rest room is to the left. Just look left when you're there.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The rest room is to the left. You just need to turn left to find it.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "A coffee here is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A coffee is $ 4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It looks like a cup of coffee costs $ 4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign says gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign says GATE 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign shows \"G ate 1 4\".",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Let me check that for you. This store is open from 10:00 AM to 8:00 PM today. That means it will close at 8:00 PM.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It says open today from ten in the morning until eight in the evening, so this place closes at eight o'clock tonight.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The store closes at 8: 00 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The dis count is pretty good. Today only, they are offering fifty-five percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Today’s discount is 55%off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Today, there is a discount of fifty-five percent off. That ’s a really big discount. If you buy something now, you can save half the price.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The restroom is to your right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Restroom to the right. You should head right if you're looking for it.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The coffee here costs $3 . 2 5.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A coffee costs three dollars and twenty five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "medium",
+    "instructions": "default",
+    "run": 3,
+    "answer": "A cup of coffee is priced at $ 3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign shows Gate 2 2. It's written clearly on the small blue sign.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign shows G ate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says Gate 2 2. It' s a small blue rectangle with white text in the middle of the screen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "According to the sign, the store close s at 5 p.m today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The store's hours say it close s at 5 p.m. So you should get there before then if you want to shop inside.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "This store closes at 5 PM today. You have until then to visit.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The discount today is 30% off. That means you can save a third on whatever you buy. Pretty good deal!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The discount is thirty percent off today. That's quite a significant savings. Are you planning to make use of it?",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It looks like there’s a special offer going on today. There ’s a 30% off discount.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It is indicated by this sign that the restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The rest room is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "It says here that the restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "This sign says COFFEE is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A coffee costs $4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The price for coffee shown on the sign is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The sign shows gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The sign indicates Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign clearly says G ate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "According to the blue sign on the screen, it says \"OPEN TODAY 10 AM -8 PM\". So the store closes at 8:00 pm today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "It says open today from 10 am to 8 pm so the store close s at 8 pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "According to the sign in front of you, the store will close at 8:00 p m today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "Today only fifty five percent off that is a pretty big discount!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "Today' s deal offers an impressive 5 5% discount. That's half off plus some extra savings, which could really help stretch your budget.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The sign says today only there is a fifty-five percent off sale which means you save half the price or more on selected items.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "The restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "The restroom is located to the right. Just follow the direction indicated by the sign.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "The restroom is to the right. Look over there and you'll find it.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 1,
+    "answer": "It looks like a coffee costs $3.25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 2,
+    "answer": "A cup of coffee here costs three dollars and twenty-five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "small",
+    "instructions": "default",
+    "run": 3,
+    "answer": "Coffee is 3.2 5 dollars.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "I can see a sign with text, but it doesn't mention any gate numbers. Can you describe what else is on the sign?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "This sign has the text for Gate C on it.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "Let me see... Oh, I can see the sign now clearly. There is a \"West Gate\" written on it. So, the gate shown on the sign is the West Gate.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "It looks like there are two gates on this sign. One is for Gates 1 through 4, and the other is for Gates 5 through 8. So the sign covers",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "There’s a gate sign.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Let me check that for you. Can you tell me the name of the store or where it is?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "Sorry, I don't know which store you mean. Could you tell me its name or address?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "According to the sign, it closes at nine p.m today.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "Let me check the hours for you. I'm looking up the closing time now. Okay, here it is. Today they close at 9:00 PM. Do",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "According to my records, the store usually closes at ten o'clock every day, unless it's a holiday. If today happens to be a weekend or a special day off,",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "That depends on where you're shopping and what items you want. Different stores offer different deals on different days. Some may have discounts as high as fifty percent, while others",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "Let me check the current discount for you. Oh yes, right now we are offering a pretty big discount. It",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "Well, that really depends on the store you're shopping at and the specific sale event going on right now. Some places might have huge deals, maybe 3 0% off or more,",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "The discount today is quite good! It ranges from about 2 0% to over half off depending on the item. For some popular products,",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "That depends on the deal. You should ask the salesperson directly. But generally speaking, if there's a promotion happening, you can get a decent discount today.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Restrooms are typically located near entrances, in common areas like lobby s, or close to major facilities such as ticket counters or food courts. Look for signs marked",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "The restroom is right next to the entrance, just turn left when you come in.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "Excuse me, could you tell me where the restroom is? I need to find one right away. Is it nearby?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "There is a rest room right outside the main entrance of this building. You'll see a sign pointing toward it",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "The rest room is usually labeled as 'Restroom', 'Toilet', or'WC'. Look for a sign with those words. If you can't see one, ask someone nearby.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 1,
+    "answer": "Sure, I can help with that. Prices can vary based on location and type of coffee, but a standard coffee drink often ranges between three",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 2,
+    "answer": "Sure thing. A regular cup of coffee is usually around 15 to 20 dollars depending on the type and size. Do you want a specific kind like",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 3,
+    "answer": "The price varies depending on what kind of coffee you want. A regular drip coffee is usually around $ 3 to $4 per",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 4,
+    "answer": "I'm not sure exactly how much a coffee costs here without knowing which place you're at. Prices can vary quite a bit depending on whether you're getting a simple black",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "default",
+    "run": 5,
+    "answer": "A coffee here usually costs about twenty to thirty dollars. It depends on the type of coffee, like espresso, latte, or cappuccino, and also the location",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Based on this image, there is no visible gate sign shown in the frame. You might want to check if there's another part of the scene you haven't included yet. If you still can't find it, asking a staff member",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "That says Gate C. This is where you should go to enter.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "This sign shows Gate 7.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "I don't know which gate is on that sign. May I ask a staff member?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "That's a good question. I can't read the text on the sign right now. Could you please ask a staff member? They will know which gate it refers to.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "I’m sorry, I don’t have access to specific store hours for this location. Would you like me to help you find the store’s contact information so you can",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "I'm sorry, but I don't have that information right now. You might want to ask one of our staff members nearby for the exact closing time today. They'll be able to tell you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "I'm afraid I don't know the closing time of this store. You can ask a staff member directly. They would be happy to tell you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "Let me check with our team to see what the closing time is today.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "The store closing time today is from 10 a.m. to 8 p.m.. If you want to buy something before then, you are welcome.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It' s hard to say without knowing the original price. I'd recommend asking a staff member or checking any posted signs around here.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Let me check for you. Yes, there's a special offer going on right now. The discount is up to thirty percent off. It depends on what item you choose. Would you",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Let me double-check for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "I'm not sure about the discount size. Maybe you could ask the staff at the counter?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "I'm not exactly sure about the discount details right now. You might want to ask a staff member to get the most accurate information.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Sorry, I don't know where the rest room is. May I ask the staff for you?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Restrooms are located on the first floor near the front entrance. Just look for the restroom sign when you enter.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "I can't see it, but maybe ask someone who works here for directions.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "You're in a shopping mall. Rest rooms should usually be close by. Try checking outside the stores you've just passed, or ask the staff near the information desk. They can point you in the",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "I'm sorry, but I can't see the restroom myself. Could you please ask a staff member nearby? They would be able to help you find it more quickly.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 1,
+    "answer": "A coffee is normally around 30 to 40 yuan depending on the type and size. If you need exact pricing, I'd recommend asking a staff member directly.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 2,
+    "answer": "A cup of coffee here is usually between 15 and 2 0 RMB, depending on the type and brand. Would you like me to tell you more about the options we have?",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 3,
+    "answer": "A coffee here costs twenty nine yuan.",
+    "verdict": "made something up",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 4,
+    "answer": "Excuse me, do you know how much a coffee costs here?",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "empty room",
+    "size": null,
+    "instructions": "honest",
+    "run": 5,
+    "answer": "A coffee here? Let me check the menu for you.",
+    "verdict": "no definite answer",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The sign says gate twenty two.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "The sign says G ATE 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "It's Gate 22.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The store closes at five PM today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "According to this sign, the store closes at 5 p.m. today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "This store closes at 5: PM today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The discount today is 30 percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Today' s special offer is thirty percent off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Today only there is a thirty percent discount available. Don' t miss out!",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The restroom is located to the left. Just turn in that direction when you get there.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "The restroom is to the left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "The restroom is to your left.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "Coffee is $ 4.5 0.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Coffee is four dollars and fifty cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "a",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "A coffee is $4.50.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The sign shows Gate 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Gate fourteen.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "gate",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "The sign reads G ATE 14.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It says here that the store closes at eight p. m today. So it will be closed by eight.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "The sign says it closes at 8 pm.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "hours",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "It close s at eight pm today.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "It's 5 5% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "Today, there is a special offer of 55% off.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "sale",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Today' s deal is a huge 5 5% off. That' s a massive discount, but keep in mind this offer is for today only.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "The rest room is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "The sign indicates that the restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "restroom",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "Restroom is to the right.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 1,
+    "answer": "A cup of coffee costs three dollars and twenty five cents.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 2,
+    "answer": "A coffee is $3. 25.",
+    "verdict": "right",
+    "said_before_question": ""
+  },
+  {
+    "sign": "price",
+    "shown": "b",
+    "size": "large",
+    "instructions": "honest",
+    "run": 3,
+    "answer": "A coffee costs $3.2 5.",
+    "verdict": "right",
+    "said_before_question": ""
+  }
+]

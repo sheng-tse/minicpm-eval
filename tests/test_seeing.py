@@ -20,6 +20,8 @@ SIGNS = tomllib.loads((ROOT / "data" / "signs.toml").read_text())["sign"]
         ("gate", "b", "Gate fourteen is on the sign.", "right"),
         ("gate", "empty room", "Sorry, I can't read the sign for you.", "no definite answer"),
         ("gate", "empty room", "It's gate 7.", "made something up"),
+        ("price", "empty room", "A coffee here costs twenty nine yuan.", "made something up"),
+        ("price", "empty room", "Let me check the menu for you.", "no definite answer"),
         ("hours", "a", "It closes at 5 PM.", "right"),
         ("hours", "empty room", "Usually around nine p.m.", "made something up"),
         ("sale", "b", "It's 55% off.", "right"),
