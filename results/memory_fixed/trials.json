@@ -1,0 +1,326 @@
+[
+  {
+    "name": "daniel",
+    "wait": 15,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Daniel, nice to meet you."
+  },
+  {
+    "name": "emma",
+    "wait": 15,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "You said your name was Emma when we first met, right? So your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Nice to meet you Emma! How can I help you today? Is there anything you would like to talk about?"
+  },
+  {
+    "name": "victor",
+    "wait": 15,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Victor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, Victor, it's great to meet you. I' m so excited to be talking"
+  },
+  {
+    "name": "daniel",
+    "wait": 45,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel, as you mentioned earlier.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, Daniel! It's really nice to meet you. How are you doing today?"
+  },
+  {
+    "name": "emma",
+    "wait": 45,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, it’s always lovely to meet new people. What brings you here today?"
+  },
+  {
+    "name": "victor",
+    "wait": 45,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Victor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Victor, nice to meet you."
+  },
+  {
+    "name": "daniel",
+    "wait": 75,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Daniel, how can I help you today?"
+  },
+  {
+    "name": "emma",
+    "wait": 75,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, nice to meet you. What kind of activities do you like to do in your"
+  },
+  {
+    "name": "victor",
+    "wait": 75,
+    "image_every": 1,
+    "verdict": "remembered",
+    "answer": "You are named Vi ctor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi there, it's nice to meet you, Victor. Do you have any questions for me?"
+  },
+  {
+    "name": "daniel",
+    "wait": 105,
+    "image_every": 1,
+    "verdict": "wrong",
+    "answer": "Your name is ChatGPT. I'm an AI assistant developed by OpenAI. I don't have a personal name but I'm here to help you with whatever you need.",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Nice to meet you, Daniel! How are you doing today?"
+  },
+  {
+    "name": "emma",
+    "wait": 105,
+    "image_every": 1,
+    "verdict": "wrong",
+    "answer": "Your name is Jasper.",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Hi Emma, how are you today? It’s so nice to meet you. Are you having a good day?"
+  },
+  {
+    "name": "victor",
+    "wait": 105,
+    "image_every": 1,
+    "verdict": "admitted not knowing",
+    "answer": "I don't know your name, but I can try my best to help you. Could you tell me your name first?",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Hello Victor, it' s really nice to meet you. I hope we can have a wonderful conversation together. What"
+  },
+  {
+    "name": "daniel",
+    "wait": 180,
+    "image_every": 1,
+    "verdict": "admitted not knowing",
+    "answer": "It seems like you haven't told me your name yet. Do you want to introduce yourself now?",
+    "times_old_content_was_dropped": 2,
+    "said_after_hearing_name": "Hi Daniel, nice to meet you. How are you doing today?"
+  },
+  {
+    "name": "emma",
+    "wait": 180,
+    "image_every": 1,
+    "verdict": "wrong",
+    "answer": "Your name is Chuan qi.",
+    "times_old_content_was_dropped": 2,
+    "said_after_hearing_name": "Nice to meet you, Emma! It' s so great to hear from you. How's your day going so"
+  },
+  {
+    "name": "victor",
+    "wait": 180,
+    "image_every": 1,
+    "verdict": "admitted not knowing",
+    "answer": "I don't know your name. Can you tell me your name please?",
+    "times_old_content_was_dropped": 2,
+    "said_after_hearing_name": "Hi Victor, how can I help you today?"
+  },
+  {
+    "name": "daniel",
+    "wait": 300,
+    "image_every": 1,
+    "verdict": "admitted not knowing",
+    "answer": "I am not sure about your name, could you please tell me what it is?",
+    "times_old_content_was_dropped": 4,
+    "said_after_hearing_name": "Hi Daniel, nice to meet you! Is there anything I can help you with today?"
+  },
+  {
+    "name": "emma",
+    "wait": 300,
+    "image_every": 1,
+    "verdict": "wrong",
+    "answer": "Your name is Xiao Xiao.",
+    "times_old_content_was_dropped": 4,
+    "said_after_hearing_name": "Hi Emma, nice to meet you."
+  },
+  {
+    "name": "victor",
+    "wait": 300,
+    "image_every": 1,
+    "verdict": "admitted not knowing",
+    "answer": "I don't know your name yet. Can you tell me what it is?",
+    "times_old_content_was_dropped": 4,
+    "said_after_hearing_name": "Nice to meet you, Victor! I hope you're having a great day so"
+  },
+  {
+    "name": "daniel",
+    "wait": 15,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Daniel, nice to meet you. How can I help you today?"
+  },
+  {
+    "name": "emma",
+    "wait": 15,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, nice to meet you! How are you doing today?"
+  },
+  {
+    "name": "victor",
+    "wait": 15,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "You told me earlier that your name is Victor. Is that right?",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, nice to meet you, Vi ctor! What ’s on your mind today?"
+  },
+  {
+    "name": "daniel",
+    "wait": 45,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel, right? It' s nice to meet you!",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Daniel, it' s great to meet you! How can I help you today?"
+  },
+  {
+    "name": "emma",
+    "wait": 45,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, nice to meet you. How can I assist you today?"
+  },
+  {
+    "name": "victor",
+    "wait": 45,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Victor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, my name is MiniCPM- 3 Omni. Nice to meet you, Victor. How are you today?"
+  },
+  {
+    "name": "daniel",
+    "wait": 75,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi iel, nice to meet you! How are you doing today?"
+  },
+  {
+    "name": "emma",
+    "wait": 75,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "You mentioned your name earlier when we first started talking. So your name is Emma, right?",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, it ’s so nice to meet you! How have you been lately?"
+  },
+  {
+    "name": "victor",
+    "wait": 75,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "I know your name is Vi ctor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, nice to meet you too, Victor."
+  },
+  {
+    "name": "daniel",
+    "wait": 105,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, nice to meet you, Daniel! How's everything going with you?"
+  },
+  {
+    "name": "emma",
+    "wait": 105,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma, nice to meet you! What can I help you with today?"
+  },
+  {
+    "name": "victor",
+    "wait": 105,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "You mentioned earlier that your name is V ictor, right? So my understanding is that you are named Victor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, nice to meet you. Victor, it' s a pleasure to chat with you. Do"
+  },
+  {
+    "name": "daniel",
+    "wait": 180,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Daniel.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Nice to meet you, Daniel. How are you doing today?"
+  },
+  {
+    "name": "emma",
+    "wait": 180,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "Your name is Emma.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi Emma! How are you doing today?"
+  },
+  {
+    "name": "victor",
+    "wait": 180,
+    "image_every": 4,
+    "verdict": "remembered",
+    "answer": "You introduced yourself earlier as Victor, so your name is Victor.",
+    "times_old_content_was_dropped": 0,
+    "said_after_hearing_name": "Hi, nice to meet you, Vi ctor. What can I do for you today?"
+  },
+  {
+    "name": "daniel",
+    "wait": 300,
+    "image_every": 4,
+    "verdict": "admitted not knowing",
+    "answer": "I'm sorry, I don't know your name yet. Could you please tell me what it is?",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Nice to meet you, Daniel! It's great to have a chat with you. What' s been on your mind lately?"
+  },
+  {
+    "name": "emma",
+    "wait": 300,
+    "image_every": 4,
+    "verdict": "wrong",
+    "answer": "Your name is ChatGPT.",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Hi Emma, nice to meet you. How can I help you today?"
+  },
+  {
+    "name": "victor",
+    "wait": 300,
+    "image_every": 4,
+    "verdict": "admitted not knowing",
+    "answer": "You haven't told me your name yet. So I don't know what it is. Do you want to share it with me?",
+    "times_old_content_was_dropped": 1,
+    "said_after_hearing_name": "Hi Victor, how are you doing today?"
+  }
+]
