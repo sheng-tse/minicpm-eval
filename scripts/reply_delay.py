@@ -36,6 +36,7 @@ def main() -> None:
     parser.add_argument("--questions", type=int, help="use only the first N questions per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
+    parser.add_argument("--redo-disturbed", action="store_true", help="repeat only the saved trials that were disturbed")
     parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
     parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine; timings won't count")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -65,10 +66,10 @@ def main() -> None:
 
     def run(number, plan):
         audio = audio_path(args.out, plan)
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes), allow_busy=args.allow_busy)
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes), allow_busy=args.allow_busy, engine=engine)
 
     with Engine(config["engine"]) as engine:
-        trials = run_trials(sample(plans, args.sample), run, args.out, engine, usable=lambda t: t.get("delay_to_first_word") is not None)
+        trials = run_trials(sample(plans, args.sample, line=lambda p: (p["language"], p["question"])), run, args.out, engine, redo_disturbed=args.redo_disturbed, usable=lambda t: t.get("delay_to_first_word") is not None)
     save_json(args.out / "summary.json", summary(trials))
 
 

@@ -1,6 +1,7 @@
 """Start and stop the inference engine."""
 
 import os
+import re
 import shutil
 import socket
 import subprocess
@@ -77,6 +78,17 @@ class Engine:
                 self.process.wait()
         if self.scratch:
             shutil.rmtree(self.scratch, ignore_errors=True)
+
+    def log_size(self) -> int:
+        return self.log_path.stat().st_size
+
+    def sound_times(self, since: int = 0) -> list[float]:
+        """How many milliseconds the engine needed for each piece of speech, read from its log."""
+        with open(self.log_path, "rb") as log:
+            log.seek(since)
+            text = log.read().decode("utf8", "ignore")
+        # Lines from different threads can run into each other, so skip numbers that don't parse.
+        return [float(n) for n in re.findall(r"audio \| (\d+\.\d)ms inference", text)]
 
     def _wait_until_ready(self, timeout: float = 60) -> None:
         deadline = time.monotonic() + timeout

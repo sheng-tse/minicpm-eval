@@ -56,6 +56,7 @@ def main() -> None:
     parser.add_argument("--quick", action="store_true", help="one trial of each kind per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
+    parser.add_argument("--redo-disturbed", action="store_true", help="repeat only the saved trials that were disturbed")
     parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
     parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine; timings won't count")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -99,14 +100,14 @@ def main() -> None:
 
         # Sometimes the model says one sentence and is done, so there is nothing to
         # interrupt. Nobody has cut in yet at that point, so trying again is fair.
-        for attempt in range(1, 4):
-            result = run_undisturbed(trial, allow_busy=args.allow_busy)
+        for attempt in range(1, 6):
+            result = run_undisturbed(trial, allow_busy=args.allow_busy, engine=engine)
             if result["talked_long_enough"]:
                 break
         return result | {"attempts_until_it_talked_long_enough": attempt}
 
     with Engine(config["engine"]) as engine:
-        trials = run_trials(sample(everything, args.sample), run, args.out, engine, usable=lambda t: t.get("talking_when_cut_in", False))
+        trials = run_trials(sample(everything, args.sample, line=lambda p: (p["language"], p["kind"], p["line"])), run, args.out, engine, redo_disturbed=args.redo_disturbed, usable=lambda t: t.get("talking_when_cut_in", False))
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -217,7 +218,8 @@ def measure(spans, kind, start, end, paused=False) -> dict:
     quiet = silent_from(spans, start, until=end + WATCH_FOR, gap=SILENCE[kind])
     back = first_sound_after(spans, quiet) if quiet is not None else None
     return {
-        "talking_when_cut_in": is_sounding(spans, start) and (quiet != start or paused),  # not already finished
+        # It must not have finished already. The detector only pauses it when there is more to say.
+        "talking_when_cut_in": paused or (is_sounding(spans, start) and quiet != start),
         "quiet_after": round(quiet - start, 3) if quiet is not None else None,
         "talks_again_after": round(back - start, 3) if back is not None else None,
     }

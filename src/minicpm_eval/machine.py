@@ -10,8 +10,11 @@ import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass
 
+from .engine import Engine
+
 MAX_CPU = 12  # percent of the whole machine
 MAX_GPU = 20
+SLOW_SOUND = 900  # milliseconds for about one second of speech; on a quiet machine it takes about 320
 
 
 @dataclass
@@ -60,8 +63,13 @@ def settled_load(measure: Callable[[], Load] = current_load, patience: int = 20)
     return load
 
 
-def run_undisturbed(trial: Callable[[], dict], attempts: int = 3, allow_busy: bool = False) -> dict:
+def run_undisturbed(
+    trial: Callable[[], dict], attempts: int = 3, allow_busy: bool = False, engine: Engine | None = None
+) -> dict:
     """Run `trial` with the machine quiet before and after, retrying if something else started.
+
+    Something can also start and finish in between. If `engine` is given, a moment
+    when it made speech far more slowly than usual counts as a disturbance too.
 
     The result says whether it was `undisturbed`, so a disturbed one can be left
     out, and how many tries it took. With `allow_busy` it runs right away, which is
@@ -71,13 +79,17 @@ def run_undisturbed(trial: Callable[[], dict], attempts: int = 3, allow_busy: bo
         return trial() | {"undisturbed": None}
     for attempt in range(1, attempts + 1):
         before = wait_until_quiet()
+        log_start = engine.log_size() if engine else 0
         result = trial()
         after = settled_load()
-        if after.quiet or attempt == attempts:
+        slow = [t for t in engine.sound_times(log_start) if t > SLOW_SOUND] if engine else []
+        if (after.quiet and not slow) or attempt == attempts:
             break
-        print(f"another program became busy (CPU {after.cpu:.0f}%, GPU {after.gpu:.0f}%), repeating", flush=True)
+        reason = f"speech slowed down to {max(slow):.0f} ms" if slow else f"CPU {after.cpu:.0f}%, GPU {after.gpu:.0f}%"
+        print(f"another program became busy ({reason}), repeating", flush=True)
     return result | {
-        "undisturbed": after.quiet,
+        "undisturbed": after.quiet and not slow,
+        "slow_moments": len(slow),
         "tries": attempt,
         "load_before": asdict(before),
         "load_after": asdict(after),

@@ -96,3 +96,20 @@ def test_sample_reaches_different_lines_of_a_repeating_list():
     assert len(picked) == 8 and len({p["line"] for p in picked}) >= 4
     assert picked == sample(plans, 8)
     assert sample(plans, None) == sample(plans, 100) == plans
+
+
+def test_sample_can_include_every_line():
+    plans = [{"line": i % 12} for i in range(48)]
+    picked = sample(plans, 5, line=lambda p: p["line"])
+    assert {p["line"] for p in picked} == set(range(12))
+    assert len(sample(plans, 20, line=lambda p: p["line"])) == 20
+
+
+def test_redo_repeats_only_disturbed_trials(tmp_path):
+    saved = [{"a": 0, "undisturbed": True}, {"a": 1, "undisturbed": False}, {"a": 2, "undisturbed": True}]
+    (tmp_path / "trials.json").write_text(json.dumps(saved))
+    calls = []
+    run = lambda number, plan: calls.append(number) or SPOKE | {"undisturbed": True}
+    trials = run_trials([{"a": i} for i in range(3)], run, tmp_path, FakeEngine(), redo_disturbed=True)
+    assert calls == [1]
+    assert all(t["undisturbed"] for t in trials) and [t["a"] for t in trials] == [0, 1, 2]

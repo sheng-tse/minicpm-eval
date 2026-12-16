@@ -19,15 +19,23 @@ def save_json(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
-def sample(plans: list[dict], count: int | None) -> list[dict]:
+def sample(plans: list[dict], count: int | None, line: Callable[[dict], object] | None = None) -> list[dict]:
     """Pick `count` plans to try out a run before doing all of it.
 
-    Even steps can keep landing on the same few lines when a list repeats, so pick
-    at random, but always the same ones.
+    If `line` is given, every different line is picked at least once, even if that
+    takes more than `count` plans. The rest are random, but always the same ones.
     """
     if not count or count >= len(plans):
         return plans
-    return [plans[i] for i in sorted(random.Random(1).sample(range(len(plans)), count))]
+    order = random.Random(1).sample(range(len(plans)), len(plans))
+    picked = []
+    if line is not None:
+        first = {}
+        for i in order:
+            first.setdefault(line(plans[i]), i)
+        picked = list(first.values())
+    picked += [i for i in order if i not in picked][: max(0, count - len(picked))]
+    return [plans[i] for i in sorted(picked)]
 
 
 class ResultsLookWrong(SystemExit):
@@ -64,6 +72,7 @@ def run_trials(
     engine: Engine,
     attempts: int = 3,
     usable: Callable[[dict], bool] = lambda t: True,
+    redo_disturbed: bool = False,
 ) -> list[dict]:
     """Run every plan, saving after each one, and return all results.
 
@@ -71,9 +80,19 @@ def run_trials(
     when a session ends while the model is talking, so restart it and try again.
     Any other failure is also retried and then recorded, so one bad trial can't
     end a long run. A run whose results stop making sense does end, see find_problem.
-    `usable` says whether a trial counts towards the result.
+    `usable` says whether a trial counts towards the result. `redo_disturbed`
+    repeats only the saved trials that something disturbed, and keeps the rest.
     """
     path = folder / "trials.json"
+    if redo_disturbed:
+        trials = json.loads(path.read_text())
+        todo = [i for i, t in enumerate(trials) if t.get("undisturbed") is False or "error" in t]
+        print(f"redoing {len(todo)} of {len(trials)} trials", flush=True)
+        for i in todo:
+            trials[i] = _try(plans[i], i, run, engine, attempts)
+            print(trials[i], flush=True)
+            save_json(path, trials)
+        return trials
     unfinished = path.exists() and not (folder / "summary.json").exists()
     trials = json.loads(path.read_text()) if unfinished else []
     # An old summary would make a crash look like a finished run.
@@ -83,26 +102,32 @@ def run_trials(
     for number, plan in enumerate(plans):
         if number < len(trials):
             continue
-        for attempt in range(1, attempts + 1):
-            try:
-                trial = plan | run(number, plan)
-                if said_nothing(trial):
-                    # Try again on the same engine. Restarting it could hide a fault that builds up.
-                    print(f"trial {number}: the model said nothing, trying once more", flush=True)
-                    trial = plan | run(number, plan) | {"first_try_was_silent": True}
-                break
-            except Exception as error:
-                if not isinstance(error, EngineStuck):
-                    traceback.print_exc()
-                print(f"trial {number}: {error}; restarting the engine", flush=True)
-                trial = plan | {"error": f"{type(error).__name__}: {error}"}
-                engine.restart()
+        trial = _try(plan, number, run, engine, attempts)
         trials.append(trial)
         print(trial, flush=True)
         save_json(path, trials)
         if problem := find_problem(trials, usable):
             raise ResultsLookWrong(f"after {len(trials)} of {len(plans)} trials, {problem}")
     return trials
+
+
+def _try(plan: dict, number: int, run: Callable[[int, dict], dict], engine: Engine, attempts: int) -> dict:
+    """Run one trial, restarting the engine and trying again if it fails."""
+    for attempt in range(1, attempts + 1):
+        try:
+            trial = plan | run(number, plan)
+            if said_nothing(trial):
+                # Try again on the same engine. Restarting it could hide a fault that builds up.
+                print(f"trial {number}: the model said nothing, trying once more", flush=True)
+                trial = plan | run(number, plan) | {"first_try_was_silent": True}
+            break
+        except Exception as error:
+            if not isinstance(error, EngineStuck):
+                traceback.print_exc()
+            print(f"trial {number}: {error}; restarting the engine", flush=True)
+            trial = plan | {"error": f"{type(error).__name__}: {error}"}
+            engine.restart()
+    return trial
 
 
 def save_conversation(path: Path, session: Session) -> None:

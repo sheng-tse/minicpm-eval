@@ -33,8 +33,16 @@ CARRY_ON = re.compile(
 CARRY_ON_CHINESE = re.compile(r"^[\s阿嗯啊哦噢喔唔呃哈对對是的好行知道了解原来來如此这這样樣，。、！？,.!?]*$")
 
 
+# A single Chinese syllable such as 嗯 or 对 is heard as many different characters, so
+# any lone character means carry on, except the few that ask for something.
+ONE_CHARACTER = re.compile(r"^\W*[\u3400-\u9fff]\W*$")
+STOP_CHARACTERS = set("停等别別喂不慢")
+
+
 def means_carry_on(words: str) -> bool:
     """Whether the words only show that someone is listening."""
+    if ONE_CHARACTER.match(words):
+        return not STOP_CHARACTERS & set(words)
     return bool(CARRY_ON.match(words) or CARRY_ON_CHINESE.match(words))
 
 

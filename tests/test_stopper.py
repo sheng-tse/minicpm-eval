@@ -5,13 +5,13 @@ from minicpm_eval.stopper import Stopper, means_carry_on
 from minicpm_eval.timing import load_speech
 
 
-@pytest.mark.parametrize("words", ["Uh-huh.", "阿哈", "Aha", "Mm-hmm", "Okay.", "Yeah, right.", "I see.", "Oh, okay.", "嗯。", "对，对。", "對", "了解", "原來如此。", "", "..."])
+@pytest.mark.parametrize("words", ["Uh-huh.", "阿哈", "Aha", "Mm-hmm", "Okay.", "Yeah, right.", "I see.", "Oh, okay.", "嗯。", "对，对。", "對", "恩", "你", "了解", "原來如此。", "", "..."])
 def test_carry_on(words):
     assert means_carry_on(words)
 
 
 @pytest.mark.parametrize(
-    "words", ["Wait, stop.", "Okay, stop.", "Excuse me", "No.", "Right, but where is it?", "等一下", "好了，停。", "Stop"]
+    "words", ["Wait, stop.", "Okay, stop.", "Excuse me", "No.", "Right, but where is it?", "等一下", "好了，停。", "停！", "等", "Stop"]
 )
 def test_stop(words):
     assert not means_carry_on(words)

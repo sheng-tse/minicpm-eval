@@ -50,7 +50,8 @@
     "load_after": {
       "cpu": 1.1,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -106,7 +107,8 @@
     "load_after": {
       "cpu": 2.4,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -159,7 +161,8 @@
     "load_after": {
       "cpu": 2.7,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -213,7 +216,8 @@
     "load_after": {
       "cpu": 2.4,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -266,7 +270,8 @@
     "load_after": {
       "cpu": 3.4,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -319,7 +324,8 @@
     "load_after": {
       "cpu": 2.6,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -373,7 +379,8 @@
     "load_after": {
       "cpu": 4.6,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -419,7 +426,7 @@
     "quiet_after": 9.76,
     "talks_again_after": null,
     "heard": "Alright, let me tell you about this lighthouse keeper and his cat. Back in the old days, there was a small coastal village where the sea waves cr- That time. Sorry about that. It's right-",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.9,
@@ -428,7 +435,8 @@
     "load_after": {
       "cpu": 2.2,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 5
   },
   {
     "language": "en",
@@ -473,7 +481,7 @@
     "quiet_after": null,
     "talks_again_after": null,
     "heard": "Once upon a time on the edge of the sea there was a small that had stood for over a hut. It was white, bit weathered, light still shed every night. As home, keeper was a man named Sila, had lived alone, his cat, with twenty years. His wife passed.",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.4,
@@ -482,7 +490,8 @@
     "load_after": {
       "cpu": 2.7,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 6
   },
   {
     "language": "en",
@@ -526,7 +535,7 @@
     "quiet_after": 6.64,
     "talks_again_after": null,
     "heard": "once upon a time there was this lighthouse keeper named henry who lived in a lonely place on the rocky coast on the rocky coast on the hundry who was his old",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.5,
@@ -535,7 +544,8 @@
     "load_after": {
       "cpu": 3.2,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 1
   },
   {
     "language": "en",
@@ -581,7 +591,8 @@
     "load_after": {
       "cpu": 3.1,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -634,7 +645,8 @@
     "load_after": {
       "cpu": 2.4,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -680,7 +692,7 @@
     "quiet_after": 4.36,
     "talks_again_after": null,
     "heard": "Once upon a time, in a quiet coastal village, there lived a lighthouse keeper named Thomas who had spent over 40 years keep whiskers.",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.3,
@@ -689,7 +701,8 @@
     "load_after": {
       "cpu": 2.7,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 1
   },
   {
     "language": "en",
@@ -736,7 +749,7 @@
     "quiet_after": null,
     "talks_again_after": null,
     "heard": "Once upon a time, on the edge of the world, there stood a lonely lighthouse perched on a rocky cliff for Ao. There stood a lonely lighthouse, poused on a rocky cliff. Their sea roared and the wind howled. Who had lived there for more than thirty years from the east.",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.4,
@@ -745,7 +758,8 @@
     "load_after": {
       "cpu": 2.7,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 1
   },
   {
     "language": "en",
@@ -798,7 +812,8 @@
     "load_after": {
       "cpu": 2.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -851,7 +866,8 @@
     "load_after": {
       "cpu": 2.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -904,7 +920,8 @@
     "load_after": {
       "cpu": 3.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -956,7 +973,8 @@
     "load_after": {
       "cpu": 4.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1011,7 +1029,8 @@
     "load_after": {
       "cpu": 2.8,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1065,7 +1084,8 @@
     "load_after": {
       "cpu": 2.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1119,7 +1139,8 @@
     "load_after": {
       "cpu": 2.5,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1172,7 +1193,8 @@
     "load_after": {
       "cpu": 2.8,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1224,7 +1246,8 @@
     "load_after": {
       "cpu": 2.2,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1269,7 +1292,7 @@
     "quiet_after": null,
     "talks_again_after": null,
     "heard": "Once upon a time on a wild coast, there was an old lighthouse standing tall against the wind and spray it stood the stones. His only companion was a cat named...",
-    "undisturbed": true,
+    "undisturbed": false,
     "tries": 1,
     "load_before": {
       "cpu": 2.5,
@@ -1278,6 +1301,7 @@
     "load_after": {
       "cpu": 2.7,
       "gpu": 0.0
-    }
+    },
+    "slow_moments": 1
   }
 ]

@@ -34,3 +34,20 @@ def test_the_engine_finishing_its_own_speech_is_not_a_disturbance(monkeypatch):
     loads = iter([engine_tail, engine_tail, QUIET])
     assert settled_load(lambda: next(loads)) == QUIET
     assert settled_load(lambda: engine_tail, patience=3) == engine_tail
+
+
+class FakeEngine:
+    def __init__(self, *times):
+        self.times = iter(times)
+
+    def log_size(self):
+        return 0
+
+    def sound_times(self, since):
+        return next(self.times)
+
+
+def test_a_slow_moment_in_the_middle_counts_as_a_disturbance(monkeypatch):
+    use_loads(monkeypatch, QUIET, QUIET)
+    result = run_undisturbed(lambda: {}, engine=FakeEngine([320, 1800, 330], [320, 310]))
+    assert result["tries"] == 2 and result["undisturbed"] and result["slow_moments"] == 0

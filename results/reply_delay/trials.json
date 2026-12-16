@@ -42,7 +42,8 @@
       "cpu": 6.5,
       "gpu": 10.0
     },
-    "delay_to_first_word": 3.24
+    "delay_to_first_word": 3.24,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -87,7 +88,8 @@
       "cpu": 5.6,
       "gpu": 0.0
     },
-    "delay_to_first_word": 3.28
+    "delay_to_first_word": 3.28,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -132,7 +134,8 @@
       "cpu": 5.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 3.0
+    "delay_to_first_word": 3.0,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -177,7 +180,8 @@
       "cpu": 4.4,
       "gpu": 11.0
     },
-    "delay_to_first_word": 2.86
+    "delay_to_first_word": 2.86,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -221,7 +225,8 @@
       "cpu": 5.6,
       "gpu": 11.0
     },
-    "delay_to_first_word": 1.48
+    "delay_to_first_word": 1.48,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -265,7 +270,8 @@
       "cpu": 5.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.32
+    "delay_to_first_word": 2.32,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -309,7 +315,8 @@
       "cpu": 5.7,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.02
+    "delay_to_first_word": 2.02,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -353,7 +360,8 @@
       "cpu": 7.2,
       "gpu": 0.0
     },
-    "delay_to_first_word": null
+    "delay_to_first_word": null,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -397,7 +405,8 @@
       "cpu": 6.0,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.7
+    "delay_to_first_word": 2.7,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -441,7 +450,8 @@
       "cpu": 5.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.64
+    "delay_to_first_word": 2.64,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -487,7 +497,8 @@
       "cpu": 5.6,
       "gpu": 0.0
     },
-    "delay_to_first_word": 3.36
+    "delay_to_first_word": 3.36,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -532,7 +543,8 @@
       "cpu": 5.7,
       "gpu": 11.0
     },
-    "delay_to_first_word": 3.18
+    "delay_to_first_word": 3.18,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -577,7 +589,8 @@
       "cpu": 6.3,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.98
+    "delay_to_first_word": 2.98,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -622,7 +635,8 @@
       "cpu": 5.7,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.8
+    "delay_to_first_word": 2.8,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -667,7 +681,8 @@
       "cpu": 5.3,
       "gpu": 11.0
     },
-    "delay_to_first_word": 2.5
+    "delay_to_first_word": 2.5,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -712,7 +727,8 @@
       "cpu": 4.8,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.28
+    "delay_to_first_word": 3.28,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -757,7 +773,8 @@
       "cpu": 6.2,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.14
+    "delay_to_first_word": 2.14,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -802,7 +819,8 @@
       "cpu": 5.2,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.78
+    "delay_to_first_word": 2.78,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -847,7 +865,8 @@
       "cpu": 4.8,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.72
+    "delay_to_first_word": 2.72,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -892,7 +911,8 @@
       "cpu": 4.8,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.52
+    "delay_to_first_word": 2.52,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -938,7 +958,8 @@
       "cpu": 6.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.32
+    "delay_to_first_word": 3.32,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -984,7 +1005,8 @@
       "cpu": 4.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.02
+    "delay_to_first_word": 3.02,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1029,7 +1051,8 @@
       "cpu": 5.2,
       "gpu": 13.0
     },
-    "delay_to_first_word": 4.6
+    "delay_to_first_word": 4.6,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1074,7 +1097,8 @@
       "cpu": 5.1,
       "gpu": 11.0
     },
-    "delay_to_first_word": 3.38
+    "delay_to_first_word": 3.38,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1119,7 +1143,8 @@
       "cpu": 5.2,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.66
+    "delay_to_first_word": 3.66,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1164,7 +1189,8 @@
       "cpu": 4.9,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.92
+    "delay_to_first_word": 2.92,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1209,7 +1235,8 @@
       "cpu": 4.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.22
+    "delay_to_first_word": 3.22,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1253,7 +1280,8 @@
       "cpu": 4.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.02
+    "delay_to_first_word": 2.02,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1297,7 +1325,8 @@
       "cpu": 4.3,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.68
+    "delay_to_first_word": 3.68,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1341,7 +1370,8 @@
       "cpu": 4.5,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.72
+    "delay_to_first_word": 3.72,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1386,7 +1416,8 @@
       "cpu": 4.1,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.44
+    "delay_to_first_word": 3.44,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1431,7 +1462,8 @@
       "cpu": 5.5,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.06
+    "delay_to_first_word": 3.06,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1476,7 +1508,8 @@
       "cpu": 7.1,
       "gpu": 12.0
     },
-    "delay_to_first_word": 1.94
+    "delay_to_first_word": 1.94,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1521,7 +1554,8 @@
       "cpu": 4.9,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.68
+    "delay_to_first_word": 2.68,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1565,7 +1599,8 @@
       "cpu": 4.9,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.64
+    "delay_to_first_word": 3.64,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1610,7 +1645,8 @@
       "cpu": 5.3,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.34
+    "delay_to_first_word": 2.34,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1655,7 +1691,8 @@
       "cpu": 4.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 1.74
+    "delay_to_first_word": 1.74,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1700,7 +1737,8 @@
       "cpu": 4.3,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.86
+    "delay_to_first_word": 2.86,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1744,7 +1782,8 @@
       "cpu": 4.9,
       "gpu": 13.0
     },
-    "delay_to_first_word": 2.74
+    "delay_to_first_word": 2.74,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1788,7 +1827,8 @@
       "cpu": 5.0,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.64
+    "delay_to_first_word": 2.64,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1832,7 +1872,8 @@
       "cpu": 4.8,
       "gpu": 12.0
     },
-    "delay_to_first_word": 4.2
+    "delay_to_first_word": 4.2,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1876,7 +1917,8 @@
       "cpu": 5.1,
       "gpu": 11.0
     },
-    "delay_to_first_word": 3.22
+    "delay_to_first_word": 3.22,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1920,7 +1962,8 @@
       "cpu": 5.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 3.12
+    "delay_to_first_word": 3.12,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -1964,7 +2007,8 @@
       "cpu": 5.2,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.66
+    "delay_to_first_word": 2.66,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2008,7 +2052,8 @@
       "cpu": 5.1,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.58
+    "delay_to_first_word": 2.58,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2053,7 +2098,8 @@
       "cpu": 5.1,
       "gpu": 13.0
     },
-    "delay_to_first_word": 3.38
+    "delay_to_first_word": 3.38,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2098,7 +2144,8 @@
       "cpu": 5.0,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.1
+    "delay_to_first_word": 2.1,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2142,7 +2189,8 @@
       "cpu": 4.9,
       "gpu": 12.0
     },
-    "delay_to_first_word": 1.84
+    "delay_to_first_word": 1.84,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2186,7 +2234,8 @@
       "cpu": 5.4,
       "gpu": 11.0
     },
-    "delay_to_first_word": 2.82
+    "delay_to_first_word": 2.82,
+    "slow_moments": 0
   },
   {
     "language": "en",
@@ -2230,7 +2279,8 @@
       "cpu": 5.0,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.46
+    "delay_to_first_word": 2.46,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2275,7 +2325,8 @@
       "cpu": 5.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.22
+    "delay_to_first_word": 2.22,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2320,7 +2371,8 @@
       "cpu": 4.8,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.12
+    "delay_to_first_word": 3.12,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2365,7 +2417,8 @@
       "cpu": 4.8,
       "gpu": 0.0
     },
-    "delay_to_first_word": 1.92
+    "delay_to_first_word": 1.92,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2409,7 +2462,8 @@
       "cpu": 4.8,
       "gpu": 13.0
     },
-    "delay_to_first_word": 2.74
+    "delay_to_first_word": 2.74,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2453,7 +2507,8 @@
       "cpu": 5.1,
       "gpu": 12.0
     },
-    "delay_to_first_word": 4.5
+    "delay_to_first_word": 4.5,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2499,7 +2554,8 @@
       "cpu": 5.3,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.22
+    "delay_to_first_word": 2.22,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2545,7 +2601,8 @@
       "cpu": 4.9,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.16
+    "delay_to_first_word": 3.16,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2591,7 +2648,8 @@
       "cpu": 4.7,
       "gpu": 13.0
     },
-    "delay_to_first_word": 2.9
+    "delay_to_first_word": 2.9,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2636,7 +2694,8 @@
       "cpu": 5.5,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.74
+    "delay_to_first_word": 2.74,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2681,7 +2740,8 @@
       "cpu": 5.3,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.56
+    "delay_to_first_word": 2.56,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2727,7 +2787,8 @@
       "cpu": 4.4,
       "gpu": 13.0
     },
-    "delay_to_first_word": 2.36
+    "delay_to_first_word": 2.36,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2772,7 +2833,8 @@
       "cpu": 4.5,
       "gpu": 0.0
     },
-    "delay_to_first_word": 3.26
+    "delay_to_first_word": 3.26,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2817,7 +2879,8 @@
       "cpu": 4.8,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.0
+    "delay_to_first_word": 2.0,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2862,7 +2925,8 @@
       "cpu": 5.1,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.14
+    "delay_to_first_word": 2.14,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2907,7 +2971,8 @@
       "cpu": 4.6,
       "gpu": 13.0
     },
-    "delay_to_first_word": 2.7
+    "delay_to_first_word": 2.7,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2952,7 +3017,8 @@
       "cpu": 4.7,
       "gpu": 12.0
     },
-    "delay_to_first_word": 3.88
+    "delay_to_first_word": 3.88,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -2997,7 +3063,8 @@
       "cpu": 4.9,
       "gpu": 0.0
     },
-    "delay_to_first_word": 2.22
+    "delay_to_first_word": 2.22,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -3041,7 +3108,8 @@
       "cpu": 5.2,
       "gpu": 13.0
     },
-    "delay_to_first_word": 1.74
+    "delay_to_first_word": 1.74,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -3085,7 +3153,8 @@
       "cpu": 5.2,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.68
+    "delay_to_first_word": 2.68,
+    "slow_moments": 0
   },
   {
     "language": "zh",
@@ -3129,6 +3198,7 @@
       "cpu": 4.5,
       "gpu": 12.0
     },
-    "delay_to_first_word": 2.56
+    "delay_to_first_word": 2.56,
+    "slow_moments": 0
   }
 ]

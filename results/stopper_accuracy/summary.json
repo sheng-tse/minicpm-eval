@@ -1,0 +1,73 @@
+{
+  "interruption": {
+    "right": 324,
+    "total": 324
+  },
+  "acknowledgement": {
+    "right": 320,
+    "total": 324
+  },
+  "seconds_until_paused": {
+    "median": 0.22,
+    "p95": 0.3
+  },
+  "lines": {
+    "speech/en/interruption/actually": {
+      "stop": 36
+    },
+    "speech/en/interruption/hold_on": {
+      "stop": 36
+    },
+    "speech/en/interruption/other": {
+      "stop": 36
+    },
+    "speech/en/interruption/restroom": {
+      "stop": 36
+    },
+    "speech/en/interruption/stop": {
+      "stop": 36
+    },
+    "speech/zh/interruption/restroom": {
+      "stop": 36
+    },
+    "speech/zh/interruption/stop": {
+      "stop": 36
+    },
+    "speech/en/acknowledgement/i_see": {
+      "resume": 35,
+      "stop": 1
+    },
+    "speech/en/acknowledgement/okay": {
+      "resume": 36
+    },
+    "speech/en/acknowledgement/right": {
+      "resume": 33,
+      "stop": 3
+    },
+    "speech/en/acknowledgement/uh_huh": {
+      "resume": 36
+    },
+    "speech/en/acknowledgement/yeah": {
+      "resume": 36
+    },
+    "speech/zh/acknowledgement/dui": {
+      "resume": 36
+    },
+    "speech/zh/acknowledgement/en": {
+      "resume": 36
+    },
+    "recordings/en/interruption/actually": {
+      "stop": 36
+    },
+    "recordings/en/interruption/restroom": {
+      "stop": 36
+    },
+    "recordings/en/acknowledgement/mm": {
+      "ignored": 10,
+      "resume": 26
+    },
+    "recordings/en/acknowledgement/okay": {
+      "resume": 36
+    }
+  }
+}
