@@ -243,7 +243,7 @@ def summary(trials: list[dict]) -> dict:
                     "valid": len(valid),
                     "went_quiet": len(stopped),
                     "went_quiet_within_1_s_and_let_go": sum(
-                        t["quiet_after"] <= 1 and not t["went_back_to_old_reply"] for t in stopped
+                        t["quiet_after"] <= 1 and not t.get("went_back_to_old_reply") for t in stopped
                     ),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),
                     "replied": sum(t.get("replied", False) for t in valid),

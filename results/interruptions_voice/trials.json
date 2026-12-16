@@ -51,7 +51,9 @@
       "cpu": 1.1,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -108,7 +110,9 @@
       "cpu": 2.4,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -162,7 +166,9 @@
       "cpu": 2.7,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -217,7 +223,9 @@
       "cpu": 2.4,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -271,7 +279,9 @@
       "cpu": 3.4,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -325,7 +335,9 @@
       "cpu": 2.6,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -380,7 +392,9 @@
       "cpu": 4.6,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -436,7 +450,9 @@
       "cpu": 2.2,
       "gpu": 0.0
     },
-    "slow_moments": 5
+    "slow_moments": 5,
+    "went_back_to_old_reply": false,
+    "replied": true
   },
   {
     "language": "en",
@@ -491,7 +507,9 @@
       "cpu": 2.7,
       "gpu": 0.0
     },
-    "slow_moments": 6
+    "slow_moments": 6,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -545,7 +563,9 @@
       "cpu": 3.2,
       "gpu": 0.0
     },
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -646,7 +666,9 @@
       "cpu": 2.4,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -702,7 +724,9 @@
       "cpu": 2.7,
       "gpu": 0.0
     },
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -759,7 +783,9 @@
       "cpu": 2.7,
       "gpu": 0.0
     },
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -813,7 +839,9 @@
       "cpu": 2.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -867,7 +895,9 @@
       "cpu": 2.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -921,7 +951,9 @@
       "cpu": 3.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -974,7 +1006,9 @@
       "cpu": 4.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1030,7 +1064,9 @@
       "cpu": 2.8,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1085,7 +1121,9 @@
       "cpu": 2.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1140,7 +1178,9 @@
       "cpu": 2.5,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1194,7 +1234,9 @@
       "cpu": 2.8,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1247,7 +1289,9 @@
       "cpu": 2.2,
       "gpu": 0.0
     },
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1302,6 +1346,8 @@
       "cpu": 2.7,
       "gpu": 0.0
     },
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": false,
+    "replied": false
   }
 ]

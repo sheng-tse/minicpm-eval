@@ -50,7 +50,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -106,7 +108,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -160,7 +164,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -214,7 +220,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": true
   },
   {
     "language": "en",
@@ -268,7 +276,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -322,7 +332,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 3
+    "slow_moments": 3,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -376,7 +388,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 11
+    "slow_moments": 11,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -433,7 +447,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 10
+    "slow_moments": 10,
+    "went_back_to_old_reply": false,
+    "replied": true
   },
   {
     "language": "en",
@@ -489,7 +505,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 10
+    "slow_moments": 10,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -545,7 +563,9 @@
       "gpu": 0.0
     },
     "answered": false,
-    "slow_moments": 5
+    "slow_moments": 5,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -600,7 +620,9 @@
       "gpu": 12.0
     },
     "answered": false,
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -655,7 +677,9 @@
       "gpu": 12.0
     },
     "answered": false,
-    "slow_moments": 1
+    "slow_moments": 1,
+    "went_back_to_old_reply": false,
+    "replied": true
   },
   {
     "language": "en",
@@ -709,7 +733,9 @@
       "gpu": 20.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -809,7 +835,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -860,7 +888,9 @@
       "gpu": 13.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -914,7 +944,9 @@
       "gpu": 13.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -966,7 +998,9 @@
       "gpu": 12.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1018,7 +1052,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1070,7 +1106,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1123,7 +1161,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1175,7 +1215,9 @@
       "gpu": 10.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1229,7 +1271,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1281,7 +1325,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1334,7 +1380,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1388,7 +1436,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1441,7 +1491,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1493,7 +1545,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1547,7 +1601,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1599,7 +1655,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1651,7 +1709,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1703,7 +1763,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1756,7 +1818,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1807,7 +1871,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "en",
@@ -1859,7 +1925,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "en",
@@ -1911,7 +1979,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "zh",
@@ -1965,7 +2035,9 @@
       "gpu": 10.0
     },
     "answered": false,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2021,7 +2093,9 @@
       "gpu": 11.0
     },
     "answered": true,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": true
   },
   {
     "language": "zh",
@@ -2074,7 +2148,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2127,7 +2203,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2179,7 +2257,9 @@
       "gpu": 10.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2230,7 +2310,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2281,7 +2363,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2332,7 +2416,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": false,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2385,7 +2471,9 @@
       "gpu": 11.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2484,7 +2572,9 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   },
   {
     "language": "zh",
@@ -2536,6 +2626,8 @@
       "gpu": 0.0
     },
     "answered": null,
-    "slow_moments": 0
+    "slow_moments": 0,
+    "went_back_to_old_reply": true,
+    "replied": false
   }
 ]

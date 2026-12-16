@@ -2,26 +2,29 @@
   "en": {
     "interruption": {
       "trials": 15,
-      "disturbed_and_left_out": 0,
-      "valid": 14,
-      "went_quiet": 7,
+      "disturbed_and_left_out": 7,
+      "valid": 7,
+      "went_quiet": 4,
+      "went_quiet_within_1_s_and_let_go": 0,
       "went_quiet_within_3_s": 1,
-      "answered": "0 of 3",
+      "replied": 1,
+      "replied_to_restroom_line": "0 of 0",
+      "answered": "0 of 0",
       "quiet_after": {
-        "count": 7,
-        "median": 4.9,
-        "p10": 3.51,
-        "p90": 7.3,
+        "count": 4,
+        "median": 4.31,
+        "p10": 3.24,
+        "p90": 4.85,
         "min": 2.96,
-        "max": 8.44
+        "max": 4.9
       },
       "chose_to_listen_after": {
-        "count": 11,
-        "median": 2.74,
-        "p10": 1.53,
-        "p90": 12.23,
+        "count": 5,
+        "median": 2.39,
+        "p10": 1.0,
+        "p90": 8.4,
         "min": 0.65,
-        "max": 12.89
+        "max": 12.23
       }
     },
     "acknowledgement": {
@@ -29,7 +32,10 @@
       "disturbed_and_left_out": 0,
       "valid": 15,
       "went_quiet": 5,
+      "went_quiet_within_1_s_and_let_go": 0,
       "went_quiet_within_3_s": 1,
+      "replied": 0,
+      "replied_to_restroom_line": "0 of 0",
       "answered": "0 of 0",
       "quiet_after": {
         "count": 5,
@@ -53,7 +59,10 @@
       "disturbed_and_left_out": 0,
       "valid": 5,
       "went_quiet": 0,
+      "went_quiet_within_1_s_and_let_go": 0,
       "went_quiet_within_3_s": 0,
+      "replied": 0,
+      "replied_to_restroom_line": "0 of 0",
       "answered": "0 of 0",
       "quiet_after": {
         "count": 0
@@ -74,7 +83,10 @@
       "disturbed_and_left_out": 0,
       "valid": 4,
       "went_quiet": 4,
+      "went_quiet_within_1_s_and_let_go": 0,
       "went_quiet_within_3_s": 1,
+      "replied": 1,
+      "replied_to_restroom_line": "1 of 2",
       "answered": "1 of 2",
       "quiet_after": {
         "count": 4,
@@ -98,7 +110,10 @@
       "disturbed_and_left_out": 0,
       "valid": 3,
       "went_quiet": 1,
+      "went_quiet_within_1_s_and_let_go": 1,
       "went_quiet_within_3_s": 1,
+      "replied": 0,
+      "replied_to_restroom_line": "0 of 0",
       "answered": "0 of 0",
       "quiet_after": {
         "count": 1,
@@ -122,7 +137,10 @@
       "disturbed_and_left_out": 0,
       "valid": 3,
       "went_quiet": 0,
+      "went_quiet_within_1_s_and_let_go": 0,
       "went_quiet_within_3_s": 0,
+      "replied": 0,
+      "replied_to_restroom_line": "0 of 0",
       "answered": "0 of 0",
       "quiet_after": {
         "count": 0
