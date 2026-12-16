@@ -3,6 +3,7 @@
 [voices]
 en = "Samantha"
 zh = "Tingting"
+crowd = ["Daniel", "Karen", "Moira", "Rishi", "Fred", "Kathy", "Ralph", "Junior"]  # one per line in [crowd.en]
 
 # Short questions a visitor might ask, used to time replies.
 [question.en]
@@ -73,3 +74,14 @@ victor = "Hi, my name is Victor."
 
 [memory_question.en]
 name = "What is my name?"
+
+# People nearby who are not talking to the avatar. All of them together make the crowd.
+[crowd.en]
+lunch = "I was thinking we could get lunch after this, maybe that noodle place near the station, if it isn't too busy."
+train = "The train was late again this morning, so I ended up standing on the platform for almost half an hour."
+weekend = "We drove up to the lake last weekend and the weather was perfect, but the kids got bored after an hour."
+work = "She said the meeting moved to Thursday, so now I have to finish the whole presentation by tomorrow night."
+movie = "I really liked the first half of the movie, but then it just went on and on and I almost fell asleep."
+shopping = "Did you see the price of those shoes, I could buy two pairs for that much money at the other shop."
+phone = "My phone keeps running out of battery by the afternoon, so I think it's finally time to get a new one."
+garden = "The tomatoes came out great this year, we had so many that we gave bags of them to all the neighbors."

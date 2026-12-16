@@ -25,11 +25,11 @@ def main() -> None:
     }
     for kind, languages in prompts.items():
         for language, lines in languages.items():
-            for name, text in lines.items():
+            for number, (name, text) in enumerate(lines.items()):
                 path = ROOT / "data" / "speech" / kind / language / f"{name}.wav"
                 if path.exists():
                     continue  # delete a file to make it again
-                speech = speak(text, voices[language])
+                speech = speak(text, voices["crowd"][number] if kind == "crowd" else voices[language])
                 write_wav(path, speech, INPUT_RATE)
                 print(f"{path.relative_to(ROOT)}  {len(speech) / INPUT_RATE:.2f} s")
 

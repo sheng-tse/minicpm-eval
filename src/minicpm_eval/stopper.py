@@ -7,9 +7,13 @@ This runs beside it and needs no training:
 2. Find out what they said. A short "uh-huh" or "okay" means carry on.
 3. Anything else means stop: drop the speech that is still waiting, and have the
    model listen until the person has finished.
+
+People nearby talk too. The visitor is the closest one, so a voice that is clearly
+quieter than the visitor was while asking is left alone.
 """
 
 import re
+from collections import deque
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
@@ -24,6 +28,8 @@ VOICE = 0.5  # how sure the detector must be that it hears a voice
 PAUSE_AFTER = 0.19  # seconds of voice before pausing
 JUDGE_AFTER = 0.9  # seconds of talking before deciding, if they haven't finished
 FINISHED_AFTER = 0.35  # seconds of quiet that mean they have finished
+GIVE_UP_AFTER = 2.5  # seconds of talking without a recognizable word, such as a murmuring crowd
+QUIETER = 6  # dB below the visitor that make a voice someone else's
 
 CARRY_ON = re.compile(
     r"^(?:\W*\b(?:a+h+a+|uh+|huh|uh-?huh|mm+|hmm+|mhm+|mm-?hmm+|hm+|oh|ah+|okay|ok|k|yeah|yes|yep|yup|right|sure|"
@@ -71,6 +77,9 @@ class Stopper:
         self._recent: list[bool] = []
         self._spoken: list[np.ndarray] = []
         self._quiet = self._time = 0.0
+        self._visitor: deque[float] = deque(maxlen=round(5 * INPUT_RATE / FRAME))  # how loud they were
+        self._levels: deque[float] = deque(maxlen=round(0.3 * INPUT_RATE / FRAME))
+        self._murmur: float | None = None  # how loud the voices are that turned out not to say anything
 
     def model_should_listen(self) -> bool:
         """Whether to make the model listen during the second being sent now.
@@ -98,21 +107,33 @@ class Stopper:
         self._time += length
         self._quiet = 0.0 if voice else self._quiet + length
         self._recent = (self._recent + [voice])[-round(0.3 / length) :]
+        level = float((frame**2).mean())
+        self._levels.append(level if voice else 0.0)
+        if voice and not avatar_talking:
+            self._visitor.append(level)
+        if self._quiet > 1.5:
+            self._murmur = None
         # Keep a little sound from before the voice started, so no word is cut.
         self._spoken.append(frame)
         if self.state == "idle":
             self._spoken = self._spoken[-round(0.5 / length) :]
 
         self.person_talking = self._quiet < FINISHED_AFTER and any(self._recent)
-        if self.state == "idle" and avatar_talking and sum(self._recent) * length >= PAUSE_AFTER:
+        talking = sum(self._recent) * length >= PAUSE_AFTER
+        if self.state == "idle" and avatar_talking and talking and self._is_close_by():
             self.state = "judging"
-            self._started = self._time
+            self._started = self._paused = self._time
+            self._loudest = 0.0
             return self._note("pause")
         if self.state == "judging":
+            self._loudest = max(self._loudest, self._loudness())
             finished = self._quiet >= FINISHED_AFTER
             if finished or self._time - self._started >= JUDGE_AFTER:
                 words = self.transcribe(np.concatenate(self._spoken))
-                if means_carry_on(words) and not finished:
+                endless = self._time - self._paused >= GIVE_UP_AFTER
+                if means_carry_on(words) and endless:
+                    self._murmur = self._loudest
+                elif means_carry_on(words) and not finished:
                     self._started = self._time  # "okay, ..." may go on, so listen a little longer
                     return None
                 self.state = "idle" if means_carry_on(words) else "stopped"
@@ -121,6 +142,18 @@ class Stopper:
         if self.state == "stopped" and self._quiet >= FINISHED_AFTER:
             self.state = "idle"
         return None
+
+    def _loudness(self) -> float:
+        """Average power of the voice in the last moment."""
+        voiced = [level for level in self._levels if level]
+        return sum(voiced) / len(voiced) if voiced else 0.0
+
+    def _is_close_by(self) -> bool:
+        """Whether this voice is loud enough to be the visitor's."""
+        loudness, quieter = self._loudness(), 10 ** (-QUIETER / 10)
+        if self._murmur is not None and loudness < 2 * self._murmur:  # 3 dB louder stands out
+            return False
+        return not self._visitor or loudness >= quieter * sum(self._visitor) / len(self._visitor)
 
     def _note(self, action: str, words: str = "") -> str:
         self.events.append({"time": round(self._time, 3), "action": action} | ({"words": words} if words else {}))

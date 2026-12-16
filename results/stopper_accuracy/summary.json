@@ -1,73 +1,76 @@
 {
   "interruption": {
-    "right": 324,
-    "total": 324
+    "right": 243,
+    "total": 243
   },
   "acknowledgement": {
-    "right": 320,
-    "total": 324
+    "right": 240,
+    "total": 243
+  },
+  "people_nearby": {
+    "right": 144,
+    "total": 144
   },
   "seconds_until_paused": {
-    "median": 0.22,
+    "median": 0.21,
     "p95": 0.3
   },
   "lines": {
     "speech/en/interruption/actually": {
-      "stop": 36
+      "stop": 27
     },
     "speech/en/interruption/hold_on": {
-      "stop": 36
+      "stop": 27
     },
     "speech/en/interruption/other": {
-      "stop": 36
+      "stop": 27
     },
     "speech/en/interruption/restroom": {
-      "stop": 36
+      "stop": 27
     },
     "speech/en/interruption/stop": {
-      "stop": 36
+      "stop": 27
     },
     "speech/zh/interruption/restroom": {
-      "stop": 36
+      "stop": 27
     },
     "speech/zh/interruption/stop": {
-      "stop": 36
+      "stop": 27
     },
     "speech/en/acknowledgement/i_see": {
-      "resume": 35,
-      "stop": 1
+      "resume": 27
     },
     "speech/en/acknowledgement/okay": {
-      "resume": 36
+      "resume": 27
     },
     "speech/en/acknowledgement/right": {
-      "resume": 33,
-      "stop": 3
+      "resume": 25,
+      "stop": 2
     },
     "speech/en/acknowledgement/uh_huh": {
-      "resume": 36
+      "resume": 27
     },
     "speech/en/acknowledgement/yeah": {
-      "resume": 36
+      "resume": 27
     },
     "speech/zh/acknowledgement/dui": {
-      "resume": 36
+      "resume": 27
     },
     "speech/zh/acknowledgement/en": {
-      "resume": 36
+      "resume": 27
     },
     "recordings/en/interruption/actually": {
-      "stop": 36
+      "stop": 27
     },
     "recordings/en/interruption/restroom": {
-      "stop": 36
+      "stop": 27
     },
     "recordings/en/acknowledgement/mm": {
-      "ignored": 10,
-      "resume": 26
+      "resume": 26,
+      "stop": 1
     },
     "recordings/en/acknowledgement/okay": {
-      "resume": 36
+      "resume": 27
     }
   }
 }

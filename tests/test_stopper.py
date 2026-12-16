@@ -49,3 +49,30 @@ def test_the_model_is_told_to_listen_even_if_the_person_already_finished():
 
 def test_the_model_is_not_told_to_listen_after_an_acknowledgement():
     assert not run("acknowledgement", "okay", "Okay.").model_should_listen()
+
+
+def talk_over_the_avatar(gain, words="Wait, stop.", seconds=0):
+    """A visitor asks something. Then, while the avatar answers, a voice `gain` dB louder than them is heard."""
+    question, line = load_speech("question", "en", "gift"), load_speech("interruption", "en", "restroom")
+    if seconds:
+        line = np.resize(line, seconds * 16_000)
+    stopper = Stopper(lambda samples: words)
+    pause = np.zeros(16_000, np.float32)
+    for sound, avatar_talking in ((question, False), (pause, False), (pause, True), (line * 10 ** (gain / 20), True), (pause, True)):
+        for i in range(0, len(sound), 800):
+            stopper.hear(sound[i : i + 800], avatar_talking)
+    return [e["action"] for e in stopper.events]
+
+
+@pytest.mark.parametrize("gain", [0, 6, -3])
+def test_the_visitor_can_still_interrupt(gain):
+    assert talk_over_the_avatar(gain) == ["pause", "stop"]
+
+
+@pytest.mark.parametrize("gain", [-10, -20])
+def test_someone_further_away_is_ignored(gain):
+    assert talk_over_the_avatar(gain) == []
+
+
+def test_a_murmuring_crowd_does_not_keep_the_avatar_quiet():
+    assert talk_over_the_avatar(0, words="", seconds=12) == ["pause", "resume"]
