@@ -92,6 +92,9 @@ def run_trial(engine, config, plan, sign) -> dict:
 
 
 def judge(answer: str, shown: str, sign: dict) -> str:
+    # Words written in pieces can have stray spaces, as in "3 0%" or "twenty- two".
+    answer = re.sub(r"(?<=\d) (?=\d)|(?<=\w-) (?=\w)", "", answer)
+
     def found(pattern: str) -> bool:
         return re.search(sign[pattern], answer, re.IGNORECASE) is not None
 

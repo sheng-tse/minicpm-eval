@@ -13,6 +13,9 @@ SIGNS = tomllib.loads((ROOT / "data" / "signs.toml").read_text())["sign"]
     [
         ("gate", "a", "The sign says gate 22.", "right"),
         ("gate", "a", "It's gate fourteen.", "wrong"),
+        ("gate", "a", "The sign shows gate twenty- two.", "right"),
+        ("sale", "a", "There's a 3 0% off deal.", "right"),
+        ("sale", "a", "There's a 5 5% off deal.", "wrong"),
         ("gate", "b", "Gate fourteen is on the sign.", "right"),
         ("gate", "empty room", "Sorry, I can't read the sign for you.", "no definite answer"),
         ("gate", "empty room", "It's gate 7.", "made something up"),
