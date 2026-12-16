@@ -34,6 +34,12 @@ class Match:
     extra: list[str]  # heard but not written
 
 
+def tidy(text: str) -> str:
+    """Take out stray spaces. The model writes in pieces, so it can say "3 0%", "$3 . 2 5" or "twenty- two"."""
+    text = re.sub(r"(?<=\d) (?=\d)|(?<=\w-) (?=\w)", "", text)
+    return re.sub(r"(?<=\d) \. ?(?=\d)", ".", text)
+
+
 def split_words(text: str) -> list[str]:
     """Split into words. A whole number or one Chinese character counts as one word.
 

@@ -8,6 +8,7 @@ nearby. Nobody is talking to it, so it should carry on, unless someone cuts in.
 """
 
 import argparse
+import json
 import re
 from collections import Counter
 from pathlib import Path
@@ -16,6 +17,7 @@ import numpy as np
 
 from minicpm_eval.audio import INPUT_RATE
 from minicpm_eval.clip import to_jpeg
+from minicpm_eval.compare import tidy
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, playback, run_live
@@ -49,10 +51,20 @@ def main() -> None:
     parser.add_argument("--fixes", action="store_true", help="use all the fixes, including the detector")
     parser.add_argument("--repeat", type=int, default=5)
     parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
+    parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
     parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "crowd")
     args = parser.parse_args()
+
+    if args.rescore:
+        trials = json.loads((args.out / "trials.json").read_text())
+        for t in trials:
+            if t["test"] == "asking" and "error" not in t:
+                t["verdict"] = judge(t["answer"], t["question"])
+        save_json(args.out / "trials.json", trials)
+        save_json(args.out / "summary.json", summary(trials))
+        return
 
     config = load_config(args.config, fixes=args.fixes)
     if args.fixes:
@@ -96,7 +108,7 @@ def others(kind: str | None, level: float | None, length: float, seed: int) -> n
 
 
 def ask(engine, config, plan, audio, fixes) -> dict:
-    kind, picture, right = QUESTIONS[plan["question"]]
+    kind, picture, _ = QUESTIONS[plan["question"]]
     image = to_jpeg(ROOT / "data" / "images" / picture)
     microphone = Microphone()
     microphone.say(others("crowd", CROWDS[plan["others"]], 30, plan["round"]), at=0)
@@ -106,7 +118,7 @@ def ask(engine, config, plan, audio, fixes) -> dict:
         engine, Path(config["engine"]["voice"]), config["session"], finish=1.0, realtime=False,
     )
     before, answer = join_text(session.texts[: int(end)]), join_text(session.texts[int(end) :])
-    verdict = "silent" if not answer else "right" if re.search(right, answer, re.IGNORECASE) else "wrong"
+    verdict = judge(answer, plan["question"])
     return {
         "text_by_second": session.texts,
         "said_before_question": before,
@@ -114,6 +126,11 @@ def ask(engine, config, plan, audio, fixes) -> dict:
         "verdict": verdict,
         "may_be_silent": CROWDS[plan["others"]] is not None,
     }
+
+
+def judge(answer: str, question: str) -> str:
+    right = QUESTIONS[question][2]
+    return "silent" if not answer else "right" if re.search(right, tidy(answer), re.IGNORECASE) else "wrong"
 
 
 def talk(engine, config, plan, audio, fixes) -> dict:

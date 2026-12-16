@@ -1,6 +1,6 @@
 import pytest
 
-from minicpm_eval.compare import compare, split_words
+from minicpm_eval.compare import compare, split_words, tidy
 
 
 @pytest.mark.parametrize(
@@ -51,3 +51,8 @@ def test_spelling_differences_are_not_missing_words():
 def test_joining_words_does_not_hide_missing_ones():
     assert compare("Take a ride share home now.", "Take a rideshare.").missing == ["home", "now"]
     assert compare("Where are you right now?", "Where are you?").missing == ["right", "now"]
+
+
+@pytest.mark.parametrize("text, clean", [("1 20 minutes", "120 minutes"), ("$3 . 2 5.", "$3.25."), ("twenty- two", "twenty-two"), ("It is gate 7. 8 AM is too early.", "It is gate 7. 8 AM is too early."), ("I see 2 cats.", "I see 2 cats.")])
+def test_tidy(text, clean):
+    assert tidy(text) == clean

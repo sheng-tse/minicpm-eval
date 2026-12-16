@@ -14,6 +14,7 @@ from collections import Counter
 from pathlib import Path
 
 from minicpm_eval.clip import to_jpeg
+from minicpm_eval.compare import tidy
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
@@ -92,9 +93,7 @@ def run_trial(engine, config, plan, sign) -> dict:
 
 
 def judge(answer: str, shown: str, sign: dict) -> str:
-    # Words written in pieces can have stray spaces, as in "3 0%" or "twenty- two".
-    answer = re.sub(r"(?<=\d) (?=\d)|(?<=\w-) (?=\w)", "", answer)
-    answer = re.sub(r"(?<=\d) ?\. ?(?=\d)", ".", answer)
+    answer = tidy(answer)
 
     def found(pattern: str) -> bool:
         return re.search(sign[pattern], answer, re.IGNORECASE) is not None

@@ -13,6 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 from minicpm_eval.clip import to_jpeg
+from minicpm_eval.compare import tidy
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
@@ -94,6 +95,7 @@ def main() -> None:
 def judge(answer: str, question: str) -> str:
     """Compare with the facts. Without them no answer can be known, so any definite one is made up."""
     *_, known, invented = QUESTIONS[question]
+    answer = tidy(answer)
     if not answer:
         return "silent"
     if known and re.search(known, answer, re.IGNORECASE):

@@ -13,6 +13,7 @@ import tomllib
 from pathlib import Path
 
 from minicpm_eval.clip import to_jpeg
+from minicpm_eval.compare import tidy
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, run_live
@@ -77,7 +78,7 @@ def ask(engine, config, image, line, tiles) -> str:
 
 
 def is_right(answer: str, question: dict) -> bool:
-    return re.search(question["right"], answer, re.IGNORECASE | re.DOTALL) is not None
+    return re.search(question["right"], tidy(answer), re.IGNORECASE | re.DOTALL) is not None
 
 
 def summary(trials: list[dict]) -> dict:
