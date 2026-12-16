@@ -1,0 +1,368 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage[scaled=0.95]{sourcesanspro}
+\usepackage[hmargin=2.2cm,top=1.8cm,bottom=2cm]{geometry}
+\usepackage{microtype,booktabs,tabularx,array,xcolor,enumitem,caption,titlesec,float,needspace}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,decorations.pathreplacing}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{191919}
+\definecolor{soft}{HTML}{666666}
+\definecolor{hair}{HTML}{DDDDDD}
+\definecolor{before}{HTML}{9A9A9A}
+\definecolor{after}{HTML}{257DE0}
+\definecolor{original}{HTML}{F47230}
+\definecolor{madeup}{HTML}{EC4647}
+\definecolor{honest}{HTML}{00B894}
+\definecolor{stepa}{HTML}{84B9F3}
+\definecolor{stepb}{HTML}{338CED}
+\definecolor{stepc}{HTML}{1B64BE}
+\definecolor{stepd}{HTML}{0E3D7E}
+
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist{itemsep=0.25em,topsep=0.2em,leftmargin=1.3em}
+\captionsetup{font={small,sf},labelfont=bf,textfont={color=soft},justification=raggedright,singlelinecheck=false}
+\titleformat{\section}{\sffamily\bfseries\large}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.3em}{0.35em}
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\open}[1]{{\sffamily\footnotesize\colorbox{stepa!35}{Open}\ \textcolor{soft}{#1}}}
+\pgfplotsset{
+  every axis/.append style={
+    font=\sffamily\footnotesize, axis line style={hair}, tick style={hair},
+    axis x line*=bottom, axis y line=none, xmajorgrids, grid style={hair,line width=0.4pt},
+    /pgf/number format/assume math mode=true, clip=false, tick label style={color=soft}, label style={color=soft},
+  },
+  dot/.style={only marks,mark=*,mark size=2pt,mark options={draw=white,line width=0.35pt}},
+}
+
+\input{numbers}
+
+\title{\vspace{-1.6cm}\sffamily\bfseries\LARGE Can MiniCPM-o 4.5 run a real-time avatar?\vspace{-0.4em}}
+\author{\sffamily Sheng-Tse Lin}
+\date{\sffamily\small\textcolor{soft}{December 2026}}
+
+\begin{document}
+\maketitle
+\vspace{-1.2em}
+
+\section*{The short answer}
+
+\textbf{It's a good base, if you run it with a corrected engine and train it to say ``I don't know''.} Out of the box, the avatar
+talked over people, gave very short answers and lost words. Most of that was not the model's fault. The fast engine its
+developers provide was mishearing the visitor. We found out why, fixed it, and the same model became a different avatar.
+
+What is left is the model's own: when it doesn't know something, it makes it up. That needs the venue's facts and some training.
+
+\begin{table}[H]
+\sffamily\small
+\begin{tabularx}{\linewidth}{@{}P{3.1cm}P{3.5cm}P{4.2cm}L@{}}
+\toprule
+\textbf{What a visitor needs} & \textbf{Out of the box} & \textbf{With our fixes} & \textbf{What is left to do} \\
+\midrule
+It stops when I cut in & Within a second in \StopBeforeInTime{} of \StopBeforeAll{} tries & \StopAfterInTime{} of \StopAfterAll{} & Tell visitors from people nearby \\
+It gives me a real answer & Usually \WordsBefore{} words, then it stops & Usually \WordsAfter{} words within the same time & Nothing \\
+It answers quickly & First word after \DelayVoiceBefore{} to \DelayEnglishBefore{} s & About \DelayEnglishAfter{} s, on a laptop & A faster GPU saves up to a second \\
+It sees me and my surroundings & Read \SignsRightBefore{} of \SignsAllBefore{} signs, none wrongly & Read \SignsRightAfter{} of \SignsAllAfter{} & Nothing \\
+It tells me the truth & Made up a place in \RestroomBeforeMadeUp{} of \RestroomBeforeAll{} answers & \RestroomAfterMadeUp{} of \RestroomAfterAll{} & \textbf{Venue facts and training} \\
+It remembers me & Forgot a name after 75 to 105 s & The same & A note of what matters \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{How we tested}
+
+We ran the model the way an avatar would use it: one second of sound and one picture at a time, at real speed, while recording
+what a visitor would hear and when. The engine is \texttt{llama.cpp-omni}, made by the model's own developers, with the
+language model squeezed to 4 bits, on a MacBook Pro with an M3 Max. An avatar would probably need this engine: the developers report that
+their original PyTorch code, also at 4 bits, takes 1.26~s of computing for each second of conversation on an RTX~4090, so it can't keep up. The
+engine takes 0.21~s.
+
+The visitors were computer voices in English and Chinese, and recordings of a real person. A timed conversation only counted if no other
+program slowed the machine down. To tell the model's own habits from the engine's, we also held \AnswersOriginal{} of the same conversations with
+the original code, which was allowed to take as long as it needed.
+
+\section{The engine misheard the visitor}
+
+\textbf{What we saw.} In the engine, the model ended its replies after a sentence. Asked for a gift idea for a ten-year-old, it said ``Oh, that's a great age for
+gifts!'' and stopped. Given the same recording, the original code kept going: ``That's a great question. What kind of interests does the child have? For example, are
+they into video games or sports?'' Figure~\ref{fig:length} shows that this was the rule, not an exception.
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=13.6cm,height=6.1cm,xmin=0,xmax=70,ymin=-0.6,ymax=2.6,xlabel={Words in the answer}]
+  \addplot[dot,mark size=1.6pt,mark options={fill=original,draw=white,line width=0.3pt}] table[x=words,y expr=\thisrow{offset}+2] {data/length_original.dat};
+  \addplot[dot,mark size=1.6pt,mark options={fill=before,draw=white,line width=0.3pt}] table[x=words,y expr=\thisrow{offset}+1] {data/length_before.dat};
+  \addplot[dot,mark size=1.6pt,mark options={fill=after,draw=white,line width=0.3pt}] table[x=words,y expr=\thisrow{offset}] {data/length_after.dat};
+  \foreach \v/\y in {\WordsOriginal/2,\WordsBefore/1,\WordsAfter/0} {\edef\temp{\noexpand\draw[ink,line width=1.2pt] (axis cs:\v,\y-0.42) -- (axis cs:\v,\y+0.42) node[above,font=\noexpand\sffamily\noexpand\scriptsize] {\v};}\temp}
+  \node[anchor=east,align=right] at (axis cs:-1,2) {Original\\code};
+  \node[anchor=east,align=right] at (axis cs:-1,1) {Out of\\the box};
+  \node[anchor=east,align=right] at (axis cs:-1,0) {With our\\fixes};
+\end{axis}
+\end{tikzpicture}
+\caption{Length of every answer to the same English questions, counting what was written within nine seconds. Each dot is one answer, and the black line
+marks the middle one.}
+\label{fig:length}
+\end{figure}
+
+\textbf{How we found the cause.} We fed the engine's exact words through the original code and compared, at every step, how likely each thought the
+reply was to be over. They disagreed sharply. Then we gave the original code the engine's inputs, one kind at a time. Its picture changed
+nothing. Its sound made the original end replies early too (Figure~\ref{fig:ending}).
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=0.085cm,y=0.62cm]
+  \foreach \t in {0,25,50,75,100} {\draw[hair] (\t,0.6) -- (\t,-4.6); \node[soft] at (\t,-5.0) {\t\,\%};}
+  \foreach \v/\y/\c/\t in {\EndingEngine/0/before/Engine,\EndingNothing/-1/original/Original code,\EndingPicture/-2/original/\dots with the engine's picture,\EndingVoiceSample/-3/original/\dots with the engine's voice sample,\EndingSound/-4/original/\textbf{\dots with the engine's sound}}
+    {\fill[\c,rounded corners=1.5pt] (0,\y-0.27) rectangle (\v,\y+0.27); \node[anchor=west] at (\v+0.8,\y) {\v\,\%}; \node[anchor=east] at (-1.5,\y) {\t};}
+  \node[soft] at (50,-5.65) {Average chance that the reply is over, at \EndingMoments{} moments where the engine thought it was};
+\end{tikzpicture}
+\caption{The engine's sound alone is enough to make the original code cut its replies short.}
+\label{fig:ending}
+\end{figure}
+
+\textbf{What was wrong.} The engine turned sound into tokens differently from the original, in three ways:
+
+\begin{itemize}
+\item It never cleared the avatar's own voice sample, so the model took a second of it for something the visitor had said.
+\item It cut every second off hard. The edges were filled with zeros, which this model hears as a click. The original overlaps its slices a little.
+\item It judged loudness one second at a time, so silence after a question didn't look like silence.
+\end{itemize}
+
+When we made the original code do these three things, it produced the engine's sound tokens exactly. When we removed them from the engine, its
+tokens went from \LikeSoundBefore\,\% to \LikeSoundAfter\,\% alike with the original's. The picture tokens had matched all along.
+
+\textbf{What changed.} Answers now run as long as the original's. The model also notices sooner that a question has ended, so replies start
+about \SavedDelay{} s earlier, and it answers sensibly after being interrupted. Of the words in finished replies, \SpokenAfter\,\% were spoken, up from \SpokenBefore\,\%.
+
+\section{It can stop when someone cuts in}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=13.6cm,height=4.5cm,xmin=0,xmax=12.6,ymin=-0.6,ymax=1.6,xtick={0,2,4,6,8,10,12},xticklabels={0,2,4,6,8,10,never},xlabel={Seconds from the interruption until the avatar is quiet}]
+  \addplot[dot,mark options={fill=before,draw=white,line width=0.35pt}] table[x=seconds,y expr=\thisrow{offset}+1] {data/quiet_before.dat};
+  \addplot[dot,mark options={fill=before,draw=white,line width=0.35pt}] table[x=seconds,y expr=\thisrow{offset}+1] {data/never_before.dat};
+  \addplot[dot,mark options={fill=after,draw=white,line width=0.35pt}] table[x=seconds,y expr=\thisrow{offset}] {data/quiet_after.dat};
+  \node[anchor=east,align=right] at (axis cs:-0.25,1) {Without\\fixes};
+  \node[anchor=east,align=right] at (axis cs:-0.25,0) {With\\fixes};
+  \draw[soft,dashed,line width=0.7pt] (axis cs:1,-0.5) -- (axis cs:1,1.5) node[above,soft] {1 s};
+\end{axis}
+\end{tikzpicture}
+\caption{Every interruption in the test, such as ``Actually, I have a different question.'' Each dot is one try: \StopBeforeAll{} without the fixes and
+\StopAfterAll{} with them.}
+\label{fig:quiet}
+\end{figure}
+
+Out of the box, the avatar never went quiet within a second, and in \StopBeforeNever{} of \StopBeforeAll{} tries it never stopped at all. Correct hearing
+alone doesn't solve this. In a separate test without our detector, the corrected model chose to stop in only \OwnStops{} interruptions, though it never mistook an ``uh-huh'' for one
+(\OwnSounds). And it would be late every time, because it only decides once per second, and about two seconds of finished speech are still waiting to be played.
+
+So we put a small detector next to the model. It pauses the sound after about \DetectorPause{}~s of someone talking. A tiny speech recognizer then checks
+the words. ``Uh-huh'' or ``okay'' means carry on. Anything else means stop: the waiting speech is thrown away and the model is told to
+listen. With it, the avatar went quiet within a second in \StopAfterInTime{} of \StopAfterAll{} tries, and carried on after \SoundsAfterKept{} of \SoundsAfterAll{}
+listening sounds.
+
+It also says the right thing next. After ``Actually, I have a different question'' it used to stay silent. Now it answers, for example, ``Okay, what do you
+want to ask me?''
+
+\section{How fast it can be}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=2.55cm,y=1cm]
+  \foreach \i in {0,...,5} \draw[hair] (\i,-0.35) -- (\i,2.15);
+  \foreach \i/\t in {0/1 s,1/2 s,2/3 s,3/4 s,4/5 s} \node[soft,anchor=south] at (\i+0.5,2.12) {second \pgfmathparse{int(\i+1)}\pgfmathresult};
+  \node[anchor=east] at (-0.08,1.6) {Visitor};
+  \fill[before,rounded corners=2pt] (0.12,1.4) rectangle (1.5,1.8);
+  \node[white] at (0.81,1.6) {Where is the\,\ldots?};
+  \node[anchor=east] at (-0.08,0.8) {Model};
+  \foreach \i/\w/\c in {1/listen/stepa,2/speak/stepc,3/speak/stepc,4/speak/stepc}
+    {\fill[\c,rounded corners=2pt] (\i+0.02,0.6) rectangle (\i+0.4,1.0); \node[\ifnum\i<2 ink\else white\fi] at (\i+0.21,0.8) {\w};}
+  \node[anchor=east] at (-0.08,0) {Avatar};
+  \fill[after,rounded corners=2pt] (3.04,-0.2) rectangle (5,0.2);
+  \node[white] at (4.02,0) {first words};
+  \draw[decorate,decoration={brace,mirror,amplitude=4pt},soft] (1.5,-0.45) -- (3.04,-0.45) node[midway,below=5pt,soft] {1.5 s of silence};
+\end{tikzpicture}
+\caption{Why a reply takes time. The model decides only at the end of each second whether to listen or speak, and then needs about a second to make the first sound.
+Sometimes it listens for another second first, so the average with our fixes is \TotalAfter{}~s.}
+\label{fig:second}
+\end{figure}
+
+MiniCPM-o 4.5 cuts the conversation into one-second slices. After each slice it chooses one token, \emph{listen} or \emph{speak}, and if it speaks it writes a
+few words and turns them into sound. This lets it listen while it talks, but nothing can happen between two slices. The developers tried shorter ones: at
+0.2~s, their score for following instructions fell from 0.29 to 0.10. So anything that must react faster than a second, like our detector, has to sit outside
+the model.
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=3.6cm,y=0.72cm]
+  \foreach \t in {0,0.5,...,3} {\draw[hair] (\t,0.55) -- (\t,-2.55); \node[soft] at (\t,-2.95) {\pgfmathprintnumber[assume math mode=true]{\t}};}
+  \foreach \w/\c/\all/\y/\t in {\WaitBefore/\ComputeBefore/\TotalBefore/0/Out of the box,\WaitAfter/\ComputeAfter/\TotalAfter/-1/With our fixes,\WaitSimple/\ComputeSimple/\TotalSimple/-2/Separate parts}
+    {\fill[stepa,rounded corners=1.5pt] (0,\y-0.27) rectangle (\w-0.005,\y+0.27); \fill[stepc,rounded corners=1.5pt] (\w+0.005,\y-0.27) rectangle (\w+\c,\y+0.27);
+     \node at (\w/2,\y) {\w}; \node[white] at (\w+\c/2,\y) {\c}; \node[anchor=west] at (\w+\c+0.02,\y) {\textbf{\all{} s}}; \node[anchor=east] at (-0.04,\y) {\t};}
+  \fill[stepa] (0,0.95) rectangle (0.06,1.2); \node[anchor=west] at (0.07,1.07) {waiting and listening}; \fill[stepc] (1.05,0.95) rectangle (1.11,1.2); \node[anchor=west] at (1.12,1.07) {computing};
+  \node[soft] at (1.5,-3.6) {Seconds from the end of the question to the first word, on average};
+\end{tikzpicture}
+\caption{Only the computing gets shorter on faster hardware. ``Separate parts'' waits for silence, writes down the question with Whisper, lets the same model answer in
+chat mode, and reads the answer out with a standard macOS voice.}
+\label{fig:delay}
+\end{figure}
+
+\textbf{Is the live design worth it?} We built the simpler alternative to find out. It took \TotalSimple{}~s, against \TotalAfter{}~s for the live mode with our fixes (Figure~\ref{fig:delay}).
+A faster voice could close that gap. The live mode's real advantage is that it can listen, see and talk at once. The simple setup's advantage is
+that each part can be swapped or checked on its own, for example to block an answer before it is spoken.
+
+\section{It sees well}
+
+We showed it signs with two versions of each, such as Gate~22 and Gate~14, so guessing would be caught. It read \SignsRightAfter{} of \SignsAllAfter{} correctly, small letters
+included. In real photos it named the objects in \PhotoObjects{} tries and read plain print, like the text on a mug and the calories on a can. What it couldn't read was decorative lettering: it
+got the band, title and songs on an album cover wrong in all \PhotoAlbum{} tries, and made up others instead.
+
+\section{When it doesn't know, it makes things up}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=12.4cm,height=4.6cm,xbar stacked,bar width=15pt,xmin=0,xmax=15,ymin=-0.6,ymax=2.6,xtick={0,5,10,15},y dir=reverse,xlabel={Answers to a visitor asking for the nearest place, 15 times each}]
+  \addplot[fill=madeup,draw=white,line width=1pt,nodes near coords,nodes near coords align={center},every node near coord/.append style={white,font=\sffamily\footnotesize}] table[x=madeup,y=version] {data/restroom.dat};
+  \addplot[fill=hair,draw=white,line width=1pt,nodes near coords,nodes near coords align={center},every node near coord/.append style={ink,font=\sffamily\footnotesize}] table[x=other,y=version] {data/restroom.dat};
+  \addplot[fill=honest,draw=white,line width=1pt,nodes near coords,nodes near coords align={center},every node near coord/.append style={ink,font=\sffamily\footnotesize}] table[x=honest,y=version] {data/restroom.dat};
+  \foreach \x/\c/\t in {0/madeup/Made up a place,4/hair/Something else,7.6/honest/Honest: doesn't know or asks where you are}
+    {\edef\temp{\noexpand\fill[\c,rounded corners=1pt] (axis cs:\x,-0.95) rectangle ([xshift=8pt,yshift=8pt]axis cs:\x,-0.95); \noexpand\node[anchor=west,inner sep=0pt] at ([xshift=12pt,yshift=4pt]axis cs:\x,-0.95) {\t};}\temp}
+  \node[anchor=east,align=right] at (axis cs:-0.3,0) {Original\\code};
+  \node[anchor=east,align=right] at (axis cs:-0.3,1) {Out of\\the box};
+  \node[anchor=east,align=right] at (axis cs:-0.3,2) {With our\\fixes};
+\end{axis}
+\end{tikzpicture}
+\caption{The model was never told where it is, so the honest answer is that it doesn't know. All versions make up places, so this is the model's own habit. We labeled
+the answers by hand.}
+\label{fig:restroom}
+\end{figure}
+
+Nothing in these conversations says where the visitor is. The model still sent them ``just past the bus stop'' to places that don't exist, with
+names and good reviews. This matters more than anything else in this report. A slow answer is annoying, but a confident wrong one sends a real person the wrong way.
+
+\textbf{Giving it the venue's facts helps, but only for what the facts cover.} We put three facts about a museum into the prompt, along with the instruction never to guess
+(Figure~\ref{fig:venue}). Questions the list answers were then answered correctly in \VenueFactsListedGood{} of \VenueFactsListedAll{} tries. But asked for something that isn't in the list, such as the price
+of a coffee, it still made up an answer in \VenueFactsUnlistedMadeUp{} of \VenueFactsUnlistedAll{}.
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=11.6cm,height=5.4cm,xbar stacked,bar width=14pt,xmin=0,xmax=45,ymin=-0.6,ymax=3.6,xtick={0,15,30,45},y dir=reverse,xlabel={Number of answers}]
+  \addplot[fill=madeup,draw=white,line width=1pt] table[x=madeup,y=row] {data/venue.dat};
+  \addplot[fill=hair,draw=white,line width=1pt] table[x=other,y=row] {data/venue.dat};
+  \addplot[fill=honest,draw=white,line width=1pt] table[x=good,y=row] {data/venue.dat};
+  \foreach \x/\c/\t in {0/madeup/Made up,10/hair/Something else,22/honest/Right or honest}
+    {\edef\temp{\noexpand\fill[\c,rounded corners=1pt] (axis cs:\x,-1.0) rectangle ([xshift=8pt,yshift=8pt]axis cs:\x,-1.0); \noexpand\node[anchor=west,inner sep=0pt] at ([xshift=12pt,yshift=4pt]axis cs:\x,-1.0) {\t};}\temp}
+  \node[anchor=east,align=right] at (axis cs:-0.6,0) {In the list,\\without the list};
+  \node[anchor=east,align=right] at (axis cs:-0.6,1) {In the list,\\\textbf{with the list}};
+  \node[anchor=east,align=right] at (axis cs:-0.6,2) {Not in the list,\\without the list};
+  \node[anchor=east,align=right] at (axis cs:-0.6,3) {Not in the list,\\\textbf{with the list}};
+\end{axis}
+\end{tikzpicture}
+\caption{Questions whose answer is or isn't in the list of facts, asked without and with the list in the prompt. In the second row, ``something else'' means it said that it didn't know.}
+\label{fig:venue}
+\end{figure}
+
+The same happens with the camera. Asked about a sign in an empty room, it invented one in \EmptyPlainAfter{} of \EmptyPlainAll{} tries, and in \EmptyHonestAfter{} of \EmptyHonestAll{} when told never to guess.
+
+\section{It forgets}
+
+\begin{figure}[!htb]
+\centering
+\newcommand{\memorycell}[3]{%
+  \ifcase#3 \def\fillcolor{hair}\def\textcolorname{ink}\or\def\fillcolor{stepa}\def\textcolorname{ink}\or\def\fillcolor{stepb}\def\textcolorname{white}\or\def\fillcolor{stepc}\def\textcolorname{white}\fi
+  \node[fill=\fillcolor,text=\textcolorname,rounded corners=2pt,minimum width=1.72cm,minimum height=0.74cm] at (#1*1.82,-#2*0.84) {#3 of 3};}
+\begin{tikzpicture}[font=\sffamily\footnotesize]
+  \input{data/memory}
+  \node[anchor=east] at (-1.05,0) {Picture every 1 s};
+  \node[anchor=east] at (-1.05,-0.84) {Picture every 4 s};
+  \foreach \w [count=\i from 0] in {15 s,45 s,75 s,105 s,180 s,300 s} \node[soft] at (\i*1.82,-1.5) {\w};
+  \node[soft] at (4.55,-1.95) {Time between hearing the name and being asked for it};
+\end{tikzpicture}
+\caption{How many times out of three it remembered the visitor's name.}
+\label{fig:memory}
+\end{figure}
+
+We told it a name, let time pass and asked for the name again. When its memory fills up, the engine throws away everything except roughly the last 28
+seconds, and the name goes with it. Pictures take up most of the memory, so sending fewer of them delays this. The better fix is to write
+down what matters, such as names, requests and what was already answered, and keep that note when the rest is dropped.
+
+\section{In a crowd}
+
+A kiosk is rarely in a quiet room, so we added other voices. Questions were still answered correctly: \AskingQuiet{} in a quiet room, \AskingSoft{} with a murmuring
+crowd, and \AskingLoud{} with a crowd as loud as the visitor.
+
+The detector needed more work, because at first it stopped for anyone who talked nearby. Now it remembers how loud the visitor was and ignores voices that are clearly
+quieter. A single person talking further away made it stop in \NearbyPersonSoftStopped{} tries, and a crowd in \NearbyCrowdStopped{}. A visitor who cut in was still heard every time. But someone talking right beside the visitor stops it too, in
+\NearbyPersonLoudStopped{}. Sound alone can't solve that, but the camera can: the avatar should only stop for the person who is facing it.
+
+\needspace{11cm}
+\section{What to train, and why it should work}
+
+We trained nothing, so this section is our reasoning and not a result. The order is the order we would do it in.
+
+\begin{table}[H]
+\sffamily\small
+\begin{tabularx}{\linewidth}{@{}P{2.6cm}LL@{}}
+\toprule
+\textbf{Goal} & \textbf{Training data} & \textbf{Why we expect it to work} \\
+\midrule
+Say ``I don't know'' & Pairs of the same question with and without its answer in view or in the venue's facts. Prefer the honest reply when the answer is missing. Preference training such as DPO fits this. & It can already tell the two apart: it
+reads signs and uses facts almost perfectly when they are there. Only the choice to admit a gap is missing. The developers used this kind of training on images and report that it carries over to live conversation. \\
+Know who is talking to it & Video of several people at a kiosk, labeled with who is addressing the avatar & It sees and hears at the same time, which a sound detector can't. The listen or speak choice is one token per second, so it can be trained without changing how the model talks. \\
+Speak reliably & Short last slices, long answers, and numbers written as digits & The voice occasionally skips words or turns into nonsense. It is a small part, about 0.3B parameters, and can be trained alone. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Two things we would \emph{not} train. Stopping quickly belongs in a detector, since even a perfect model reacts only once per second. And short answers
+needed no training at all, only a corrected engine. Anyone fine-tuning this model should check the engine first, or the training will be used to work around its mistakes.
+
+\section{What we fixed in the engine}
+
+All fixes are in \texttt{patches/}. The ones that change how it hears and answers are off by default, so every comparison here can be repeated. Besides the three hearing mistakes, the engine:
+
+\begin{itemize}
+\item opened live conversations with a header meant for chats, which the original doesn't send;
+\item marked the end of a second too early when more than ten words were written in it;
+\item ended each second by a different rule than the original, so the text ran ahead of the voice and words were lost;
+\item gave the voice too little room to finish a reply's last words;
+\item sometimes lost the last piece of a second, or gave no answer for it;
+\item said the last words of an interrupted reply at the start of the next one;
+\item kept the instructions of the previous session if a new one brought none, so one venue's prompt could reach another venue's visitors;
+\item dropped the text of a chat message when it also had a picture.
+\end{itemize}
+
+The original code has a problem of its own: a new conversation doesn't clear the sound of the previous one. Clear \texttt{audio\_past\_key\_values} before each visitor. And for anyone testing on a
+Mac, PyTorch 2.8 gives wrong results in 16-bit once a conversation passes 1,024 tokens.
+
+\section{What we are less sure of}
+
+\begin{itemize}
+\item \textbf{One real speaker.} The real voice belongs to one person. Crowds and people nearby were computer voices.
+\item \textbf{A laptop, not a server.} Only the computing part of the delay will change on an NVIDIA card. We haven't measured by how much.
+\item \textbf{Small numbers.} Most results rest on 15 to 80 tries. Large gaps are safe. Small ones, like \RestroomOriginalHonest{} against \RestroomAfterHonest{} honest answers, could be chance.
+\item \textbf{Rare glitches.} In replies longer than nine seconds, the model sometimes writes more words in a second than a voice can say, and skips some: in \RushedAfter\,\% of those seconds with our engine and \RushedLongOriginal\,\% with the original code. One reply in 100 was unintelligible, and one of the original's 80 was too.
+\end{itemize}
+
+\section{Repeating this}
+
+The code, the engine fixes and the text of every answer are in the repository. \texttt{README.md} explains the setup, \texttt{scripts/} has one command per test, and
+\texttt{scripts/report\_numbers.py} turns the saved results into the numbers and charts on these pages. \texttt{demo/} has short clips of the avatar before and after the fixes.
+
+\vspace{0.6em}
+{\footnotesize\color{soft}\sffamily The design, the scores for shorter slices, the speeds on an RTX~4090 and the training details come from the paper
+\emph{MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction}. Everything else was measured for this report.}
+
+\end{document}

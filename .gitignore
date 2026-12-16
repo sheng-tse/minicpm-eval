@@ -3,3 +3,5 @@ __pycache__/
 .pytest_cache/
 logs/
 results/**/audio/
+reports/build/
+reports/build.log
