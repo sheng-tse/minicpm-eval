@@ -1,0 +1,101 @@
+{
+  "en": {
+    "trials": 30,
+    "disturbed_and_left_out": 0,
+    "talked_before_question_ended": 0,
+    "no_reply": 0,
+    "errors": 0,
+    "delay": {
+      "count": 30,
+      "median": 2.41,
+      "p10": 1.79,
+      "p90": 2.82,
+      "min": 1.58,
+      "max": 3.26
+    },
+    "delay_by_end_point": {
+      "0.1": {
+        "count": 6,
+        "median": 2.21,
+        "p10": 1.87,
+        "p90": 3.12,
+        "min": 1.8,
+        "max": 3.26
+      },
+      "0.3": {
+        "count": 6,
+        "median": 2.68,
+        "p10": 1.96,
+        "p90": 2.85,
+        "min": 1.74,
+        "max": 3.0
+      },
+      "0.5": {
+        "count": 6,
+        "median": 2.25,
+        "p10": 1.58,
+        "p90": 2.63,
+        "min": 1.58,
+        "max": 2.64
+      },
+      "0.7": {
+        "count": 6,
+        "median": 2.48,
+        "p10": 2.39,
+        "p90": 2.67,
+        "min": 2.38,
+        "max": 2.74
+      },
+      "0.9": {
+        "count": 6,
+        "median": 2.29,
+        "p10": 2.14,
+        "p90": 2.72,
+        "min": 2.12,
+        "max": 2.8
+      }
+    },
+    "parts": {
+      "waiting_for_the_second_to_pass": {
+        "count": 30,
+        "median": 0.5,
+        "p10": 0.1,
+        "p90": 0.9,
+        "min": 0.1,
+        "max": 0.9
+      },
+      "extra_seconds_spent_listening": {
+        "count": 30,
+        "median": 1.0,
+        "p10": 0.0,
+        "p90": 1.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "computing_the_first_sound": {
+        "count": 30,
+        "median": 1.03,
+        "p10": 0.97,
+        "p90": 1.11,
+        "min": 0.88,
+        "max": 1.13
+      },
+      "quiet_before_the_first_word": {
+        "count": 30,
+        "median": 0.02,
+        "p10": 0.0,
+        "p90": 0.43,
+        "min": 0.0,
+        "max": 0.73
+      }
+    },
+    "share_spoken": {
+      "count": 30,
+      "median": 1.0,
+      "p10": 0.48,
+      "p90": 1.0,
+      "min": 0.31,
+      "max": 1.0
+    }
+  }
+}

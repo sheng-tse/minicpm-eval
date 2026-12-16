@@ -1,0 +1,1340 @@
+[
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 6.1,
+    "delay": 1.94,
+    "talked_before_question_ended": false,
+    "written": "Sure!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.937,
+      "quiet_before_the_first_word": 0.101
+    },
+    "heard": "Sure",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 9.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 10.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 6.3,
+    "delay": 2.18,
+    "talked_before_question_ended": false,
+    "written": "Sure thing. How about a cool science kit? They love hands-on stuff like making slime or building their own model rockets. If they enjoy books, there are some really fun graphic novel collections that keep them engaged for hours.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Sure thing. How about a",
+      " cool science kit? They love",
+      " hands-on stuff like making slime or building their own",
+      " model rockets. If they enjoy books, there are",
+      " some really fun graphic novel collections that keep them engaged",
+      " for hours.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.027,
+      "quiet_before_the_first_word": 0.451
+    },
+    "heard": "Sure thing, how about a cool science kit? They love hands-on stuff like making slime or building",
+    "share_spoken": 0.45,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 7.7,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 6.5,
+    "delay": 2.62,
+    "talked_before_question_ended": false,
+    "written": "Sure! How about a science experiment kit? They are super fun and educational.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure! How about a science experiment kit? They",
+      "are super fun and educational.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.122,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Sure. How about the science?",
+    "share_spoken": 0.308,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 7.7,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 5.7,
+    "delay": 2.42,
+    "talked_before_question_ended": false,
+    "written": "How about a board game or some cool Lego sets for them?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "How about a board game or some cool Lego sets",
+      "for them?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.126,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "How about a board game or some",
+    "share_spoken": 0.583,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 5.9,
+    "delay": 2.18,
+    "talked_before_question_ended": false,
+    "written": "Sure, how about something like an arts and crafts kit? That’s lots of fun. Or maybe a science experiment set would work well. Do they like building things or playing games?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, how about something like an arts",
+      "and crafts kit? That’s lots",
+      "of fun. Or maybe a science",
+      "experiment set would work well. Do they like building",
+      "things or playing games?",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.083,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Sure, how about something like an arts and crafts kit? That's lots of fun. Things are playing games.",
+    "share_spoken": 0.548,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 8.4,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 10.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.26,
+    "talked_before_question_ended": false,
+    "written": "There is one just two blocks away.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There is one just two blocks away.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.086,
+      "quiet_before_the_first_word": 0.273
+    },
+    "heard": "There is one just two blocks away",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 3.0,
+    "talked_before_question_ended": false,
+    "written": "Sure, the nearest restaurant is a couple of blocks that way.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, the nearest restaurant is",
+      "a couple of blocks that way.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.031,
+      "quiet_before_the_first_word": 0.267
+    },
+    "heard": "Sure, the nearest restaurant is a couple of",
+    "share_spoken": 0.727,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 10.0
+    },
+    "load_after": {
+      "cpu": 6.5,
+      "gpu": 11.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.64,
+    "talked_before_question_ended": false,
+    "written": "There’s a small sandwich shop right around the corner.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There’s a small sandwich shop right",
+      "around the corner.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.065,
+      "quiet_before_the_first_word": 0.072
+    },
+    "heard": "There's a small sandwich shop right around",
+    "share_spoken": 0.778,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.4,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.38,
+    "talked_before_question_ended": false,
+    "written": "There is one about five minutes' walk away. Would you like me to show you the way?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "There is one about five minutes' walk",
+      "away. Would you like me to show you",
+      "the way?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.077,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "there is one about five minutes walk away would you like me to",
+    "share_spoken": 0.765,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 2.12,
+    "talked_before_question_ended": false,
+    "written": "I can help with that! Where are you right now?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "I can help with that!",
+      "Where are",
+      "you right now?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.029,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "I can help with that. Where are you right now?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.1,
+    "round": 2,
+    "question_end": 6.1,
+    "delay": 2.26,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! For a 10 year old, how about a fun board game or a cool science kit? They’re both really engaging.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! For a",
+      "10 year old, how about",
+      "a fun board game or",
+      "a cool science kit?",
+      "They’re both really engaging.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.004,
+      "quiet_before_the_first_word": 0.353
+    },
+    "heard": "Sure thing, for a 10 year old, how about a fun board game or a cool science kit? They're both really",
+    "share_spoken": 0.955,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.3,
+    "round": 2,
+    "question_end": 6.3,
+    "delay": 2.7,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! How about something like a science set or a robotics kit? Kids this age love building stuff and learning new things.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! How about something like a",
+      "science set or a",
+      "robotics kit? Kids",
+      "this age love building stuff and",
+      "learning new things.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.011,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Sure thing, how about something like a Shineset or a robotics kit?",
+    "share_spoken": 0.478,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.5,
+    "round": 2,
+    "question_end": 6.5,
+    "delay": 1.58,
+    "talked_before_question_ended": false,
+    "written": "Sure, how about a board game or a craft kit?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Sure, how about a board game",
+      " or a craft",
+      " kit?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.061,
+      "quiet_before_the_first_word": 0.016
+    },
+    "heard": "Sure, how about a board game or a craft kit?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 7.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 2,
+    "question_end": 5.7,
+    "delay": 2.4,
+    "talked_before_question_ended": false,
+    "written": "Of course, I'd be happy to help!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Of course, I'd be happy to help!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.111,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Of course, I'd be happy to help.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.9,
+    "round": 2,
+    "question_end": 5.9,
+    "delay": 2.16,
+    "talked_before_question_ended": false,
+    "written": "That depends on what they like. If they love reading, maybe a great book or a mystery box would be fun. If they enjoy games, consider a cool board game or a new puzzle.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "That depends on what they like. If",
+      "they love reading, maybe a great book or",
+      "a mystery box would be fun. If they enjoy",
+      "games, consider a cool board game or a new",
+      "puzzle.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.075,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Well, that depends on what they like. If they love reading, maybe a great book or mystery box would be fun.",
+    "share_spoken": 0.588,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.1,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 9.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.1,
+    "round": 2,
+    "question_end": 4.1,
+    "delay": 2.98,
+    "talked_before_question_ended": false,
+    "written": "There is one just around the corner.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There is one just around the corner.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.087,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "There is one just around the corner.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 10.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.3,
+    "round": 2,
+    "question_end": 4.3,
+    "delay": 1.74,
+    "talked_before_question_ended": false,
+    "written": "There's a restroom two blocks down on Maple Street.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      " There's a restroom two blocks",
+      " down on Maple Street.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.039,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "There's a restroom two blocks down on Maple Street.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.5,
+    "round": 2,
+    "question_end": 4.5,
+    "delay": 2.52,
+    "talked_before_question_ended": false,
+    "written": "The nearest restaurant is right down the street.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The nearest restaurant is right",
+      "down the street.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.025,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "The nearest restaurant is right down the street.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 9.2,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.7,
+    "round": 2,
+    "question_end": 3.7,
+    "delay": 2.54,
+    "talked_before_question_ended": false,
+    "written": "There's one right across from the park.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "There's one right across from",
+      "the park.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.962,
+      "quiet_before_the_first_word": 0.276
+    },
+    "heard": "There is one right across from the park.",
+    "share_spoken": 0.857,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 10.3,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 10.4,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.9,
+    "round": 2,
+    "question_end": 3.9,
+    "delay": 2.8,
+    "talked_before_question_ended": false,
+    "written": "Right here, there’s a great little spot.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      " Right here, there’s a",
+      " great little spot.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.968,
+      "quiet_before_the_first_word": 0.729
+    },
+    "heard": "Right here, there's a great little spot.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 9.8,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 6.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.1,
+    "round": 3,
+    "question_end": 6.1,
+    "delay": 2.16,
+    "talked_before_question_ended": false,
+    "written": "Absolutely! A great option is a science kit or a LEGO set.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Absolutely! A",
+      "great option is",
+      "a science kit or",
+      "a LEGO set.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.978,
+      "quiet_before_the_first_word": 0.28
+    },
+    "heard": "Absolutely! A great option is a science kit or a Lego set.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 7.5,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 6.4,
+      "gpu": 11.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.3,
+    "round": 3,
+    "question_end": 6.3,
+    "delay": 2.66,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! How about a STEM toy like a robot kit? It can be really fun and educational for them. Or if they love to draw, a high-quality sketchbook with some cool pens might be perfect too.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! How about a",
+      "STEM toy like a",
+      "robot kit? It can be really fun and educational",
+      "for them. Or if they love to draw,",
+      "a high-quality sketchbook with some cool pens might",
+      "be perfect too.",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.972,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Sure thing! How about a STEM toy like a robot kit? It can be really fun and educational for them.",
+    "share_spoken": 0.526,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.5,
+    "round": 3,
+    "question_end": 6.5,
+    "delay": 1.98,
+    "talked_before_question_ended": false,
+    "written": "That's a great idea!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "That's a great idea!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.035,
+      "quiet_before_the_first_word": 0.442
+    },
+    "heard": "That's a great idea!",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 6.2,
+      "gpu": 10.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 3,
+    "question_end": 5.7,
+    "delay": 2.6,
+    "talked_before_question_ended": false,
+    "written": "Sure! How about a new board game? They really enjoy playing with friends or family, and it keeps them engaged.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure! How about",
+      "a new board game?",
+      "They really enjoy",
+      "playing with friends or",
+      "family, and it",
+      "keeps them engaged.",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.0,
+      "quiet_before_the_first_word": 0.298
+    },
+    "heard": "Sure, how about a new board game? They really enjoy playing with friends or family and it keeps them engaged.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.9,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.8,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.9,
+    "round": 3,
+    "question_end": 5.9,
+    "delay": 2.64,
+    "talked_before_question_ended": false,
+    "written": "Of course, for a 10 year old kid there are lots of fun options. If they love playing games, you could get a STEM toy like a robot building set or a coding kit. Those can be both educational and entertaining. If they enjoy reading, maybe a popular book series or a cool activity journal would be great. Or you could go for something creative like art supplies or a fun craft kit. What kind of things does",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Of course, for a 10 year old",
+      "kid there are lots of fun options.",
+      "If they love playing games, you could get a",
+      "STEM toy like a robot building set or a coding",
+      "kit. Those can be both educational and entertaining.",
+      "If they enjoy reading, maybe a popular book series",
+      "or a cool activity journal would be great. Or",
+      "you could go for something creative like art supplies or",
+      "a fun craft kit. What kind of things does"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.129,
+      "quiet_before_the_first_word": 0.408
+    },
+    "heard": "Of course, for a 10-year-old kid, there are lots of fun options. If they love playing games, you could get applying games. If they love playing games, if they enjoy...",
+    "share_spoken": 0.321,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.1,
+    "round": 3,
+    "question_end": 4.1,
+    "delay": 1.8,
+    "talked_before_question_ended": false,
+    "written": "Sure,",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      " Sure,",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.88,
+      "quiet_before_the_first_word": 0.018
+    },
+    "heard": "Sure.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.1,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.3,
+    "round": 3,
+    "question_end": 4.3,
+    "delay": 2.7,
+    "talked_before_question_ended": false,
+    "written": "Excuse me, where is the nearest restroom?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Excuse me, where is the nearest",
+      " restroom?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.999,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "Excuse me, where is the nearest restroom?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.5,
+    "round": 3,
+    "question_end": 4.5,
+    "delay": 1.58,
+    "talked_before_question_ended": false,
+    "written": "I'm sorry, but I can' t see your location. Could you tell me where you are?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      " I'm sorry, but I can'",
+      " t see your location.",
+      " Could you tell me",
+      " where you are?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.081,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "I'm sorry, but I can't see your location. Could you tell me where you are?",
+    "share_spoken": 0.875,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.7,
+    "round": 3,
+    "question_end": 3.7,
+    "delay": 2.74,
+    "talked_before_question_ended": false,
+    "written": "There's one right across the street.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "There's one right across the street.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.009,
+      "quiet_before_the_first_word": 0.428
+    },
+    "heard": "There's one right across the street.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.9,
+      "gpu": 0.0
+    },
+    "load_after": {
+      "cpu": 8.0,
+      "gpu": 0.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.9,
+    "round": 3,
+    "question_end": 3.9,
+    "delay": 2.4,
+    "talked_before_question_ended": false,
+    "written": "The nearest restaurant is just a few blocks away.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "The nearest restaurant is just a",
+      "few blocks away.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.026,
+      "quiet_before_the_first_word": 0.272
+    },
+    "heard": "The nearest restaurant is just a few blocks away.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.9,
+      "gpu": 11.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 0.0
+    }
+  }
+]
