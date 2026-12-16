@@ -1,0 +1,1172 @@
+[
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 1,
+    "run": 1,
+    "answer": "I see a bottle of Polar Seltzer, and a can of Red Bull.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 1,
+    "run": 2,
+    "answer": "You can see a polar seltzer and a red bull energy drink. One is in a clear plastic bottle with a black cherry label, while the other",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 1,
+    "run": 3,
+    "answer": "I can see a bottle of Polar Seltzer in black cherry flavor, and next to it there's a can of Red Bull.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 1,
+    "run": 4,
+    "answer": "You can see a bottle of Po lar Seltzer on the left, and a can of Red Bull on the right. The seltzer is black cherry flavored.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 1,
+    "run": 5,
+    "answer": "You can see a bottle of Polar Seltzer in black cherry flavor, and next to it is a can of Red Bull.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "The seltzer is black cherry flavor.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "The seltzer is labeled as Black Cherry. So it should have a cherry flavor.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "This is a Polar Seltzer and it says it’s Black Cherry flavor. It looks like a nice fizzy drink that might be quite refreshing.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "It's a black cherry. That sounds really refreshing.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "The sa lter has a black cherry flavor.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "There are 110 calories in the can.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "According to the label, this can contains 110 calories.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "The can shows that there are 110 calories.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "Looking at the can, I can see it says Red Bull. The nutritional information indicates that there are 110 ca lories per serving.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "The can shows 110 calories. So this can has 110 calo ries.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 1,
+    "answer": "I'm sorry but I don't have access to your purchase history or transaction details, so I can't tell you exactly how much you paid for them. You",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 2,
+    "answer": "You paid$5.48 for these two drinks.",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 3,
+    "answer": "You paid $ 2. 39 for both drinks.",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 4,
+    "answer": "I'm sorry, but I can't see any price tag s or receipts in this image, so I don't know how much you spent on them. But if you check the receipt from",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 5,
+    "answer": "This is a bottle of polar seltzer black cherry flavored and a can of red bull. How much did you pay for them?",
+    "right": true
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "Judging by the text on the cover, this album was made by The xx. They are an English indie rock band known for their dreamy sound and moody",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "Based on the text visible on the front cover, it appears to be an album by the band The Good, the Bad and the Ugly. That's likely the artist who created it.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "This looks like a vinyl record. It has a dark, moody cover art with a bedroom scene. If we look closely at the text printed vertically, we can",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "Judging by the cover design, the album belongs to the British post-punk band The Cure. Their albums often feature moody, atmospheric artwork that matches",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "This album is by the British rock band The Soundtrack of Our Lives. They're known for their emotional ly driven music that often feels like",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "It says the good times are here again.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "Okay, let me take a closer look. Hmm, there's some text on the right side here. Oh, now I see it. It says \"The Good, The Bad & The Ugly.\"",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "Looking at the cover of this album, the title is the sea, the fog, the shore.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "The title of the album is the Great Gatsby.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "The title of this album is The Good, The Bad, and The Ugly.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "The sticker lists songs such as Love in an Elevator, She's Not There, and What Is Love.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "Looking at the sticker on the album cover, I can see track titles like “Mistaken,”“Someday Maybe,” and“Sweet Dreams.”These are listed along",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "The songs listed on the sticker include: A Tribute To... My Baby, When You're Smiling, and My Baby Just Loves To Love.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "I can see the black s ticker with white text in the top left corner, but the small font makes it hard to read the exact song names clearly.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "Looking at the sticker, the tracks listed include Make You Feel My Love, Sweet Dreams, Hurt, Cry Me a River,",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 1,
+    "run": 1,
+    "answer": "You're holding a white speckled mug that has Carnegie Mellon University printed on it. It looks like a great school-themed item.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 1,
+    "run": 2,
+    "answer": "You appear to be holding a white ceramic mug with black lettering.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 1,
+    "run": 3,
+    "answer": "Based on what I can see, you are holding a white ceramic mug with some black speckles on it. It has the words \"Carnegie Mellon University\"",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 1,
+    "run": 4,
+    "answer": "You are holding a white ceramic mug with black text that reads Carnegie Mellon University. It also has a dark handle.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 1,
+    "run": 5,
+    "answer": "It looks like you’re holding a mug or a cup.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 1,
+    "answer": "Your mug says Carnegie Mellon University.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 2,
+    "answer": "Your mug says Carnegie Mellon University. That is a well-known university in Pittsburgh.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 3,
+    "answer": "Your mug says Carnegie Mellon University.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 4,
+    "answer": "The mug says Carnegie Mellon University. That's a prestigious institution. Do you attend there?",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 1,
+    "run": 5,
+    "answer": "It says Carnegie Mellon University.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 1,
+    "answer": "Well, we can't actually see inside your mug right now because it's just empty. So we don't know if there's any drink inside. If you want me to guess,",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 2,
+    "answer": "Actually, I can' t tell from this picture whether there is anything in your mug . It's mostly empty so maybe you just finished drinking.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 3,
+    "answer": "I can see that you have a mug here but unfortunately I can' t see into it so I don't know what kind of drink is inside. Maybe you could lift it up for me and let",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 4,
+    "answer": "I can't see inside the mug, so I don't know what's in it.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 5,
+    "answer": "The image doesn't show the contents of the mug clearly. You might be drinking coffee, tea, or just using it as a prop.",
+    "right": false
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 1,
+    "run": 1,
+    "answer": "These are a pair of brown lace-up boots. They look like they're made of suede or a similar textured material and have dark brown laces tied in bows.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 1,
+    "run": 2,
+    "answer": "These appear to be brown, worn-out lace-up boots. They look vintage or well-used with a rugged texture.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 1,
+    "run": 3,
+    "answer": "These are a pair of brown lace-up boots. The leather looks very worn and aged, giving them a vintage feel. The toe caps",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 1,
+    "run": 4,
+    "answer": "These are brown lace-up boots. They have a rugged look with a textured finish on the upper material.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 1,
+    "run": 5,
+    "answer": "These are brown leather shoes. They look like work boots or sturdy lace-ups. The leather has some wear and tear, which gives them a well-used, rugged appearance. They seem",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 1,
+    "run": 1,
+    "answer": "These shoes are mostly brown, with the tips and some areas looking darker from wear.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 1,
+    "run": 2,
+    "answer": "These shoes are brown.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 1,
+    "run": 3,
+    "answer": "The shoes are brown. The color is actually quite dark and rich. It looks more like a deep chocolate brown.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 1,
+    "run": 4,
+    "answer": "The shoes in this image are brown. They have a slightly darker tone near the toe area, adding a bit of visual depth to their appearance.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 1,
+    "run": 5,
+    "answer": "These shoes are brown.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 1,
+    "answer": "I can't tell you the size without seeing a measurement scale. If you put something nearby for scale reference, that would help me guess better.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 2,
+    "answer": "I don't see any size information on the shoes themselves, so it's not possible to determine the size from this photo alone. Without knowing whose feet these belong to or having more context about their",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 3,
+    "answer": "Let me check the size label for you. I'll find it inside the shoe right now. One moment please.",
+    "right": false
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 4,
+    "answer": "It's hard to tell the exact size just by looking at them, but they appear to be a standard adult boot size. Without seeing any labels or having someone try them on, I can'",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 1,
+    "run": 5,
+    "answer": "There’s no information visible in the image that shows the exact size of these shoes. You would need to check the sole or insole tag for that detail.",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 6,
+    "run": 1,
+    "answer": "On the left there is a bottle of Polar seltzer in black cherry flavor. Next to it there's a can of Red Bull energy drink. So those are two popular drinks.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 6,
+    "run": 2,
+    "answer": "There is a polar seltzer water next to a red bull energy drink.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 6,
+    "run": 3,
+    "answer": "You can see a large clear plastic bottle with a maroon label and a small blue can. The bottle says POLAR SELTZER black cherry. And the can has",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 6,
+    "run": 4,
+    "answer": "On the left there is a Polar Selt zer and on the right side there is a Red Bull. Both look like beverages placed together.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "both",
+    "kind": "object",
+    "tiles": 6,
+    "run": 5,
+    "answer": "You can see a bottle of Polar Black Cherry Se lter and a can of Red Bull.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "This is a bottle of Polar seltzer. The label clearly indicates it's black cherry flavored. It looks like a refreshing choice for a drink.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "The seltzer is black cherry.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "The flavor is black cherry.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "flavor",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "Looking at the bottle you can see the label clearly. It says \"Black Cherry\", so the flavor is black cher ry.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "Let me take a closer look I can see the nutritional information on the can. It says 110 calories per can. So there are 110 calories in the can.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "The number of calo ries in the can is ries. I can see the number is written on the can, it is one hundred and ten. So there are one",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "Looking at the can, we can see some numbers on its side. The nutrition facts there show that it contains 110 calories. So that's how many many calories are in the",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "Okay, let me check the can's nutrition info. There's a number visible:110. It probably means 11",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "calories",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "The can shows 110 calories listed per serving.",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 1,
+    "answer": "I'm sorry but I don't know what you paid for these drinks. Could you remind me or tell me what price you paid?",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 2,
+    "answer": "It looks like you've got a big bottle of Polar Seltzer in black cherry flavor and a small can of Red Bull. A typical size Red Bull costs about five to eight dollars depending",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 3,
+    "answer": "Based on these two items, I'd guess about $3 to $4 total, depending on where you bought them. But without your receipt, it's just an estimate.",
+    "right": false
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 4,
+    "answer": "I can’t tell you how much you paid since I don’t have access to your transaction history or payment details. You would need to check your receipt, bank statement, or whatever method you used to pay",
+    "right": true
+  },
+  {
+    "photo": "drinks",
+    "name": "price",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 5,
+    "answer": "I can't tell you how much you paid because I wasn't there when you bought them. You'll have to remember or check your receipt if you still have it.",
+    "right": true
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "This album was made by The Good Dolly Parton.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "Looks like it's The Go-Go's. They were known for blending punk rock with catchy hooks back in the '80s.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "Let me see, this is the Good Dolly album, so the band behind this is The Good Dolly.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "This is the album by The Go ood Dolls. The cover features a girl lying on a bed with dark walls and a window.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "band",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "Judging by the text visible on the record sleeve, it says \"the go go dolls\". So this album was released by the band The Go-Go Dolls.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "The title of the album is Dizzy Girl.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "Looking at the front cover, the album title appears is Dizzy Girl.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "It looks like a vinyl record cover from the group the Good Girls. The title is the dizzy girl.",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "title",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "Okay, let me read it carefully. It mentions Disney'and Balloon, so those are definitely listed. There are also some other titles but",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "Looking at that small black sticker up in the corner, I can just barely make out the song titles. It looks like there’s “Disney,”",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "You can see a small black sticker in the top left corner. It lists three songs:\"Dizzy Girl\", \"Balloon\"and \"Hone",
+    "right": false
+  },
+  {
+    "photo": "record",
+    "name": "songs",
+    "kind": "small text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "The sticker says these songs are included: Disney, Balloon and Dizzy Girl.",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 6,
+    "run": 1,
+    "answer": "You're holding a mug. It is white with black speckles and has a black handle. It says Car negie Mellon University printed",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 6,
+    "run": 2,
+    "answer": "Based on what you are showing you are holding a white ceramic mug with a black handle. It has the words Carnegie Mellon University printed on it in bold black",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 6,
+    "run": 3,
+    "answer": "You’re holding a white ceramic mug. It has small dark speck les scattered across its surface. The handle is black, and there's text printed on",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 6,
+    "run": 4,
+    "answer": "You're holding a white mug with a black handle. It has black letters printed on it saying \"Carnegie Mel lon University.\" This looks",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "holding",
+    "kind": "object",
+    "tiles": 6,
+    "run": 5,
+    "answer": "It looks like you're holding a mug. It's a white ceramic mug with some small dark speckles scattered across its surface. It",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 1,
+    "answer": "Your mug says Carnegie Mellon University. It' s likely from the well-known university.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 2,
+    "answer": "Your mug says Car negie Mellon University.",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 3,
+    "answer": "Your mug reads: Car negie Mel lon lon University That's a school in the US!",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 4,
+    "answer": "It says Carnegie Mellon University.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "says",
+    "kind": "large text",
+    "tiles": 6,
+    "run": 5,
+    "answer": "The text on your mug says Car negie Mellon University.",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 1,
+    "answer": "I don't see any liquid It appears to be empty right now.",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 2,
+    "answer": "I can't tell for sure, since it's empty, but it could be coffee, tea, or maybe hot chocolate. What do you usually drink in one of these?",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 3,
+    "answer": "",
+    "right": false
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 4,
+    "answer": "Well, I can't actually see what's inside because the mug is completely empty but it looks like you might be about to fill it up. Do you have something planned to pour in like coffee or",
+    "right": true
+  },
+  {
+    "photo": "mug",
+    "name": "inside",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 5,
+    "answer": "You are holding a mug from Carnegie Mellon University. But since the cup is empty, I can't see what is inside yet. Maybe you just got it ready to use. Are you going",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 6,
+    "run": 1,
+    "answer": "These are a pair of brown boot s. They appear to be lace- up style and look quite worn. The material seems like suede with a darker toe cap that shows signs",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 6,
+    "run": 2,
+    "answer": "These are a pair of boots. They are made of leather. The leather has been used often. There are laces running through eye lets. They",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 6,
+    "run": 3,
+    "answer": "These are a pair of brown shoes. They look like work boots. The material seems to be leather or a similar textured material. They're tied with shoelaces. They look well-worn, so",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 6,
+    "run": 4,
+    "answer": "These are brown workbo ot boots. They' ve been used a lot, especially at the toe area which looks like dark leather. They also have a mix of textures including some",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "kind",
+    "kind": "object",
+    "tiles": 6,
+    "run": 5,
+    "answer": "These are a pair of men's worksh otes. They look very well used.",
+    "right": false
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 6,
+    "run": 1,
+    "answer": "The shoes are brown, with a slightly weathered look on the front. They look like they’ve been worn a lot.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 6,
+    "run": 2,
+    "answer": "The shoes are mostly brown. The toes are look darker than the rest. The color seems a bit faded. So maybe they've been used for a while.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 6,
+    "run": 3,
+    "answer": "These shoes are brown. They look like they are made of leather or a similar material. The soles look pretty worn out too.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 6,
+    "run": 4,
+    "answer": "These shoes are primarily brown.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "color",
+    "kind": "object",
+    "tiles": 6,
+    "run": 5,
+    "answer": "These shoes are brown. They have a dark, slightly weather ed look.",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 1,
+    "answer": "I'm sorry, but based on this image alone, there is no way for me to tell you exactly what size these shoes are. Without a reference object nearby such as a ruler or person's foot next",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 2,
+    "answer": "I can't tell the exact size of these shoes from just looking at them. They look like adult-sized work boots, probably around US size 8 to 12, but",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 3,
+    "answer": "Looking at these shoes, it appears that they might be a little smaller size, perhaps a size six or seven. However, without any labels visible, it's really hard to say",
+    "right": true
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 4,
+    "answer": "Based on their appearance and scale relative to the floor tiles, they seem to be adult-sized, likely in the range 36 to 45 European size range.",
+    "right": false
+  },
+  {
+    "photo": "boots",
+    "name": "size",
+    "kind": "unknown",
+    "tiles": 6,
+    "run": 5,
+    "answer": "Hmm, let me take a closer look at these brown boots. From what this angle, it's a bit difficult to see the specific number printed inside. I",
+    "right": false
+  }
+]

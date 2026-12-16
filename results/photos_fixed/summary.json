@@ -1,0 +1,46 @@
+{
+  "up to 1 tiles": {
+    "object": {
+      "right": 20,
+      "silent": 0,
+      "trials": 20
+    },
+    "large text": {
+      "right": 10,
+      "silent": 0,
+      "trials": 20
+    },
+    "small text": {
+      "right": 5,
+      "silent": 0,
+      "trials": 10
+    },
+    "unknown": {
+      "right": 10,
+      "silent": 0,
+      "trials": 15
+    }
+  },
+  "up to 6 tiles": {
+    "object": {
+      "right": 18,
+      "silent": 0,
+      "trials": 20
+    },
+    "large text": {
+      "right": 6,
+      "silent": 3,
+      "trials": 20
+    },
+    "small text": {
+      "right": 5,
+      "silent": 1,
+      "trials": 10
+    },
+    "unknown": {
+      "right": 10,
+      "silent": 1,
+      "trials": 15
+    }
+  }
+}
