@@ -1,0 +1,9 @@
+# For the original PyTorch code, in an environment of its own (Python 3.11).
+transformers==4.51.0
+accelerate
+torch==2.8.0
+torchaudio==2.8.0
+minicpmo-utils[all]==1.0.6
+setuptools<81
+soundfile
+librosa

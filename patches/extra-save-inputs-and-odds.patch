@@ -1,0 +1,71 @@
+--- a/tools/omni/omni.cpp
++++ b/tools/omni/omni.cpp
+@@ -1344,6 +1344,14 @@
+ 
+ static const char * sample_with_hidden_and_token(struct common_sampler * smpl, struct omni_context * ctx_omni, common_params* params, int * n_past, float *& hidden_states, llama_token & token_id) {
+     float * logits = llama_get_logits_ith(ctx_omni->ctx_llama, -1);
++    static FILE * odds_file = getenv("OMNI_ODDS") ? fopen(getenv("OMNI_ODDS"), "ab") : nullptr;
++    const int odds_n = llama_vocab_n_tokens(llama_model_get_vocab(llama_get_model(ctx_omni->ctx_llama)));
++    const int odds_past = *n_past;
++    if (odds_file && logits) {
++        fwrite(&odds_n, 4, 1, odds_file);
++        fwrite(&odds_past, 4, 1, odds_file);
++        fwrite(logits, 4, odds_n, odds_file);
++    }
+     
+     // 🔧 [双工模式] 在采样前调整 logits
+     if (ctx_omni->duplex_mode) {
+@@ -1406,6 +1414,11 @@
+     const llama_token id = second_ends ? (llama_token) ctx_omni->special_token_chunk_eos
+                                        : common_sampler_sample(smpl, ctx_omni->ctx_llama, -1);
+     token_id = id;  // 保存token ID
++    if (odds_file) {
++        const int picked = id;
++        fwrite(&picked, 4, 1, odds_file);
++        fflush(odds_file);
++    }
+     common_sampler_accept(smpl, id, true);
+     static std::string ret;
+     if (llama_vocab_is_eog(llama_model_get_vocab(llama_get_model(ctx_omni->ctx_llama)), id)) {
+@@ -2545,6 +2558,8 @@
+     fclose(f);
+ }
+ 
++static void save_inputs(const float * data, int tokens, int width);
++
+ // ========== RAS (Repetition Aware Sampling) Implementation ==========
+ // Ported from Python: tts_streaming_generate.py
+ // Key idea: Use nucleus sampling (top_p + top_k), but if too many recent tokens repeat,
+@@ -9697,6 +9712,16 @@
+ //
+ // 如果 emb_cache 未初始化，回退到原始多段路径（duplex_do_prefill_one）。
+ // ---------------------------------------------------------------------------
++static void save_inputs(const float * data, int tokens, int width) {
++    static FILE * file = getenv("OMNI_INPUTS") ? fopen(getenv("OMNI_INPUTS"), "ab") : nullptr;
++    if (file) {
++        fwrite(&tokens, 4, 1, file);
++        fwrite(&width, 4, 1, file);
++        fwrite(data, 4, (size_t) tokens * width, file);
++        fflush(file);
++    }
++}
++
+ static bool duplex_do_prefill_one_fused(omni_context * ctx_omni, common_params * params,
+                                         DuplexPrefillPacket * packet,
+                                         int hidden_size) {
+@@ -9761,6 +9786,7 @@
+         return false;
+     }
+ 
++    save_inputs(fused.data(), fused_ntok, hidden_size);
+     // One shot prefill: 77 tokens 远小于 n_batch(512)，实际只会 1 次 llama_decode。
+     if (!prefill_with_emb(ctx_omni, params, fused.data(),
+                           fused_ntok, params->n_batch, &ctx_omni->n_past)) {
+@@ -10475,6 +10501,7 @@
+             // Step 2: 获取并 prefill 参考音频的 APM embedding
+             auto * audio_embeds = omni_audio_embed_make_with_filename(ctx_omni->ctx_audio, ctx_omni->params->cpuparams.n_threads, aud_fname);
+             if (audio_embeds != nullptr && audio_embeds->n_pos > 0) {
++                save_inputs(audio_embeds->embed, audio_embeds->n_pos, llama_n_embd(llama_get_model(ctx_omni->ctx_llama)));
+                 prefill_with_emb(ctx_omni, ctx_omni->params, audio_embeds->embed, audio_embeds->n_pos, 
+                                 ctx_omni->params->n_batch, &ctx_omni->n_past);
+                 omni_embed_free(audio_embeds);
