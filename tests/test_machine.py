@@ -1,3 +1,5 @@
+import pytest
+
 from minicpm_eval import machine
 from minicpm_eval.machine import Load, run_undisturbed, settled_load, wait_until_quiet
 
@@ -13,6 +15,7 @@ def use_loads(monkeypatch, *loads):
     remaining = iter(loads)
     monkeypatch.setattr(machine, "settled_load", lambda: next(remaining))
     monkeypatch.setattr(machine, "wait_until_quiet", lambda: QUIET)
+    monkeypatch.setattr(machine.time, "sleep", lambda seconds: None)
 
 
 def test_repeats_a_disturbed_trial(monkeypatch):
@@ -51,3 +54,25 @@ def test_a_slow_moment_in_the_middle_counts_as_a_disturbance(monkeypatch):
     use_loads(monkeypatch, QUIET, QUIET)
     result = run_undisturbed(lambda: {}, engine=FakeEngine([320, 1800, 330], [320, 310]))
     assert result["tries"] == 2 and result["undisturbed"] and result["slow_moments"] == 0
+
+
+def test_the_watcher_names_other_busy_programs(monkeypatch):
+    listing = " 250.0 /Applications/Docker.app/com.docker.backend\n 180.0 /x/llama-omni-server\n  12.0 /usr/bin/small\n"
+    monkeypatch.setattr(machine, "_output", lambda *command: listing)
+    watcher = machine.Watcher(every=0.01)
+    watcher.start()
+    while not watcher.seen:
+        pass
+    assert watcher.stop() == {"com.docker.backend": 250}
+
+
+def test_the_watcher_stops_even_if_the_trial_fails(monkeypatch):
+    use_loads(monkeypatch, QUIET)
+    running = machine.threading.active_count()
+
+    def trial():
+        raise ValueError("broken")
+
+    with pytest.raises(ValueError):
+        run_undisturbed(trial)
+    assert machine.threading.active_count() == running

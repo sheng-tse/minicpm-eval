@@ -6,6 +6,7 @@ make replies look several times slower than they are.
 
 import re
 import subprocess
+import threading
 import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass
@@ -14,6 +15,7 @@ from .engine import Engine
 
 MAX_CPU = 12  # percent of the whole machine
 MAX_GPU = 20
+OURS = {"llama-omni-server", "python3", "python3.12", "ps", "top", "ffmpeg", "caffeinate"}
 SLOW_SOUND = 900  # milliseconds for about one second of speech; on a quiet machine it takes about 320
 
 
@@ -63,13 +65,39 @@ def settled_load(measure: Callable[[], Load] = current_load, patience: int = 20)
     return load
 
 
+class Watcher(threading.Thread):
+    """Notes which other programs are busy while a trial runs, so a slowdown can be explained."""
+
+    def __init__(self, every: float = 5) -> None:
+        super().__init__(daemon=True)
+        self.every, self.seen, self._done = every, {}, threading.Event()
+
+    def run(self) -> None:
+        while not self._done.wait(self.every):
+            for line in _output("ps", "-Aro", "%cpu=,comm=").splitlines()[:8]:
+                use, name = line.split(None, 1)
+                name = name.split("/")[-1].strip()
+                if float(use) >= 40 and name not in OURS:
+                    self.seen[name] = max(self.seen.get(name, 0), round(float(use)))
+
+    def stop(self) -> dict[str, int]:
+        self._done.set()
+        self.join()
+        return self.seen
+
+
 def run_undisturbed(
-    trial: Callable[[], dict], attempts: int = 3, allow_busy: bool = False, engine: Engine | None = None
+    trial: Callable[[], dict],
+    attempts: int = 8,
+    allow_busy: bool = False,
+    engine: Engine | None = None,
+    pause: float = 45,
 ) -> dict:
     """Run `trial` with the machine quiet before and after, retrying if something else started.
 
     Something can also start and finish in between. If `engine` is given, a moment
     when it made speech far more slowly than usual counts as a disturbance too.
+    After a disturbance it waits `pause` seconds, because most of them pass.
 
     The result says whether it was `undisturbed`, so a disturbed one can be left
     out, and how many tries it took. With `allow_busy` it runs right away, which is
@@ -80,13 +108,19 @@ def run_undisturbed(
     for attempt in range(1, attempts + 1):
         before = wait_until_quiet()
         log_start = engine.log_size() if engine else 0
-        result = trial()
+        watcher = Watcher()
+        watcher.start()
+        try:
+            result = trial()
+        finally:
+            others = watcher.stop()
         after = settled_load()
         slow = [t for t in engine.sound_times(log_start) if t > SLOW_SOUND] if engine else []
         if (after.quiet and not slow) or attempt == attempts:
             break
         reason = f"speech slowed down to {max(slow):.0f} ms" if slow else f"CPU {after.cpu:.0f}%, GPU {after.gpu:.0f}%"
-        print(f"another program became busy ({reason}), repeating", flush=True)
+        print(f"disturbed at {time.strftime('%H:%M')} ({reason}; busy: {others or 'nothing above 40% CPU'}), repeating", flush=True)
+        time.sleep(pause)
     return result | {
         "undisturbed": after.quiet and not slow,
         "slow_moments": len(slow),

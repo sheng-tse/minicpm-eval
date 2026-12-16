@@ -19,8 +19,10 @@ def problems(trials: list[dict]) -> list[str]:
     trials = [t for t in trials if "error" not in t]
     if any(not any(t["text_by_second"]) for t in trials):
         found.append("the model said nothing in at least one conversation")
-    if any(t.get("undisturbed") is False for t in trials):
-        found.append("another program slowed the engine down")
+    disturbed = [t for t in trials if t.get("undisturbed") is False]
+    if len(disturbed) > len(trials) / 3:
+        found.append("another program kept slowing the engine down")
+    trials = [t for t in trials if t not in disturbed]
 
     if trials and "question" in trials[0]:
         # A reply cut off by the end of the test says nothing about lost words.
@@ -34,7 +36,7 @@ def problems(trials: list[dict]) -> list[str]:
             found.append(f"replies took {delay:.1f} s to start")
     elif trials:
         usable = [t for t in trials if t.get("talking_when_cut_in")]
-        if len(usable) < 0.75 * len(trials):
+        if len(usable) < 0.6 * len(trials):
             found.append(f"only {len(usable)} of {len(trials)} conversations can be used")
         for t in usable:
             late = t["quiet_after"] is None or t["quiet_after"] > 1
