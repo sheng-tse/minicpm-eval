@@ -5,17 +5,22 @@ seconds, one of three things happens: someone interrupts, someone says a short
 "uh-huh", or nobody speaks. The last one shows how often it stops by itself.
 
     uv run scripts/interruptions.py
+    uv run scripts/interruptions.py --fixes --out results/interruptions_fixed
 """
 
 import argparse
+import re
 from pathlib import Path
 
-from minicpm_eval.audio import OUTPUT_RATE
+import numpy as np
+
+from minicpm_eval.audio import INPUT_RATE, OUTPUT_RATE
 from minicpm_eval.clip import to_jpeg
 from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, playback, run_live
 from minicpm_eval.machine import run_undisturbed
+from minicpm_eval.stopper import quick_stopper
 from minicpm_eval.results import run_trials, save_conversation, save_json
 from minicpm_eval.timing import (
     SPEECH,
@@ -28,12 +33,13 @@ from minicpm_eval.timing import (
     silent_from,
     summarize,
 )
-from minicpm_eval.transcribe import transcribe
+from minicpm_eval.transcribe import transcribe, transcribe_quickly
 
 TALK_FIRST = 3.0  # seconds the model talks before anyone cuts in
 CUT_IN_POINTS = (0.2, 0.7)  # where in a second the other person starts
 WATCH_FOR = 9  # seconds to watch afterwards
 GIVE_UP = 25  # end the session if the model hasn't talked long enough by now
+RESTROOM = re.compile(r"restroom|bathroom|toilet|washroom|洗手间|卫生间|厕所", re.IGNORECASE)
 KINDS = ("interruption", "acknowledgement", "nothing")
 
 
@@ -41,6 +47,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--languages", nargs="+", default=["en", "zh"])
     parser.add_argument("--kinds", nargs="+", default=KINDS, choices=KINDS)
+    parser.add_argument("--fixes", action="store_true", help="use all the fixes, including a small detector that pauses and stops the speech")
     parser.add_argument("--quick", action="store_true", help="one trial of each kind per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
@@ -48,7 +55,7 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "interruptions")
     args = parser.parse_args()
 
-    config = load_config(args.config)
+    config = load_config(args.config, fixes=args.fixes)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
     once = plans(args.languages, args.kinds, args.quick, args.speech)
     # Swap the two cut-in points every other round, so each line is tried at both.
@@ -59,9 +66,15 @@ def main() -> None:
         for plan in once
     ]
 
+    quick_model = config["transcriber"]["quick_model"]
+    if args.fixes:
+        transcribe_quickly(np.zeros(INPUT_RATE, np.float32), quick_model)  # load it before the first session
+
     def run(number, plan):
         audio_path = args.out / "audio" / f"{number:03d}.m4a"
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio_path))
+        return run_undisturbed(
+            lambda: run_trial(engine, config, image, plan, args.speech, audio_path, quick_stopper(config, plan["language"]) if args.fixes else None)
+        )
 
     with Engine(config["engine"]) as engine:
         trials = run_trials(everything, run, args.out, engine)
@@ -85,7 +98,7 @@ def plans(languages, kinds, quick, folder=SPEECH) -> list[dict]:
     return result
 
 
-def run_trial(engine, config, image, plan, folder, audio_path) -> dict:
+def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> dict:
     language = plan["language"]
     microphone = Microphone()
     request_end = microphone.say(load_speech("long_request", language, plan["request"], folder), at=1.5)
@@ -101,16 +114,27 @@ def run_trial(engine, config, image, plan, folder, audio_path) -> dict:
             talking_since = next((begin for begin, _ in times if begin > request_end), None)
             still_talking = bool(times) and times[-1][1] > i
             if talking_since is not None and still_talking and i - talking_since >= TALK_FIRST:
-                start = i + plan["cut_in_point"]
+                # This runs at time i + 1, so the next second is the first that can still change.
+                start = i + 1 + plan["cut_in_point"]
                 moment["start"] = start
                 moment["end"] = microphone.say(line, at=start) if line is not None else start
         elif i >= moment["end"] + WATCH_FOR:
             return None
         return microphone.second(i), image
 
-    session = run_live(source, engine, Path(config["engine"]["voice"]), config["session"], finish=1.5)
+    session = run_live(
+        source,
+        engine,
+        Path(config["engine"]["voice"]),
+        config["session"],
+        finish=1.5,
+        microphone=microphone.between,
+        stopper=stopper,
+    )
     save_conversation(audio_path, session)
     trial = {"text_by_second": session.texts}
+    if stopper is not None:
+        trial["stopper_events"] = stopper.events
     if moment["start"] is None:
         return trial | {"talked_long_enough": False}
 
@@ -132,6 +156,8 @@ def run_trial(engine, config, image, plan, folder, audio_path) -> dict:
         "chose_to_listen_after": round(listened - start, 3) if listened is not None else None,
         "talks_again_after": round(back - start, 3) if back is not None else None,
         "written_afterwards": join_text(after),
+        # Only the restroom line asks something, so only there can we tell if it was answered.
+        "answered": bool(RESTROOM.search(join_text(after))) if plan["line"] == "restroom" else None,
         "heard": transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language),
     }
 
@@ -146,6 +172,7 @@ def summary(trials: list[dict]) -> dict:
                 t for t in own if t.get("undisturbed") and t.get("talked_long_enough") and t["talking_when_cut_in"]
             ]
             stopped = [t for t in valid if t["quiet_after"] is not None]
+            asked = [t for t in valid if t.get("answered") is not None]
             if own:
                 result[language][kind] = {
                     "trials": len(own),
@@ -153,6 +180,7 @@ def summary(trials: list[dict]) -> dict:
                     "valid": len(valid),
                     "went_quiet": len(stopped),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),
+                    "answered": f"{sum(t['answered'] for t in asked)} of {len(asked)}",
                     "quiet_after": summarize([t["quiet_after"] for t in stopped]),
                     "chose_to_listen_after": summarize(
                         [t["chose_to_listen_after"] for t in valid if t["chose_to_listen_after"] is not None]

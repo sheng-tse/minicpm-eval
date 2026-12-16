@@ -20,9 +20,11 @@ from pathlib import Path
 import numpy as np
 import websockets
 
-from .audio import OUTPUT_RATE, read_audio
+from .audio import OUTPUT_RATE, read_audio, skip_opening_noise
 from .clip import Clip
 from .engine import Engine
+from .player import Player
+from .stopper import Stopper
 
 
 class EngineStuck(RuntimeError):
@@ -42,6 +44,7 @@ class Session:
     decided: list[float | None] = field(default_factory=list)  # when the model answered each second
     texts: list[str] = field(default_factory=list)  # what it wrote for each second, "" if it listened
     sounds: list[Sound] = field(default_factory=list)  # pieces of speech, in order
+    player: Player | None = None  # what was played, if something could pause or stop it
 
     @property
     def speech(self) -> np.ndarray:
@@ -89,6 +92,8 @@ def run_live(
     instructions: str = "",
     realtime: bool = True,
     image_tiles: int | None = None,
+    microphone: Callable[[float, float], np.ndarray] | None = None,
+    stopper: Stopper | None = None,
 ) -> Session:
     """Play `source` to the model and return what came back.
 
@@ -96,13 +101,16 @@ def run_live(
     `instructions` are added to the system prompt. `image_tiles` lets the engine
     cut an image into up to that many tiles, which shows more detail but uses
     more of the context.
+
+    `stopper` can pause or stop the model's speech when someone talks over it. It
+    hears `microphone(start, end)` as it happens, not once per second.
     """
     setup = {"mode": "full_duplex", "use_tts": True, "voice": {"ref_audio": _encode(read_audio(voice))}, "config": options}
     if instructions:
         # The engine puts this right after the voice sample, so it has to close that part itself.
         setup["system_prompt"] = f"<|audio_end|>{instructions}<|im_end|>\n"
     try:
-        return asyncio.run(_run(source, engine.address, setup, finish, realtime, image_tiles))
+        return asyncio.run(_run(source, engine.address, setup, finish, realtime, image_tiles, microphone, stopper))
     except websockets.ConnectionClosed as error:
         raise EngineStuck(f"connection closed: {error}") from error
 
@@ -112,7 +120,14 @@ def _encode(samples: np.ndarray) -> str:
 
 
 async def _run(
-    source: Source, address: str, setup: dict, finish: float, realtime: bool, image_tiles: int | None
+    source: Source,
+    address: str,
+    setup: dict,
+    finish: float,
+    realtime: bool,
+    image_tiles: int | None,
+    microphone: Callable[[float, float], np.ndarray] | None,
+    stopper: Stopper | None,
 ) -> Session:
     session = Session()
     async with websockets.connect(f"ws://{address}/backend", max_size=None, ping_interval=None) as ws:
@@ -123,6 +138,10 @@ async def _run(
 
         start = time.perf_counter()
         receiver = asyncio.create_task(_receive(ws, session, start))
+        guard = None
+        if stopper is not None:
+            session.player = Player()
+            guard = asyncio.create_task(_guard(session, stopper, microphone, start))
         i = 0
         while True:
             if realtime:
@@ -140,6 +159,8 @@ async def _run(
                 message["video_frames"] = [base64.b64encode(image).decode()]
                 if image_tiles is not None:
                     message["max_slice_nums"] = image_tiles
+            if stopper is not None and stopper.state == "stopped" and stopper.person_talking:
+                message["hints"] = {"force_listen": True}
             session.heard.append(sound)
             session.decided.append(None)
             session.texts.append("")
@@ -150,7 +171,57 @@ async def _run(
         if receiver.done():
             receiver.result()  # raises if the session failed
         receiver.cancel()
+        if guard is not None:
+            if guard.done():
+                guard.result()  # raises if it failed
+            guard.cancel()
     return session
+
+
+async def _guard(session: Session, stopper: Stopper, microphone, start: float, every: float = 0.05) -> None:
+    """Run the loudspeaker and let `stopper` control it while the session goes on.
+
+    This also leaves out the noise the engine makes at the start of a reply.
+    """
+    player, queued, time_heard = session.player, 0, 0.0
+    waiting_for_new_reply = False
+    stopped_at = 0
+    spoken_text = 0  # how much text belongs to replies that have already been played
+    while True:
+        await asyncio.sleep(max(0.0, start + time_heard + every - time.perf_counter()))
+        now = time.perf_counter() - start
+        player.advance(now)
+
+        if waiting_for_new_reply:
+            # Speech from the old reply can still arrive. Keep only what follows new text.
+            fresh = next((t for t, text in zip(session.decided[stopped_at:], session.texts[stopped_at:]) if text), None)
+            while queued < len(session.sounds) and (fresh is None or session.sounds[queued].arrived < fresh + 0.2):
+                queued += 1
+            waiting_for_new_reply = queued == len(session.sounds)
+        while not waiting_for_new_reply and queued < len(session.sounds):
+            samples = session.sounds[queued].samples
+            queued += 1
+            if not player.is_talking():  # a new reply starts here
+                written = sum(map(len, session.texts))
+                if written == spoken_text:
+                    continue  # the model sometimes "speaks" without any words, which is only noise
+                samples = skip_opening_noise(samples)
+            spoken_text = sum(map(len, session.texts))
+            player.add(samples)
+
+        samples = microphone(time_heard, now)
+        time_heard = now
+        # Finding out what was said takes a moment, so don't hold up the session meanwhile.
+        action = await asyncio.to_thread(stopper.hear, samples, player.is_talking())
+        player.advance(time.perf_counter() - start)
+        if action == "pause":
+            player.paused = True
+        elif action == "resume":
+            player.paused = False
+        elif action == "stop":
+            player.drop()
+            waiting_for_new_reply = True
+            stopped_at = len(session.sent)  # the first second the model hasn't been given yet
 
 
 async def _until_decided(session: Session, second: int, receiver: asyncio.Task, timeout: float = 30) -> None:
@@ -180,7 +251,10 @@ async def _receive(ws, session: Session, start: float) -> None:
 
 
 def playback(session: Session) -> list[tuple[float, float]]:
-    """When a listener hears each piece: once it has arrived and the previous one is done."""
+    """When a listener hears each piece: once it has arrived and the previous one is done.
+
+    This is for sessions without a `stopper`.
+    """
     times, end = [], 0.0
     for sound in session.sounds:
         begin = max(sound.arrived, end)
@@ -191,6 +265,9 @@ def playback(session: Session) -> list[tuple[float, float]]:
 
 def listener_track(session: Session, length: float = 0.0) -> np.ndarray:
     """The model's speech as a listener hears it, including the waits."""
+    if session.player is not None:
+        track = session.player.track
+        return np.pad(track, (0, max(0, int(length * OUTPUT_RATE) - len(track))))
     times = playback(session)
     end = max([length] + [e for _, e in times])
     track = np.zeros(int(end * OUTPUT_RATE) + 1, dtype=np.float32)

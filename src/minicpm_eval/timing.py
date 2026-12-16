@@ -35,10 +35,13 @@ class Microphone:
 
     def second(self, i: int) -> np.ndarray:
         """The sound between times i and i + 1."""
-        out = np.zeros(INPUT_RATE, dtype=np.float32)
-        left = i * INPUT_RATE
+        return self.between(i, i + 1)
+
+    def between(self, start: float, end: float) -> np.ndarray:
+        left, right = round(start * INPUT_RATE), round(end * INPUT_RATE)
+        out = np.zeros(right - left, dtype=np.float32)
         for begin, speech in self.parts:
-            a, b = max(begin, left), min(begin + len(speech), left + INPUT_RATE)
+            a, b = max(begin, left), min(begin + len(speech), right)
             if a < b:
                 out[a - left : b - left] += speech[a - begin : b - begin]
         return out
@@ -52,6 +55,12 @@ def reply_spans(session: Session) -> list[tuple[float, float]]:
 def first_sound_after(spans: list[tuple[float, float]], t: float) -> float | None:
     """When sound first starts after `t`. Sound already playing at `t` doesn't count."""
     return next((start for start, _ in spans if start >= t), None)
+
+
+def first_word_after(track: np.ndarray, t: float) -> float | None:
+    """When the first real word starts after `t`, ignoring the short noise before most replies."""
+    spans = loud_spans(track, OUTPUT_RATE, threshold_db=-50, max_gap=0.06)
+    return next((start for start, end in spans if start >= t and end - start > 0.2), None)
 
 
 def is_sounding(spans: list[tuple[float, float]], t: float, slack: float = 0.5) -> bool:

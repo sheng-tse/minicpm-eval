@@ -1,0 +1,107 @@
+"""Notice when someone talks over the avatar, and decide whether it should stop.
+
+MiniCPM-o only takes in sound once per second and often carries on regardless.
+This runs beside it and needs no training:
+
+1. Someone has been talking for a moment: pause the avatar at once.
+2. Find out what they said. A short "uh-huh" or "okay" means carry on.
+3. Anything else means stop: drop the speech that is still waiting, and have the
+   model listen until the person has finished.
+"""
+
+import re
+from collections.abc import Callable
+from dataclasses import dataclass, field
+
+import numpy as np
+import torch
+from silero_vad import load_silero_vad
+
+from .audio import INPUT_RATE
+
+FRAME = 512  # samples per check, 32 ms
+VOICE = 0.5  # how sure the detector must be that it hears a voice
+PAUSE_AFTER = 0.19  # seconds of voice before pausing
+JUDGE_AFTER = 0.9  # seconds of talking before deciding, if they haven't finished
+FINISHED_AFTER = 0.35  # seconds of quiet that mean they have finished
+
+CARRY_ON = re.compile(
+    r"^(?:\W*\b(?:a+h+a+|uh+|huh|uh-?huh|mm+|hmm+|mhm+|mm-?hmm+|hm+|oh|ah+|okay|ok|k|yeah|yes|yep|yup|right|sure|"
+    r"i see|got it|cool|nice|wow|great|good|really|alright|all right)\b\W*)*$",
+    re.IGNORECASE,
+)
+CARRY_ON_CHINESE = re.compile(r"^[\s阿嗯啊哦噢喔唔呃哈对是的好行知道了，。、！？,.!?]*$")
+
+
+def means_carry_on(words: str) -> bool:
+    """Whether the words only show that someone is listening."""
+    return bool(CARRY_ON.match(words) or CARRY_ON_CHINESE.match(words))
+
+
+def quick_stopper(config: dict, language: str | None = None) -> "Stopper":
+    """A Stopper that uses the small Whisper model from the settings."""
+    from .transcribe import transcribe_quickly
+
+    model = config["transcriber"]["quick_model"]
+    return Stopper(lambda samples: transcribe_quickly(samples, model, language))
+
+
+@dataclass
+class Stopper:
+    """Feed it the microphone in order. It answers with "pause", "resume", "stop" or None."""
+
+    transcribe: Callable[[np.ndarray], str]
+    events: list[dict] = field(default_factory=list)
+    person_talking: bool = False
+    state: str = "idle"  # idle, judging or stopped
+
+    def __post_init__(self) -> None:
+        torch.set_num_threads(1)
+        self._detector = load_silero_vad()
+        self._rest = np.zeros(0, np.float32)
+        self._recent: list[bool] = []
+        self._spoken: list[np.ndarray] = []
+        self._quiet = self._time = 0.0
+
+    def hear(self, samples: np.ndarray, avatar_talking: bool) -> str | None:
+        """Take in the next piece of microphone sound."""
+        self._rest = np.concatenate([self._rest, samples])
+        action = None
+        while len(self._rest) >= FRAME:
+            frame, self._rest = self._rest[:FRAME], self._rest[FRAME:]
+            action = self._step(frame, avatar_talking) or action
+        return action
+
+    def _step(self, frame: np.ndarray, avatar_talking: bool) -> str | None:
+        with torch.no_grad():
+            voice = float(self._detector(torch.from_numpy(frame), INPUT_RATE)) > VOICE
+        length = FRAME / INPUT_RATE
+        self._time += length
+        self._quiet = 0.0 if voice else self._quiet + length
+        self._recent = (self._recent + [voice])[-round(0.3 / length) :]
+        # Keep a little sound from before the voice started, so no word is cut.
+        self._spoken.append(frame)
+        if self.state == "idle":
+            self._spoken = self._spoken[-round(0.5 / length) :]
+
+        self.person_talking = self._quiet < FINISHED_AFTER and any(self._recent)
+        if self.state == "idle" and avatar_talking and sum(self._recent) * length >= PAUSE_AFTER:
+            self.state = "judging"
+            self._started = self._time
+            return self._note("pause")
+        if self.state == "judging":
+            finished = self._quiet >= FINISHED_AFTER
+            if finished or self._time - self._started >= JUDGE_AFTER:
+                words = self.transcribe(np.concatenate(self._spoken))
+                if means_carry_on(words) and not finished:
+                    self._started = self._time  # "okay, ..." may go on, so listen a little longer
+                    return None
+                self.state = "idle" if means_carry_on(words) else "stopped"
+                return self._note("resume" if self.state == "idle" else "stop", words)
+        if self.state == "stopped" and self._quiet >= FINISHED_AFTER:
+            self.state = "idle"
+        return None
+
+    def _note(self, action: str, words: str = "") -> str:
+        self.events.append({"time": round(self._time, 3), "action": action} | ({"words": words} if words else {}))
+        return action
