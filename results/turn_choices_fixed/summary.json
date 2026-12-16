@@ -1,0 +1,19 @@
+{
+  "listen scale 1.0": {
+    "interruption": {
+      "trials": 15,
+      "talked_long_enough": 15,
+      "chose_to_listen": 5
+    },
+    "acknowledgement": {
+      "trials": 15,
+      "talked_long_enough": 15,
+      "chose_to_listen": 0
+    },
+    "nothing": {
+      "trials": 6,
+      "talked_long_enough": 6,
+      "chose_to_listen": 0
+    }
+  }
+}
