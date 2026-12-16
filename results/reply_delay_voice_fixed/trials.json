@@ -5,45 +5,56 @@
     "end_point": 0.1,
     "round": 1,
     "question_end": 5.1,
-    "delay": 2.02,
+    "delay": 2.04,
     "delay_to_first_word": 2.0,
     "talked_before_question_ended": false,
-    "written": "Sure thing! How about a science kit or a Lego set? They’re both really fun and educational.",
+    "written": "Sure thing! A great gift for a ten-year-old might be something fun and engaging. How about a cool science kit or a board game that they haven't tried before? If they love to read, a popular book series or a fun graphic novel could be perfect. Do they have any hobbies you know about? Like art, sports, or video games?",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      " Sure thing! How about a science kit",
-      " or a Lego set? They’re",
-      " both really fun and educational.",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "Sure thing! A",
+      "great gift",
+      "for a ten-year-old",
+      "might be something",
+      "fun and engaging.",
+      "How",
+      "about a cool science",
+      "kit or",
+      "a board game that",
+      "they haven't tried before?",
+      "If they",
+      "love to read, a",
+      "popular book series",
+      "or a fun graphic",
+      "novel could",
+      "be perfect. Do",
+      "they have any",
+      "hobbies you know about?",
+      "Like art,",
+      "sports, or",
+      "video games?"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.046,
-      "quiet_before_the_first_word": 0.071
+      "computing_the_first_sound": 0.981,
+      "quiet_before_the_first_word": 0.157
     },
-    "heard": "Sure thing! How about a science kit or a Lego set? Thank you.",
-    "share_spoken": 0.647,
+    "heard": "A great gift for a 10-year-old might be something fun and engaging. How about a cool science kit or a board game that they haven't tried before? If they love to read, a popular book series or a fun graphic novel could perfect. Do they have any hobbies you know about, like art, sports?",
+    "share_spoken": 0.903,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 7.6,
-      "gpu": 18.0
+      "cpu": 5.8,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 15.0
+      "cpu": 4.8,
+      "gpu": 12.0
     }
   },
   {
@@ -52,45 +63,56 @@
     "end_point": 0.3,
     "round": 1,
     "question_end": 5.3,
-    "delay": 2.04,
-    "delay_to_first_word": 2.04,
+    "delay": 1.76,
+    "delay_to_first_word": 1.76,
     "talked_before_question_ended": false,
-    "written": "Sure, how about a science kit?",
+    "written": "Oh, a 10-year-old is such a fun age! I think it really depends on what they like. If they love video games, a new game or even some cool gaming accessories would be awesome. If they’re into books, maybe get them the latest novel in their favorite series or even a fun activity book. For something more hands-on, science kits are always",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Sure, how about",
-      "a science kit?",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "Oh, a 1",
+      "0-year-old is such a",
+      "fun age! I",
+      "think it really",
+      "depends on what they like.",
+      "If they",
+      "love video games,",
+      "a new game",
+      "or even some cool",
+      "gaming accessories",
+      "would be awesome.",
+      "If",
+      "they’re into books, maybe",
+      "get them the",
+      "latest novel in their",
+      "favorite series or",
+      "even a fun",
+      "activity book. For",
+      "something more",
+      "hands-on, science",
+      "kits are always"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.999,
-      "quiet_before_the_first_word": 0.34
+      "computing_the_first_sound": 1.025,
+      "quiet_before_the_first_word": 0.032
     },
-    "heard": "Sure, how about a science kit?",
-    "share_spoken": 1.0,
+    "heard": "Oh, a 10-year-old is such a fun age. I think it really depends on what they like. If they love video games, a new game, or even some cool gaming accessories would be awesome. If they're into books, maybe get them the latest novel in their favorite series, or even a fun activity book. For something more hands-on,",
+    "share_spoken": 0.938,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.2,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 12.0
     },
     "load_after": {
       "cpu": 4.3,
-      "gpu": 14.0
+      "gpu": 12.0
     }
   },
   {
@@ -99,45 +121,56 @@
     "end_point": 0.5,
     "round": 1,
     "question_end": 5.5,
-    "delay": 1.52,
-    "delay_to_first_word": 1.5,
+    "delay": 1.6,
+    "delay_to_first_word": 1.88,
     "talked_before_question_ended": false,
-    "written": "Absolutely!",
+    "written": "Sure, a great gift for a 10 year old would depend on their interests, but generally speaking things like educational toys, activity kits, or books are usually well received. If they love adventure or mystery stories, a popular chapter book might be just right. Or if they enjoy hands-on learning, a science experiment kit or a LEGO set can be really fun. What kind of hobbies do they have? That could help narrow it down even more.",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Absolutely!",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      " Sure,",
+      " a",
+      " great",
+      " gift for",
+      " a 10 year old",
+      " would depend on their interests,",
+      " but",
+      " generally speaking",
+      " things like educational",
+      " toys, activity",
+      " kits, or books are usually well received. If",
+      " they love adventure or",
+      " mystery stories, a",
+      " popular chapter",
+      " book might",
+      " be just right. Or",
+      " if they enjoy hands-on",
+      " learning, a science experiment kit or a LEGO set can be really fun. What",
+      " kind of hobbies do they have? That",
+      " could help narrow it",
+      " down even more."
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.5,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.948,
-      "quiet_before_the_first_word": 0.071
+      "computing_the_first_sound": 0.956,
+      "quiet_before_the_first_word": 0.142
     },
-    "heard": "Absolutely",
-    "share_spoken": 1.0,
+    "heard": "I will use you to use this first word to use. Sure, high, great, gift for a 10-year-old would depend on their interests. But generally speaking, things like educational toys, activity kits, or books are usually well received. If they love a chapter book or if they enjoy hands-on learning, a science kind of hobbies do they have.",
+    "share_spoken": 0.628,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.7,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 4.8,
-      "gpu": 14.0
+      "cpu": 4.1,
+      "gpu": 13.0
     }
   },
   {
@@ -146,10 +179,10 @@
     "end_point": 0.7,
     "round": 1,
     "question_end": 5.7,
-    "delay": 2.38,
-    "delay_to_first_word": 2.38,
+    "delay": 2.3,
+    "delay_to_first_word": 2.3,
     "talked_before_question_ended": false,
-    "written": "That depends on the kid's interests.",
+    "written": "Sure, how about something interactive and educational? A STEM toy like a coding robot or a science experiment kit could be really engaging and fun. If they love building, an advanced LEGO set or a model airplane kit might also work well. Do",
     "text_by_second": [
       "",
       "",
@@ -157,34 +190,45 @@
       "",
       "",
       "",
-      "That depends on the kid's",
-      "interests.",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "Sure, how",
+      "about something interactive",
+      "and",
+      "educational?",
+      "A STEM",
+      "toy like a coding",
+      "robot",
+      "or a science",
+      "experiment",
+      "kit could",
+      "be really engaging",
+      "and",
+      "fun. If",
+      "they love building,",
+      "an",
+      "advanced LEGO",
+      "set or a",
+      "model airplane kit",
+      "might also",
+      "work well. Do"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.037,
-      "quiet_before_the_first_word": 0.041
+      "computing_the_first_sound": 0.993,
+      "quiet_before_the_first_word": 0.005
     },
-    "heard": "That depends on the kid's interests.",
-    "share_spoken": 1.0,
+    "heard": "I could sure how about something interactive and educational a stem toy like a coding robot or a science experiment could be really engaging and fun if they love building an advanced Lego set or a model airplane kit.",
+    "share_spoken": 0.86,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.8,
-      "gpu": 14.0
+      "cpu": 4.3,
+      "gpu": 13.0
     },
     "load_after": {
-      "cpu": 5.3,
-      "gpu": 13.0
+      "cpu": 4.1,
+      "gpu": 12.0
     }
   },
   {
@@ -193,10 +237,10 @@
     "end_point": 0.9,
     "round": 1,
     "question_end": 5.9,
-    "delay": 2.24,
-    "delay_to_first_word": 2.24,
+    "delay": 2.1,
+    "delay_to_first_word": 2.1,
     "talked_before_question_ended": false,
-    "written": "Sure thing, a 10-year-old loves stuff they can play with or use their imagination with. How about a cool action figure they like? Or a fun board",
+    "written": "Sure thing, a good gift for a 1 0-year-old depends on their interests, but here are a few ideas. If they like playing games, consider a board game or a puzzle set. For kids who enjoy creativity, an art kit with colored pencils and sketchbooks works well. Also, STEM toys like",
     "text_by_second": [
       "",
       "",
@@ -204,34 +248,45 @@
       "",
       "",
       "",
-      "Sure thing, a 10-year-old",
-      "loves stuff",
-      "they can play with or",
-      "use their imagination",
-      "with. How",
-      "about a",
-      "cool action figure they",
-      "like? Or",
-      "a fun board"
+      " Sure thing, a",
+      " good gift for a 1",
+      " 0-year-old depends on",
+      " their interests,",
+      " but here are",
+      " a few ideas. If",
+      " they",
+      " like playing games,",
+      " consider a",
+      " board game or a",
+      " puzzle set. For",
+      " kids who enjoy",
+      " creativity,",
+      " an",
+      " art kit with colored",
+      " pencils and",
+      " sketchbooks works",
+      " well. Also,",
+      " STEM",
+      " toys like"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.103,
-      "quiet_before_the_first_word": 0.035
+      "computing_the_first_sound": 0.947,
+      "quiet_before_the_first_word": 0.05
     },
-    "heard": "Sure thing, a 10 year old loves stuff they can play with or use their imagination with. How about a cool action figure they like?",
-    "share_spoken": 0.862,
+    "heard": "A good gift for a 10-year-old depends on their interests, but here are a few ideas. If they like playing games, consider a board game or a puzzle set. For kids who enjoy creativity, an art kit with colored pencils and sketchbooks works well. Also,",
+    "share_spoken": 0.868,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.2,
-      "gpu": 13.0
+      "cpu": 4.6,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 8.7,
-      "gpu": 19.0
+      "cpu": 4.5,
+      "gpu": 12.0
     }
   },
   {
@@ -240,21 +295,32 @@
     "end_point": 0.1,
     "round": 1,
     "question_end": 4.1,
-    "delay": 2.94,
-    "delay_to_first_word": 2.94,
+    "delay": 2.18,
+    "delay_to_first_word": 2.26,
     "talked_before_question_ended": false,
-    "written": "I'm sorry but I don't know your location.",
+    "written": "The nearest restaurant is probably around the corner. If you walk straight ahead and take a slight left at the next intersection, there ’s a small diner just past the convenience store. It’s got outdoor seating and serves breakfast all day long. You should see its sign when you get close.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "",
-      "I'm sorry but I",
-      "don't know your location.",
-      "",
-      "",
-      "",
+      " The nearest",
+      " restaurant is probably",
+      " around the corner.",
+      " If",
+      " you walk straight",
+      " ahead and take",
+      " a slight left at the",
+      " next intersection, there",
+      " ’s a small diner just",
+      " past the convenience",
+      " store. It’s",
+      " got outdoor",
+      " seating and serves",
+      " breakfast all",
+      " day long. You should",
+      " see its sign when",
+      " you get close.",
       "",
       "",
       "",
@@ -262,22 +328,22 @@
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.008,
-      "quiet_before_the_first_word": 0.031
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.959,
+      "quiet_before_the_first_word": 0.318
     },
-    "heard": "I'm sorry, but I don't know your location.",
-    "share_spoken": 1.0,
+    "heard": "The nearest x-fau yi, the nearest rastani, ne called, nada, nadao, next der, any, passed the bow, and der, and the rest is der, a faber, any, and take a",
+    "share_spoken": 0.115,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 6.6,
-      "gpu": 15.0
+      "cpu": 6.8,
+      "gpu": 11.0
     },
     "load_after": {
-      "cpu": 5.1,
-      "gpu": 13.0
+      "cpu": 4.3,
+      "gpu": 12.0
     }
   },
   {
@@ -286,21 +352,32 @@
     "end_point": 0.3,
     "round": 1,
     "question_end": 4.3,
-    "delay": 1.78,
-    "delay_to_first_word": 1.78,
+    "delay": 1.72,
+    "delay_to_first_word": 1.72,
     "talked_before_question_ended": false,
-    "written": "Excuse me, is there a restroom nearby?",
+    "written": "There's a small Italian place just two blocks away if you want pasta or pizza. Or if you're in a rush, there's a fast-casual spot half a block down that does sandwiches and salads. Would you prefer quick food or something sit- down?",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      " Excuse me, is",
-      " there a restroom",
-      " nearby?",
-      "",
-      "",
-      "",
+      " There's a",
+      " small Italian place",
+      " just two blocks",
+      " away if you",
+      " want pasta or",
+      " pizza. Or",
+      " if you're in a",
+      " rush, there's a",
+      " fast-casual spot",
+      " half a",
+      " block down that does",
+      " sandwiches and",
+      " salads.",
+      " Would",
+      " you prefer quick",
+      " food or something sit-",
+      " down?",
       "",
       "",
       "",
@@ -309,21 +386,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.009,
-      "quiet_before_the_first_word": 0.07
+      "computing_the_first_sound": 0.982,
+      "quiet_before_the_first_word": 0.035
     },
-    "heard": "Excuse me, is there a restroom nearby?",
+    "heard": "There's a boss small Italian place just two blocks away if you want pasta or pizza. Or if you're in a rush, there's a fast casual spot, half a block down that does sandwiches and salads. Would you prefer quick food or something sit down?",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.4,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 5.0,
-      "gpu": 15.0
+      "cpu": 4.5,
+      "gpu": 0.0
     }
   },
   {
@@ -332,18 +409,29 @@
     "end_point": 0.5,
     "round": 1,
     "question_end": 4.5,
-    "delay": 2.52,
-    "delay_to_first_word": 2.52,
+    "delay": 1.94,
+    "delay_to_first_word": 1.94,
     "talked_before_question_ended": false,
-    "written": "The nearest restaurant is just around the corner.",
+    "written": "There is a restaurant about one hundred meters from here, go straight and turn left at the first crossroad. There is also another restaurant further ahead. Which type of food do you prefer?",
     "text_by_second": [
       "",
       "",
       "",
       "",
+      " There is",
+      " a restaurant about one",
+      " hundred meters",
+      " from here, go",
+      " straight and turn",
+      " left at the first",
+      " crossroad. There",
+      " is also",
+      " another restaurant further",
+      " ahead. Which",
+      " type",
+      " of food do you prefer?",
       "",
-      "The nearest restaurant is",
-      "just around the corner.",
+      "",
       "",
       "",
       "",
@@ -354,22 +442,22 @@
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.5,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 0.994,
-      "quiet_before_the_first_word": 0.024
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.967,
+      "quiet_before_the_first_word": 0.471
     },
-    "heard": "The nearest restaurant is just around the corner.",
+    "heard": "There is a restaurant about 100 meters from here. Go straight and turn left at the first crossroad. There is also another restaurant further ahead. Which type of food do you prefer?",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.7,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 5.0,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 13.0
     }
   },
   {
@@ -378,16 +466,27 @@
     "end_point": 0.7,
     "round": 1,
     "question_end": 3.7,
-    "delay": 2.58,
-    "delay_to_first_word": 2.66,
+    "delay": 1.54,
+    "delay_to_first_word": 1.54,
     "talked_before_question_ended": false,
-    "written": "Just down the street.",
+    "written": "I can help you find a nearby restaurant. Could you please tell me your current location or give me some context?",
     "text_by_second": [
       "",
       "",
       "",
+      " I can",
+      " help you",
+      " find a nearby",
+      " restaurant. Could you",
+      " please tell me your current",
+      " location or",
+      " give me some context?",
       "",
-      "Just down the street.",
+      "",
+      "",
+      "",
+      "",
+      "",
       "",
       "",
       "",
@@ -399,22 +498,22 @@
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.005,
-      "quiet_before_the_first_word": 0.272
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.955,
+      "quiet_before_the_first_word": 0.283
     },
-    "heard": "Just down the street.",
-    "share_spoken": 1.0,
+    "heard": "I can help you find a nearby restaurant. Could you please tell me your current location or give me some content?",
+    "share_spoken": 0.952,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 6.2,
-      "gpu": 14.0
+      "cpu": 4.3,
+      "gpu": 13.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 15.0
+      "cpu": 4.5,
+      "gpu": 13.0
     }
   },
   {
@@ -423,17 +522,28 @@
     "end_point": 0.9,
     "round": 1,
     "question_end": 3.9,
-    "delay": 2.16,
-    "delay_to_first_word": 2.16,
+    "delay": 2.22,
+    "delay_to_first_word": 2.22,
     "talked_before_question_ended": false,
-    "written": "There's one just across the street.",
+    "written": "There is a restaurant on Main Street just a few blocks away. Would you like directions to get there?",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "There's one just across the",
-      "street.",
+      "There is a restaurant",
+      "on Main",
+      "Street just a",
+      "few blocks",
+      "away. Would",
+      "you like directions to",
+      "get there?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "",
       "",
       "",
@@ -445,21 +555,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.032,
-      "quiet_before_the_first_word": 0.025
+      "computing_the_first_sound": 1.101,
+      "quiet_before_the_first_word": 0.019
     },
-    "heard": "There's one just across the street.",
+    "heard": "There is a restaurant on Main Street just a few blocks away. Would you like directions to get there?",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.9,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 4.9,
-      "gpu": 15.0
+      "cpu": 4.6,
+      "gpu": 13.0
     }
   },
   {
@@ -468,45 +578,56 @@
     "end_point": 0.1,
     "round": 2,
     "question_end": 5.1,
-    "delay": 2.2,
-    "delay_to_first_word": 2.18,
+    "delay": 1.92,
+    "delay_to_first_word": 1.92,
     "talked_before_question_ended": false,
-    "written": "Sure, how about a robot kit?",
+    "written": "Sure thing I'd say a really cool gift for a ten-year-old would be something interactive and fun Like maybe a STEM toy such as a robot kit or a coding doll That gets them excited about learning while still being super entertaining Another great option is a subscription to a kid",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Sure, how about a",
-      "robot kit?",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "Sure thing",
+      "I'd say",
+      "a really cool gift",
+      "for a ten-year-old would",
+      "be something interactive",
+      "and",
+      "fun Like",
+      "maybe a",
+      "STEM toy such",
+      "as a robot",
+      "kit or",
+      "a coding",
+      "doll That gets",
+      "them excited",
+      "about learning",
+      "while still being",
+      "super entertaining Another",
+      "great",
+      "option is a",
+      "subscription",
+      "to a kid"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.011,
-      "quiet_before_the_first_word": 0.288
+      "computing_the_first_sound": 0.967,
+      "quiet_before_the_first_word": 0.05
     },
-    "heard": "Sure, how about a robot kit?",
-    "share_spoken": 1.0,
+    "heard": "Sure thing. I'd say a really cool gift for a 10-year-old would be something interactive and fun. Like maybe a STEM toy, such as a robot kit, or a coding doll. That gets them excited about learning while still being super entertaining. Another great option is a subscription.",
+    "share_spoken": 0.943,
     "undisturbed": true,
     "slow_moments": 0,
-    "tries": 1,
+    "tries": 2,
     "load_before": {
-      "cpu": 5.1,
-      "gpu": 14.0
+      "cpu": 3.9,
+      "gpu": 15.0
     },
     "load_after": {
-      "cpu": 4.5,
-      "gpu": 13.0
+      "cpu": 6.2,
+      "gpu": 12.0
     }
   },
   {
@@ -515,45 +636,56 @@
     "end_point": 0.3,
     "round": 2,
     "question_end": 5.3,
-    "delay": 1.74,
-    "delay_to_first_word": 1.74,
+    "delay": 1.72,
+    "delay_to_first_word": 1.72,
     "talked_before_question_ended": false,
-    "written": "Absolutely! A great idea would be a board game. Many ten-year-olds love games like Sc rabble Junior or Ticket to Ride Kids. They are fun and educational too.",
+    "written": "That depends on their interests but a popular choice is a fun STEM kit like a robot building set or a science experiment set If they love art maybe get them a cool sketchbook with a set of colored pencils or some fun stickers Books that match their favorite characters from shows or games are always a hit too Just make sure it's age",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Absolutely! A",
-      "great idea would",
-      "be a board game.",
-      "Many ten-year-olds",
-      "love games like Sc",
-      "rabble Junior or Ticket",
-      "to Ride Kids.",
-      "They are fun and",
-      "educational too.",
-      ""
+      "That depends on their",
+      "interests",
+      "but a popular choice",
+      "is a fun STEM kit like",
+      "a robot building",
+      "set or a",
+      "science experiment set",
+      "If they",
+      "love art maybe",
+      "get them a",
+      "cool sketchbook with a",
+      "set of colored pencils",
+      "or",
+      "some fun stickers",
+      "Books that",
+      "match their favorite characters",
+      "from shows or",
+      "games are always",
+      "a hit too Just",
+      "make",
+      "sure it's age"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.983,
-      "quiet_before_the_first_word": 0.055
+      "computing_the_first_sound": 1.026,
+      "quiet_before_the_first_word": 0.0
     },
-    "heard": "Absolutely. A great idea would be a board game. Many 10-year-olds love games like Scrabble Jr. or Ticket to Ride Kids. They are fun and educational too.",
-    "share_spoken": 0.966,
+    "heard": "That depends on their interests, but a popular choice is a fun STEM kit like a robot building set or a science experiment set. If they love art, maybe get them a cool sketchbook with a set of colored pencils or some fun stickers. Books that match their favorite characters from shows or games are always a hit too.",
+    "share_spoken": 0.908,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.1,
-      "gpu": 14.0
+      "cpu": 4.6,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 5.2,
-      "gpu": 14.0
+      "cpu": 5.1,
+      "gpu": 12.0
     }
   },
   {
@@ -562,11 +694,70 @@
     "end_point": 0.5,
     "round": 2,
     "question_end": 5.5,
-    "delay": 1.6,
+    "delay": 1.56,
     "delay_to_first_word": 1.54,
     "talked_before_question_ended": false,
-    "written": "That depends on their interests.",
+    "written": "Hi, sure, I can definitely help with that. To make a great suggestion, I ’d need to know a bit more about the child’s interests. For example, do they like reading, playing video games, doing crafts, or perhaps sports? Also, what is your budget for the gift? Knowing these",
     "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Hi, sure,",
+      " I",
+      " can definitely help",
+      " with that. To",
+      " make a",
+      " great suggestion, I",
+      " ’d need",
+      " to know a bit",
+      " more about the child’s",
+      " interests. For",
+      " example,",
+      " do",
+      " they like reading, playing",
+      " video",
+      " games, doing",
+      " crafts,",
+      " or perhaps",
+      " sports? Also,",
+      " what is",
+      " your budget for the",
+      " gift? Knowing these"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.009,
+      "quiet_before_the_first_word": 0.05
+    },
+    "heard": "Hi, sure, I can definitely help with that. To make a great suggestion, I need to know a bit more about the child's interests. For example, do they like reading, playing video games, doing crafts, or perhaps sports? what is your budget",
+    "share_spoken": 0.854,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 12.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 12.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 2,
+    "question_end": 5.7,
+    "delay": 2.4,
+    "delay_to_first_word": 2.68,
+    "talked_before_question_ended": false,
+    "written": "That depends on their interests. Do they enjoy building things, like LEGO sets or model kits? Or are they into books, especially chapter books or graphic novels? Maybe something tech y like a kids' tablet or a fun activity kit for arts and crafts? Let me know what they like best and I can give you some better ideas.",
+    "text_by_second": [
+      "",
       "",
       "",
       "",
@@ -574,80 +765,43 @@
       "",
       "That depends on",
       "their interests.",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    "parts": {
-      "waiting_for_the_second_to_pass": 0.5,
-      "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.971,
-      "quiet_before_the_first_word": 0.126
-    },
-    "heard": "That depends on their interests.",
-    "share_spoken": 1.0,
-    "undisturbed": true,
-    "slow_moments": 0,
-    "tries": 1,
-    "load_before": {
-      "cpu": 4.2,
-      "gpu": 15.0
-    },
-    "load_after": {
-      "cpu": 5.2,
-      "gpu": 15.0
-    }
-  },
-  {
-    "language": "en",
-    "question": "gift",
-    "end_point": 0.7,
-    "round": 2,
-    "question_end": 5.7,
-    "delay": 2.64,
-    "delay_to_first_word": 2.64,
-    "talked_before_question_ended": false,
-    "written": "Sure, a great gift for a 10 year old could be a science kit. They love hands-on stuff. Or you could get them a cool board game like Explorers. How about something they",
-    "text_by_second": [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "Sure, a great gift for",
-      "a 10 year old could",
-      "be a science kit. They",
-      "love hands-on stuff.",
-      "Or you",
-      "could get them a cool board",
-      "game like Explorers.",
-      "How",
-      "about something they"
+      "Do they enjoy",
+      "building things,",
+      "like LEGO",
+      "sets or model kits?",
+      "Or are",
+      "they into books,",
+      "especially chapter",
+      "books or graphic",
+      "novels? Maybe",
+      "something tech",
+      "y like a",
+      "kids' tablet or",
+      "a fun activity kit",
+      "for arts and crafts?",
+      "Let",
+      "me know what they",
+      "like best and I can",
+      "give you some better ideas."
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.032,
-      "quiet_before_the_first_word": 0.305
+      "computing_the_first_sound": 0.972,
+      "quiet_before_the_first_word": 0.126
     },
-    "heard": "Sure, a great gift for a ten-year-old could be a science kit, they love hands-on stuff. Or you could get them a cool board game like Explorers.",
-    "share_spoken": 0.882,
+    "heard": "That depends on their interests. Do they enjoy building things like Lego sets or model kits? Or are they into books, especially chapter books or graphic novels? Maybe something techy like a kid's tablet or a fun activity kit for arts and crafts? Let me know what they like best and I will",
+    "share_spoken": 0.879,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.2,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 5.2,
-      "gpu": 14.0
+      "cpu": 4.3,
+      "gpu": 13.0
     }
   },
   {
@@ -656,10 +810,10 @@
     "end_point": 0.9,
     "round": 2,
     "question_end": 5.9,
-    "delay": 2.12,
-    "delay_to_first_word": 2.12,
+    "delay": 2.1,
+    "delay_to_first_word": 2.1,
     "talked_before_question_ended": false,
-    "written": "Sure! A great gift for a 10-year-old could be a science kit, which helps them learn through fun experiments.",
+    "written": "That depends on what they're into! If they love playing games, consider a new video game console or a cool gaming headset. If they enjoy reading, a book by their favorite author or series could be awesome. For someone who likes to build things, a LEGO set or a science",
     "text_by_second": [
       "",
       "",
@@ -667,33 +821,44 @@
       "",
       "",
       "",
-      "Sure! A",
-      "great gift for a 10-",
-      "year-old could be a science",
-      "kit, which helps",
-      "them learn",
-      "through fun experiments.",
-      "",
-      "",
-      ""
+      "That depends on what",
+      "they're into! If",
+      "they love playing",
+      "games, consider",
+      "a new",
+      "video game console",
+      "or a cool",
+      "gaming headset.",
+      "If",
+      "they enjoy",
+      "reading, a book",
+      "by their favorite",
+      "author or",
+      "series could",
+      "be awesome.",
+      "For",
+      "someone who",
+      "likes to build",
+      "things, a LEGO",
+      "set or a science"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 0.974,
-      "quiet_before_the_first_word": 0.046
+      "computing_the_first_sound": 0.996,
+      "quiet_before_the_first_word": 0.002
     },
-    "heard": "How about... Sure! A great gift for a 10-year-old could be a science kit, which helps them learn through fun experiments.",
-    "share_spoken": 1.0,
+    "heard": "That depends on what they're into. If they love playing games, consider a new video game console or a cool gaming headset. If they enjoy reading, a book by their favorite author or series could be awesome. For us, a one zang who likes to build things",
+    "share_spoken": 0.86,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
       "cpu": 4.8,
-      "gpu": 14.0
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 4.5,
+      "cpu": 4.2,
       "gpu": 13.0
     }
   },
@@ -703,18 +868,29 @@
     "end_point": 0.1,
     "round": 2,
     "question_end": 4.1,
-    "delay": 3.02,
-    "delay_to_first_word": 3.02,
+    "delay": 1.94,
+    "delay_to_first_word": 1.94,
     "talked_before_question_ended": false,
-    "written": "I'm sorry but I don't know where you are.",
+    "written": "There is a restaurant just down the street if you turn right at the next corner. It' s called The Corner Cafe and they have really good pizza and salads. You can also get takeout if you want to eat somewhere else.",
     "text_by_second": [
       "",
       "",
       "",
       "",
+      " There is a restaurant",
+      " just down",
+      " the street if you turn",
+      " right at",
+      " the next corner. It'",
+      " s called",
+      " The Corner",
+      " Cafe and",
+      " they have really good",
+      " pizza and salads.",
+      " You can",
+      " also get takeout if",
+      " you want to eat somewhere else.",
       "",
-      "I'm sorry but I don't",
-      "know where you are.",
       "",
       "",
       "",
@@ -725,22 +901,22 @@
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.064,
-      "quiet_before_the_first_word": 0.053
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.009,
+      "quiet_before_the_first_word": 0.028
     },
-    "heard": "I'm sorry but I don't know where you are",
-    "share_spoken": 1.0,
+    "heard": "There is a restaurant just down the street if you turn right at the next corner. It's called The Corner Cafe and they have really good pizza and salads. You can also get takeout if you want to eat somewhere else.",
+    "share_spoken": 0.976,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.9,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 13.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 0.0
+      "cpu": 4.3,
+      "gpu": 13.0
     }
   },
   {
@@ -749,20 +925,31 @@
     "end_point": 0.3,
     "round": 2,
     "question_end": 4.3,
-    "delay": 2.02,
-    "delay_to_first_word": 2.3,
+    "delay": 1.96,
+    "delay_to_first_word": 1.96,
     "talked_before_question_ended": false,
-    "written": "Just head straight ahead. You ’ll see it on your right side. It’s just a short walk away.",
+    "written": "A restaurant is located on the ground floor of the shopping mall across the street, which is only about two minutes away by foot. If you walk straight ahead past the bus stop, you will see the entrance directly in front of you. Is there anything specific you would like to order?",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      " Just head straight ahead. You",
-      " ’ll see it on your right side.",
-      " It’s just a short walk away.",
-      "",
-      "",
+      " A restaurant is",
+      " located on the",
+      " ground floor of",
+      " the shopping mall",
+      " across the street, which",
+      " is only about",
+      " two minutes away by",
+      " foot. If",
+      " you walk straight",
+      " ahead past",
+      " the bus stop, you",
+      " will see the entrance",
+      " directly in front",
+      " of you. Is there",
+      " anything specific",
+      " you would like to order?",
       "",
       "",
       "",
@@ -772,21 +959,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.027,
-      "quiet_before_the_first_word": 0.289
+      "computing_the_first_sound": 0.932,
+      "quiet_before_the_first_word": 0.325
     },
-    "heard": "Just head straight ahead, you see it on your right side, it's just a short walk away.",
-    "share_spoken": 0.944,
+    "heard": "A restaurant is located on the ground floor of the shopping mall across the street, which is only about 2 minutes away by foot. If you walk straight ahead past the bus stop, you will see the entrance directly in front of you. Is there anything specific you would like to order?",
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.6,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 15.0
+      "cpu": 5.7,
+      "gpu": 12.0
     }
   },
   {
@@ -795,18 +982,29 @@
     "end_point": 0.5,
     "round": 2,
     "question_end": 4.5,
-    "delay": 2.56,
-    "delay_to_first_word": 2.56,
+    "delay": 1.52,
+    "delay_to_first_word": 1.52,
     "talked_before_question_ended": false,
-    "written": "The nearest restaurant is right down that street.",
+    "written": "Ok, let me check for you. There is a restaurant called Subway just around the corner. It's pretty close and has good reviews. Would you like directions or more details?",
     "text_by_second": [
       "",
       "",
       "",
       "",
+      " Ok,",
+      " let",
+      " me check for you.",
+      " There is",
+      " a restaurant called",
+      " Subway just",
+      " around the corner.",
+      " It's pretty",
+      " close and has",
+      " good reviews.",
+      " Would",
+      " you like directions",
+      " or more details?",
       "",
-      "The nearest restaurant is right",
-      "down that street.",
       "",
       "",
       "",
@@ -817,22 +1015,22 @@
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.5,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.007,
-      "quiet_before_the_first_word": 0.052
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.953,
+      "quiet_before_the_first_word": 0.064
     },
-    "heard": "The nearest restaurant is right down that street.",
+    "heard": "Okay, let me check for you. There is a restaurant called Subway just around the corner. It's pretty close and has good reviews. Would you like directions or more details?",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.9,
-      "gpu": 14.0
+      "cpu": 4.7,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.9,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 12.0
     }
   },
   {
@@ -841,16 +1039,27 @@
     "end_point": 0.7,
     "round": 2,
     "question_end": 3.7,
-    "delay": 2.42,
-    "delay_to_first_word": 2.42,
+    "delay": 2.72,
+    "delay_to_first_word": 2.72,
     "talked_before_question_ended": false,
-    "written": "There's one right across the street.",
+    "written": "I'm sorry, but I don't have access to your current location, so I can't tell you where the nearest restaurant is. If you'd like, you could open a map app on your phone and search for nearby restaurants. That way you'll get real-time results based on where you are.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "There's one right across the street.",
+      "I'm sorry, but I don'",
+      "t have access",
+      "to your current location, so",
+      "I can't tell you",
+      "where the nearest restaurant",
+      "is. If you'd like,",
+      "you could open a map app on",
+      "your phone and search for nearby",
+      "restaurants. That",
+      "way you'll",
+      "get real-time results based",
+      "on where you are.",
       "",
       "",
       "",
@@ -863,21 +1072,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.08,
-      "quiet_before_the_first_word": 0.038
+      "computing_the_first_sound": 1.088,
+      "quiet_before_the_first_word": 0.329
     },
-    "heard": "There's one right across the street.",
-    "share_spoken": 1.0,
+    "heard": "I'm sorry, but I don't have access to your current location, so I can't tell you where the nearest restaurant is. If you'd like, you could open a map app on your phone and search for nearby. That way you'll get real-time results based on where you are.",
+    "share_spoken": 0.98,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.8,
-      "gpu": 14.0
+      "cpu": 4.7,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 5.4,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 0.0
     }
   },
   {
@@ -886,17 +1095,28 @@
     "end_point": 0.9,
     "round": 2,
     "question_end": 3.9,
-    "delay": 2.16,
-    "delay_to_first_word": 2.16,
+    "delay": 2.2,
+    "delay_to_first_word": 2.18,
     "talked_before_question_ended": false,
-    "written": "There’s a cafe just around the corner.",
+    "written": "Sure thing, I'll find it for you right away. Just give me a second while I pull up your current location.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "There’s a cafe just",
-      "around the corner.",
+      "Sure thing, I'",
+      "ll",
+      "find it for you right",
+      "away.",
+      "Just give me",
+      "a second while I pull",
+      "up your current location.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "",
       "",
       "",
@@ -908,21 +1128,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.009,
-      "quiet_before_the_first_word": 0.049
+      "computing_the_first_sound": 1.017,
+      "quiet_before_the_first_word": 0.08
     },
-    "heard": "There's a cafe just around the corner.",
+    "heard": "Sure thing. I'll find it for you right away. Just give me a second while I pull up your current location.",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.3,
-      "gpu": 14.0
+      "cpu": 4.1,
+      "gpu": 13.0
     },
     "load_after": {
-      "cpu": 5.1,
-      "gpu": 14.0
+      "cpu": 4.0,
+      "gpu": 12.0
     }
   },
   {
@@ -931,22 +1151,33 @@
     "end_point": 0.1,
     "round": 3,
     "question_end": 5.1,
-    "delay": 2.26,
-    "delay_to_first_word": 2.24,
+    "delay": 2.04,
+    "delay_to_first_word": 2.04,
     "talked_before_question_ended": false,
-    "written": "Sure, what are their interests?",
+    "written": "Sure, how about a science experiment kit? They’re fun, educational, and help kids learn through play. Or, if they love to build, a Lego set or a model car would be great. Do you know their interests? That could help narrow it down even more.",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Sure, what are their",
-      "interests?",
-      "",
-      "",
-      "",
-      "",
+      " Sure, how about",
+      " a science",
+      " experiment",
+      " kit? They’re",
+      " fun, educational,",
+      " and help",
+      " kids learn through",
+      " play. Or, if",
+      " they love to build,",
+      " a Lego",
+      " set or a",
+      " model car would be great.",
+      " Do you",
+      " know their interests?",
+      " That could help",
+      " narrow it down even",
+      " more.",
       "",
       "",
       "",
@@ -955,21 +1186,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.007,
-      "quiet_before_the_first_word": 0.351
+      "computing_the_first_sound": 1.004,
+      "quiet_before_the_first_word": 0.135
     },
-    "heard": "Sure, what are their interests?",
+    "heard": "Sure. How about a science experiment kit? They're fun, educational, and help kids learn through play. Or if they love to build, a Lego set or a model car would be great. Do you know their interests? That could help narrow it down even more.",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
-    "tries": 1,
+    "tries": 2,
     "load_before": {
-      "cpu": 5.6,
-      "gpu": 15.0
+      "cpu": 4.4,
+      "gpu": 13.0
     },
     "load_after": {
-      "cpu": 4.8,
-      "gpu": 13.0
+      "cpu": 5.1,
+      "gpu": 12.0
     }
   },
   {
@@ -978,45 +1209,56 @@
     "end_point": 0.3,
     "round": 3,
     "question_end": 5.3,
-    "delay": 1.7,
+    "delay": 1.74,
     "delay_to_first_word": 1.7,
     "talked_before_question_ended": false,
-    "written": "Absolutely",
+    "written": "For a 10 year old I would suggest something that combines fun and learning Like a science experiment kit or maybe a coding toy computer Those tend to keep them engaged for hours And they get to build stuff or create their own projects If the kid loves books then consider a popular series or maybe a",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Absolutely",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "For a",
+      "10 year old I",
+      "would suggest something",
+      "that combines",
+      "fun and learning",
+      "Like",
+      "a science",
+      "experiment kit or",
+      "maybe",
+      "a coding toy computer",
+      "Those tend",
+      "to keep them engaged",
+      "for hours And",
+      "they get to",
+      "build stuff or",
+      "create their own projects",
+      "If the",
+      "kid loves",
+      "books then consider a",
+      "popular series",
+      "or maybe a"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.938,
-      "quiet_before_the_first_word": 0.061
+      "computing_the_first_sound": 0.957,
+      "quiet_before_the_first_word": 0.082
     },
-    "heard": "Absolutely",
-    "share_spoken": 1.0,
+    "heard": "For a 10 year old, I would suggest something that combines fun and learning, like a science experiment kit, or maybe a coding toy computer. Those tend to keep them engaged for hours, and they get to build stuff or create their own projects. If the kid loves books then consider a popular",
+    "share_spoken": 0.93,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.1,
-      "gpu": 13.0
+      "cpu": 4.3,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 14.0
+      "cpu": 4.6,
+      "gpu": 13.0
     }
   },
   {
@@ -1025,45 +1267,56 @@
     "end_point": 0.5,
     "round": 3,
     "question_end": 5.5,
-    "delay": 2.92,
-    "delay_to_first_word": 2.92,
+    "delay": 1.48,
+    "delay_to_first_word": 1.48,
     "talked_before_question_ended": false,
-    "written": "How about a book by an author they like?",
+    "written": "Well, that depends on what the kid likes. But some pretty solid choices are things like books, especially ones in series that they might want to keep reading. If they like art, getting a sketchbook or some cool pens is usually a hit. Science kits are fun too, like crystal growing",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "",
-      "How about a book by an author they",
-      "like?",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      " Well,",
+      " that depends",
+      " on what the",
+      " kid likes. But",
+      " some pretty",
+      " solid choices are",
+      " things like",
+      " books, especially",
+      " ones",
+      " in series that",
+      " they might want to",
+      " keep reading.",
+      " If they like art,",
+      " getting a",
+      " sketchbook or some",
+      " cool pens is",
+      " usually a hit.",
+      " Science",
+      " kits are fun too,",
+      " like crystal",
+      " growing"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.5,
-      "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.078,
-      "quiet_before_the_first_word": 0.34
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.958,
+      "quiet_before_the_first_word": 0.021
     },
-    "heard": "How about a book by an author they like?",
-    "share_spoken": 1.0,
+    "heard": "Well, that depends on what the kid likes. But some pretty solid choices are things like books, especially ones in series that they might want to keep reading. If they like art, getting a sketchbook or some cool pens is usually a hit. Science kits are fun too, like...",
+    "share_spoken": 0.961,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.6,
-      "gpu": 14.0
+      "cpu": 4.2,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 5.0,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 12.0
     }
   },
   {
@@ -1072,45 +1325,56 @@
     "end_point": 0.7,
     "round": 3,
     "question_end": 5.7,
-    "delay": 1.3,
-    "delay_to_first_word": 1.3,
+    "delay": 1.34,
+    "delay_to_first_word": 1.34,
     "talked_before_question_ended": false,
-    "written": "Sure, that's a fun age!",
+    "written": "Yeah, that ’s totally possible! First, think about what this person likes. Does he like games, cartoons, or sports? Then look at gifts related to those hobbies. For example, if he loves playing video games, you can buy him game s, game accessories, or even gift cards so he can buy his own games later. If he’s into",
     "text_by_second": [
       "",
       "",
       "",
       "",
       "",
-      "Sure,",
-      "that's a fun",
-      "age!",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      " Yeah, that",
+      " ’s totally possible!",
+      " First,",
+      " think about",
+      " what this person likes.",
+      " Does he like games,",
+      " cartoons,",
+      " or sports?",
+      " Then look at",
+      " gifts related to",
+      " those hobbies.",
+      " For example, if",
+      " he loves playing",
+      " video games, you",
+      " can buy him game",
+      " s, game accessories,",
+      " or even",
+      " gift cards",
+      " so he can buy his",
+      " own games later. If",
+      " he’s into"
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.958,
-      "quiet_before_the_first_word": 0.04
+      "computing_the_first_sound": 0.993,
+      "quiet_before_the_first_word": 0.046
     },
-    "heard": "Yes, that's a funnage.",
-    "share_spoken": 0.5,
+    "heard": "Yeah, that's totally possible. First, think about what this person likes. Does he like games, cartoons, or sports? Then look at gifts related to those hobbies. For example, if he loves playing video games, you can buy him games, game accessories, or even gift cards, so he can buy his own games later.",
+    "share_spoken": 0.947,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.2,
-      "gpu": 14.0
+      "cpu": 7.1,
+      "gpu": 20.0
     },
     "load_after": {
-      "cpu": 5.0,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 0.0
     }
   },
   {
@@ -1119,10 +1383,10 @@
     "end_point": 0.9,
     "round": 3,
     "question_end": 5.9,
-    "delay": 2.18,
+    "delay": 2.2,
     "delay_to_first_word": 2.18,
     "talked_before_question_ended": false,
-    "written": "That depends on their interests. If they like adventure and building things, a LEGO set is always great.",
+    "written": "Sure thing! A 1 0-year-old is probably into things like video games or action figures, right? How about a popular character collectible set? They come with cool pose abilities and accessories that kids just love. Or if they're into building stuff, a LEGO set themed around a movie or show they like would be awesome. Do you know what kind of stuff they're into?",
     "text_by_second": [
       "",
       "",
@@ -1130,34 +1394,45 @@
       "",
       "",
       "",
-      "That depends on their interests. If",
-      "they like adventure and building",
-      "things, a LEGO",
-      "set is always great.",
-      "",
-      "",
-      "",
-      "",
+      " Sure thing! A 1",
+      " 0-year-old is probably",
+      " into",
+      " things like",
+      " video games",
+      " or action figures,",
+      " right?",
+      " How",
+      " about a popular character",
+      " collectible set?",
+      " They",
+      " come with cool pose",
+      " abilities and",
+      " accessories that",
+      " kids just love.",
+      " Or if they're",
+      " into building stuff, a LEGO set",
+      " themed around a movie or show they like would be awesome.",
+      " Do you know what kind of stuff they're into?",
       ""
     ],
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.061,
-      "quiet_before_the_first_word": 0.017
+      "computing_the_first_sound": 1.042,
+      "quiet_before_the_first_word": 0.056
     },
-    "heard": "That depends on their interests. If they like adventure and building things, a lego set is always great.",
-    "share_spoken": 1.0,
+    "heard": "Sure thing, a 10 year old is probably into things like video games or action figures, right? How about a popular character collectible set? They come with cool pose abilities and accessories that kids just love, or if they're into building stuff a lego set themed around a movie or show they like.",
+    "share_spoken": 0.788,
     "undisturbed": true,
     "slow_moments": 0,
-    "tries": 1,
+    "tries": 2,
     "load_before": {
-      "cpu": 7.2,
-      "gpu": 14.0
+      "cpu": 4.3,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.5,
-      "gpu": 14.0
+      "cpu": 5.3,
+      "gpu": 12.0
     }
   },
   {
@@ -1166,20 +1441,31 @@
     "end_point": 0.1,
     "round": 3,
     "question_end": 4.1,
-    "delay": 2.06,
-    "delay_to_first_word": 2.06,
+    "delay": 1.96,
+    "delay_to_first_word": 1.96,
     "talked_before_question_ended": false,
-    "written": "Excuse me, can you tell me where the nearest restaurant is?",
+    "written": "Okay, I'm sorry, I don't have access to your location, but you can try opening a map app like Google Maps or Apple Maps. Just search for \"restaurants nearby\" or \"near me,\" and it should give you a list along with directions. If you need help with anything else, let me know.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      " Excuse me, can you tell me where the",
-      " nearest restaurant is?",
-      "",
-      "",
-      "",
+      " Okay, I'm sorry,",
+      " I don't",
+      " have access to your",
+      " location, but you",
+      " can try opening",
+      " a map app like",
+      " Google Maps or Apple",
+      " Maps. Just",
+      " search for",
+      " \"restaurants nearby\"",
+      " or \"near me,\" and",
+      " it should give you a",
+      " list along with directions.",
+      " If you",
+      " need help with anything",
+      " else, let me know.",
       "",
       "",
       "",
@@ -1189,21 +1475,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.9,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.123,
-      "quiet_before_the_first_word": 0.034
+      "computing_the_first_sound": 1.041,
+      "quiet_before_the_first_word": 0.017
     },
-    "heard": "Excuse me, can you tell me where the nearest restaurant is?",
+    "heard": "Okay, I'm sorry. I don't have access to your location, but you can try opening a map app like Google Maps or Apple Maps. Just search for restaurants nearby or near me, and it should give you a list along with directions. If you need help with anything else, let me know.",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.8,
-      "gpu": 14.0
+      "cpu": 4.5,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 5.1,
-      "gpu": 15.0
+      "cpu": 4.4,
+      "gpu": 12.0
     }
   },
   {
@@ -1212,19 +1498,30 @@
     "end_point": 0.3,
     "round": 3,
     "question_end": 4.3,
-    "delay": 1.88,
-    "delay_to_first_word": 1.82,
+    "delay": 1.76,
+    "delay_to_first_word": 1.76,
     "talked_before_question_ended": false,
-    "written": "There's one just down the hall to your right.",
+    "written": "There's a restaurant just across the street on Maple Avenue. It' s about two minutes away by foot, and it serves both American and Chinese food. You could also walk straight ahead for five minutes to reach a bigger one near the park if you'd like more options.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      " There's one just down the hall to your",
-      " right.",
-      "",
-      "",
+      " There's a restaurant",
+      " just across",
+      " the street on Maple",
+      " Avenue. It'",
+      " s about two minutes",
+      " away by",
+      " foot, and it serves",
+      " both American",
+      " and Chinese food.",
+      " You could also",
+      " walk straight ahead for five",
+      " minutes to reach",
+      " a bigger one near the",
+      " park if you'd like more",
+      " options.",
       "",
       "",
       "",
@@ -1235,21 +1532,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.7,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 1.096,
-      "quiet_before_the_first_word": 0.081
+      "computing_the_first_sound": 1.0,
+      "quiet_before_the_first_word": 0.057
     },
-    "heard": "There's one just down the hall to your right.",
-    "share_spoken": 1.0,
+    "heard": "There's a restaurant just across the street on Maple Avenue. It's about 2 minutes away by foot, and it serves both American and Chinese food. You could also walk straight ahead for 5 minutes to reach a bigger one near the park if you'd like more options",
+    "share_spoken": 0.98,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 4.9,
-      "gpu": 14.0
+      "cpu": 4.4,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 5.5,
-      "gpu": 13.0
+      "cpu": 4.5,
+      "gpu": 12.0
     }
   },
   {
@@ -1258,17 +1555,28 @@
     "end_point": 0.5,
     "round": 3,
     "question_end": 4.5,
-    "delay": 1.52,
-    "delay_to_first_word": 1.5,
+    "delay": 1.76,
+    "delay_to_first_word": 1.86,
     "talked_before_question_ended": false,
-    "written": "It’s a few blocks that way.",
+    "written": "The nearest rest room is in front of you. Go straight forward and turn left at the corner. You will see it there.",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      " It’s a few",
-      " blocks that way.",
+      " The nearest rest",
+      " room is in front",
+      " of you. Go straight",
+      " forward and turn",
+      " left at the corner. You",
+      " will see it there.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "",
       "",
       "",
@@ -1281,21 +1589,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.5,
       "extra_seconds_spent_listening": 0,
-      "computing_the_first_sound": 0.987,
-      "quiet_before_the_first_word": 0.031
+      "computing_the_first_sound": 0.989,
+      "quiet_before_the_first_word": 0.269
     },
-    "heard": "It's a few blocks that way.",
+    "heard": "The nearest restroom is in front of you. Go straight forward and turn left at the corner. You will see it there.",
     "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 5.2,
-      "gpu": 13.0
+      "cpu": 4.0,
+      "gpu": 12.0
     },
     "load_after": {
-      "cpu": 4.7,
-      "gpu": 14.0
+      "cpu": 4.6,
+      "gpu": 12.0
     }
   },
   {
@@ -1304,17 +1612,28 @@
     "end_point": 0.7,
     "round": 3,
     "question_end": 3.7,
-    "delay": 2.38,
-    "delay_to_first_word": 2.36,
+    "delay": 2.28,
+    "delay_to_first_word": 2.28,
     "talked_before_question_ended": false,
-    "written": "Sure thing, let me help you out.",
+    "written": "There’s a cafe right across the street. It’s open now and has good reviews online. Would you like me to walk you there?",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "Sure thing, let me help you",
-      "out.",
+      "There’s a cafe right",
+      "across the street.",
+      "It’s open",
+      "now and has good",
+      "reviews online.",
+      "Would you like",
+      "me to walk you there?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
       "",
       "",
       "",
@@ -1326,21 +1645,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.3,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.048,
-      "quiet_before_the_first_word": 0.029
+      "computing_the_first_sound": 0.959,
+      "quiet_before_the_first_word": 0.018
     },
-    "heard": "Sure thing, let me help you",
-    "share_spoken": 0.857,
+    "heard": "There is a cafe right across the street. It's open now and has good reviews online. Would you like me to walk you there?",
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 7.9,
-      "gpu": 14.0
+      "cpu": 5.0,
+      "gpu": 0.0
     },
     "load_after": {
-      "cpu": 4.6,
-      "gpu": 14.0
+      "cpu": 4.2,
+      "gpu": 12.0
     }
   },
   {
@@ -1349,17 +1668,28 @@
     "end_point": 0.9,
     "round": 3,
     "question_end": 3.9,
-    "delay": 2.16,
-    "delay_to_first_word": 2.16,
+    "delay": 2.9,
+    "delay_to_first_word": 2.9,
     "talked_before_question_ended": false,
-    "written": "There's one right across the street.",
+    "written": "The nearest restaurant is just down the street on Main Avenue. It's called The Corner Cafe. Would you like me to give you directions or tell you their phone number?",
     "text_by_second": [
       "",
       "",
       "",
       "",
-      "There's one right across the",
-      "street.",
+      "The",
+      "nearest",
+      "restaurant is just",
+      "down the street on",
+      "Main Avenue. It'",
+      "s called The",
+      "Corner Cafe. Would",
+      "you like me",
+      "to give you directions",
+      "or tell",
+      "you their phone number?",
+      "",
+      "",
       "",
       "",
       "",
@@ -1371,21 +1701,21 @@
     "parts": {
       "waiting_for_the_second_to_pass": 0.1,
       "extra_seconds_spent_listening": 1,
-      "computing_the_first_sound": 1.026,
-      "quiet_before_the_first_word": 0.031
+      "computing_the_first_sound": 0.933,
+      "quiet_before_the_first_word": 0.864
     },
-    "heard": "There's one right across the street.",
-    "share_spoken": 1.0,
+    "heard": "The, the, ni-pai is just down the street on Main Avenue. It's called the Corner Cafe. Would you like me to give you directions or tell you?",
+    "share_spoken": 0.839,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
     "load_before": {
-      "cpu": 6.0,
+      "cpu": 5.6,
       "gpu": 14.0
     },
     "load_after": {
-      "cpu": 6.3,
-      "gpu": 14.0
+      "cpu": 4.1,
+      "gpu": 12.0
     }
   }
 ]
