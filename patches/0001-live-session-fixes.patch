@@ -162,7 +162,7 @@ index 6c34a53..d9242f2 100644
 +// loudness over the conversation. Forgets everything heard before. Pass false to turn it off.
 +void audition_live_hearing(struct audition_ctx * ctx, bool on);
 diff --git a/tools/omni/omni.cpp b/tools/omni/omni.cpp
-index 76d0655..ce77cc8 100644
+index 76d0655..4bb4d27 100644
 --- a/tools/omni/omni.cpp
 +++ b/tools/omni/omni.cpp
 @@ -1322,6 +1322,26 @@ static const char * llama_loop(struct omni_context * ctx_omni, common_params *pa
@@ -209,7 +209,18 @@ index 76d0655..ce77cc8 100644
      token_id = id;  // 保存token ID
      common_sampler_accept(smpl, id, true);
      static std::string ret;
-@@ -5714,7 +5742,8 @@ static bool generate_audio_tokens_local(
+@@ -5085,6 +5113,10 @@ void llm_thread_func(omni_context* ctx_omni, common_params* params){
+                             eval_string(ctx_omni, params, "<|audio_end|>", params->n_batch, &ctx_omni->n_past, false);
+                         }
+                     }
++                    // A chat message can carry a picture and text.
++                    if (!embeds->user_text.empty()) {
++                        eval_string(ctx_omni, params, embeds->user_text.c_str(), params->n_batch, &ctx_omni->n_past, false);
++                    }
+                 }
+                 // ========== 子分支2：处理只有音频嵌入的数据（纯音频模式） ==========
+                 else if (!embeds->audio_embed.empty()) {
+@@ -5714,7 +5746,8 @@ static bool generate_audio_tokens_local(
      // 🔧 [单双工适配] max_audio_tokens:
      // - 双工模式: 26 (与 Python 对齐，max_token_per_chunk = 25 + 1)
      // - 单工模式: 500 (允许更长的生成，靠 EOS 结束)
@@ -219,7 +230,7 @@ index 76d0655..ce77cc8 100644
      print_with_timestamp("TTS Local: mode=%s, max_audio_tokens=%d\n", 
                           ctx_omni->duplex_mode ? "duplex" : "simplex", max_audio_tokens);
      
-@@ -9883,7 +9912,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+@@ -9883,7 +9916,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
      // ---- force_listen：会话开局强制 LISTEN N 次 ----
      if (ctx_omni->force_listen_used < ctx_omni->force_listen_count) {
          ctx_omni->force_listen_used++;
@@ -236,7 +247,7 @@ index 76d0655..ce77cc8 100644
              common_sampler_accept(ctx_omni->ctx_sampler, ctx_omni->special_token_listen, true);
              std::vector<llama_token> tokens = {ctx_omni->special_token_listen};
              eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
-@@ -10018,7 +10055,7 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+@@ -10018,7 +10059,7 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
          }
  
          // duplex chunk 末尾写入 </unit>
@@ -245,7 +256,7 @@ index 76d0655..ce77cc8 100644
              std::vector<llama_token> t = {ctx_omni->special_token_unit_end};
              eval_tokens(ctx_omni, params, t, params->n_batch, &ctx_omni->n_past);
          }
-@@ -10444,7 +10481,16 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+@@ -10444,7 +10485,16 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
              } else {
              }
              
@@ -262,7 +273,7 @@ index 76d0655..ce77cc8 100644
              eval_string(ctx_omni, ctx_omni->params, assistant_prompt.c_str(), ctx_omni->params->n_batch, &ctx_omni->n_past, false);
          } else {
              const bool has_ref_audio_slot =
-@@ -10495,7 +10541,7 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
+@@ -10495,7 +10545,7 @@ bool stream_prefill(struct omni_context * ctx_omni, std::string aud_fname, std::
          print_with_timestamp("🔒 n_keep 设置为 %d (system prompt tokens)，这部分永远不会被滑动窗口删除\n", ctx_omni->n_keep);
          // 双工模式：assistant_prompt 不含 <|im_start|>user\n，需要 eval_prefix 补充
          // 非双工模式：assistant_prompt 末尾已含 <|im_start|>user\n，无需重复添加
