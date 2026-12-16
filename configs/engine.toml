@@ -14,5 +14,14 @@ repeat_penalty = 1.05
 [session]
 max_new_speak_tokens_per_chunk = 20
 
+# Added by --fixes. These match the original Python code, which the engine does not by default.
+[fixes.engine]
+top_k = 20
+top_p = 0.8
+
+[fixes.session]
+reference_chunk_end = true  # decide whether a second ends before choosing each word; needs patches/
+
 [transcriber]
 model = "mlx-community/whisper-large-v3-turbo"
+quick_model = "mlx-community/whisper-tiny"  # used live, to tell "uh-huh" from a real interruption

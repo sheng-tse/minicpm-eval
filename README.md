@@ -66,6 +66,10 @@ The first run also downloads the Whisper model used for transcripts.
 | `scripts/seeing.py` | Does it answer from what it sees, or make something up? | No |
 | `scripts/memory.py` | How long does it remember a name? | No |
 
+Add `--fixes` to any of them to turn on what we changed: choosing words the way the original Python code does and, in
+the two timed tests, a small detector that pauses the avatar when someone talks over it. Save those runs somewhere
+else, for example `--out results/interruptions_fixed`.
+
 Run them with `uv run`, for example `uv run scripts/seeing.py --quick`. Results go to `results/`. The timed tests wait
 until no other program is busy. The spoken lines are in `data/prompts.toml` and the signs in `data/signs.toml`.
 

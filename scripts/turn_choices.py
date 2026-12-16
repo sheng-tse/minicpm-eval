@@ -30,11 +30,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--scales", nargs="+", type=float, default=LISTEN_SCALES)
     parser.add_argument("--quick", action="store_true", help="one trial of each kind")
+    parser.add_argument("--fixes", action="store_true", help="choose words the way the original Python code does")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "turn_choices")
     args = parser.parse_args()
 
-    config = load_config(args.config)
+    config = load_config(args.config, fixes=args.fixes)
     image = to_jpeg(ROOT / "data" / "images" / "plain_room.jpg")
     everything = [plan | {"listen_scale": scale} for scale in args.scales for plan in plans(["en"], KINDS, args.quick)]
     with Engine(config["engine"]) as engine:

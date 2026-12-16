@@ -27,6 +27,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--runs", type=int, default=5)
     parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
+    parser.add_argument("--fixes", action="store_true", help="choose words the way the original Python code does")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "photos")
     args = parser.parse_args()
@@ -40,7 +41,7 @@ def main() -> None:
         save_json(args.out / "summary.json", summary(trials))
         return
 
-    config = load_config(args.config)
+    config = load_config(args.config, fixes=args.fixes)
     images = {photo: to_jpeg(ROOT / "data" / "photos" / f"{photo}.jpg") for photo in photos}
     plans = [
         {"photo": photo, "name": name, "kind": question["kind"], "tiles": tiles, "run": run}

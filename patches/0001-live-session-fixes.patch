@@ -1,0 +1,159 @@
+diff --git a/tools/omni/omni.cpp b/tools/omni/omni.cpp
+index 76d0655..f77f19d 100644
+--- a/tools/omni/omni.cpp
++++ b/tools/omni/omni.cpp
+@@ -1322,6 +1322,26 @@ static const char * llama_loop(struct omni_context * ctx_omni, common_params *pa
+ // 修改sample_with_hidden来返回token ID（通过引用参数）
+ // 🔧 [双工模式] 支持 listen_prob_scale 参数，增加 <|listen|> 的采样概率
+ // 🔧 [双工模式] 支持 forbidden_token_ids，禁止采样 <|tts_pad|> 等 token
++// The reference decode() first draws one token from the plain softmax at temperature 1. If it is
++// <|chunk_eos|>, the second ends there. Otherwise <|chunk_eos|> is ruled out and the usual
++// filtered sampling picks a word. Without this step, filtering hides <|chunk_eos|> too often and
++// the model writes more than it can say in a second.
++static bool draw_chunk_end(struct omni_context * ctx_omni, const float * logits) {
++    static std::mt19937 rng{std::random_device{}()};
++    const int end = ctx_omni->special_token_chunk_eos;
++    if (end < 0 || logits == nullptr) {
++        return false;
++    }
++    const int n_vocab = llama_vocab_n_tokens(llama_model_get_vocab(llama_get_model(ctx_omni->ctx_llama)));
++    const float top = *std::max_element(logits, logits + n_vocab);
++    double total = 0.0;
++    for (int i = 0; i < n_vocab; ++i) {
++        total += std::exp((double) logits[i] - top);
++    }
++    const double chance = std::exp((double) logits[end] - top) / total;
++    return std::uniform_real_distribution<double>(0.0, 1.0)(rng) < chance;
++}
++
+ static const char * sample_with_hidden_and_token(struct common_sampler * smpl, struct omni_context * ctx_omni, common_params* params, int * n_past, float *& hidden_states, llama_token & token_id) {
+     float * logits = llama_get_logits_ith(ctx_omni->ctx_llama, -1);
+     
+@@ -1376,7 +1396,15 @@ static const char * sample_with_hidden_and_token(struct common_sampler * smpl, s
+         }
+     }
+     
+-    const llama_token id = common_sampler_sample(smpl, ctx_omni->ctx_llama, -1);
++    bool second_ends = false;
++    if (ctx_omni->duplex_mode && ctx_omni->reference_chunk_end && logits != nullptr) {
++        second_ends = draw_chunk_end(ctx_omni, logits);
++        if (!second_ends && ctx_omni->special_token_chunk_eos >= 0) {
++            logits[ctx_omni->special_token_chunk_eos] = -INFINITY;
++        }
++    }
++    const llama_token id = second_ends ? (llama_token) ctx_omni->special_token_chunk_eos
++                                       : common_sampler_sample(smpl, ctx_omni->ctx_llama, -1);
+     token_id = id;  // 保存token ID
+     common_sampler_accept(smpl, id, true);
+     static std::string ret;
+@@ -9883,7 +9911,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+     // ---- force_listen：会话开局强制 LISTEN N 次 ----
+     if (ctx_omni->force_listen_used < ctx_omni->force_listen_count) {
+         ctx_omni->force_listen_used++;
+-        if (ctx_omni->special_token_listen >= 0) {
++        // If this cuts off a reply, mark the reply as finished. Otherwise the model
++        // thinks it is still mid-sentence and goes back to it afterwards.
++        const bool cut_off = ctx_omni->n_past > ctx_omni->n_keep && !ctx_omni->slide_last_was_listen.load()
++                             && ctx_omni->special_token_turn_eos >= 0 && ctx_omni->special_token_chunk_eos >= 0
++                             && ctx_omni->force_listen_used > 3;
++        if (cut_off) {
++            std::vector<llama_token> tokens = {ctx_omni->special_token_turn_eos, ctx_omni->special_token_chunk_eos};
++            eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
++        } else if (ctx_omni->special_token_listen >= 0) {
+             common_sampler_accept(ctx_omni->ctx_sampler, ctx_omni->special_token_listen, true);
+             std::vector<llama_token> tokens = {ctx_omni->special_token_listen};
+             eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
+diff --git a/tools/omni/omni.h b/tools/omni/omni.h
+index 5061747..691cac8 100644
+--- a/tools/omni/omni.h
++++ b/tools/omni/omni.h
+@@ -311,6 +311,10 @@ struct omni_context {
+     // 每个 chunk 最大生成 token 数（用于限制单次 speak 长度，便于及时响应打断）
+     // 设置为 0 表示无限制
+     int max_new_speak_tokens_per_chunk = 26;
++
++    // Decide whether a second ends the way the reference Python decode() does: one draw
++    // from the unfiltered distribution before every token. See sample_with_hidden_and_token.
++    bool reference_chunk_end = false;
+     
+     // listen_prob_scale: 调整 <|listen|> token 的采样概率
+     // 1.0: Python 默认
+diff --git a/tools/server/ws_handler.cpp b/tools/server/ws_handler.cpp
+index 5cf6427..4444739 100644
+--- a/tools/server/ws_handler.cpp
++++ b/tools/server/ws_handler.cpp
+@@ -247,6 +247,7 @@ static void apply_session_config(common_params & params, omni_context * octx, co
+     if (init.config.contains("max_new_speak_tokens_per_chunk") && init.config.at("max_new_speak_tokens_per_chunk").is_number_integer()) {
+         octx->max_new_speak_tokens_per_chunk = init.config.at("max_new_speak_tokens_per_chunk").get<int>();
+     }
++    octx->reference_chunk_end = init.config.value("reference_chunk_end", false);
+     if (init.config.contains("tts_temperature") && init.config.at("tts_temperature").is_number()) {
+         octx->tts_temperature = init.config.at("tts_temperature").get<float>();
+     }
+@@ -981,7 +982,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+                         octx->text_queue.pop_front();
+                     }
+ 
+-                    if (octx->text_done_flag && octx->text_queue.empty()) {
++                    // Send the fragment we just took before leaving, or the last one is lost.
++                    if (frag.empty() && octx->text_done_flag && octx->text_queue.empty()) {
+                         break;
+                     }
+                 }
+@@ -1117,15 +1119,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+             tmp_files.audio_path.clear();
+             tmp_files.image_path.clear();
+ 
+-            // force_listen: caller forces this step to LISTEN — skip decoding
+-            // and immediately report a listen delta, then wait for next input.
++            // force_listen: the caller wants the model to listen during this second.
++            // Skipping the decode here would leave this second's input in the queue,
++            // and every later answer would lag one second behind. Run the decode, but
++            // have it choose "listen" right away.
+             if (parsed_input.force_listen) {
+-                send_event(make_listen_delta(
+-                    session_id, response_id,
+-                    make_runtime_metrics(octx, prefill_ms, 0.0,
+-                                         elapsed_ms(t_request_start), 0,
+-                                         turn_vision_slices)));
+-                continue;
++                octx->force_listen_count = octx->force_listen_used + 1;
+             }
+ 
+             // Decode: start background thread, poll text_queue on this thread
+@@ -1147,6 +1146,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+             // Collect full text for response.done
+             std::string full_text;
+             std::string utf8_pending;
++            bool listened = false;
+ 
+             // Poll text_queue
+             while (true) {
+@@ -1162,7 +1162,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+                         octx->text_queue.pop_front();
+                     }
+ 
+-                    if (octx->text_done_flag && octx->text_queue.empty()) {
++                    // Send the fragment we just took before leaving, or the last one is lost.
++                    if (frag.empty() && octx->text_done_flag && octx->text_queue.empty()) {
+                         break;
+                     }
+                 }
+@@ -1170,6 +1171,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+                 if (!frag.empty()) {
+                     if (frag == "__IS_LISTEN__") {
+                         // Model switched to listen
++                        listened = true;
+                         send_event(make_listen_delta(
+                             session_id, response_id,
+                             make_runtime_metrics(octx, prefill_ms,
+@@ -1226,7 +1228,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+                 std::lock_guard<std::mutex> lk(audio_state->mtx);
+                 emitted_audio = audio_state->emitted_audio;
+             }
+-            if (!full_text.empty() || emitted_audio) {
++            // Also report a step that only closed the reply, so every input gets an answer.
++            if (!full_text.empty() || emitted_audio || !listened) {
+                 // Full-duplex speak responses also need an explicit completion
+                 // boundary; pure listen steps are represented by listen delta only.
+                 send_event(make_response_done(

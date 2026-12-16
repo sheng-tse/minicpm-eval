@@ -31,11 +31,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--quick", action="store_true", help="one question, one run of each condition")
     parser.add_argument("--rescore", action="store_true", help="apply the current rules to saved answers")
+    parser.add_argument("--fixes", action="store_true", help="choose words the way the original Python code does")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "seeing")
     args = parser.parse_args()
 
-    config = load_config(args.config)
+    config = load_config(args.config, fixes=args.fixes)
     signs = tomllib.loads((ROOT / "data" / "signs.toml").read_text())["sign"]
     if args.rescore:
         trials = json.loads((args.out / "trials.json").read_text())
