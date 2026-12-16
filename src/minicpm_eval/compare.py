@@ -41,6 +41,9 @@ def split_words(text: str) -> list[str]:
     """
     text = unicodedata.normalize("NFKC", text).lower().replace("’", "'")
     text = zhconv.convert(text, "zh-cn")  # Whisper sometimes writes traditional characters
+    text = re.sub(r"\bok\b", "okay", text)
+    text = re.sub(r"(?<=[a-z]) '(?=(?:s|t|m|d|re|ll|ve)\b)", "'", text)  # the model sometimes writes "can 't"
+    text = re.sub(r"\b(there|where|here|that|what|it)'s\b", r"\1 is", text)
     text = _CHINESE_NUMBER.sub(lambda m: f" {_chinese_to_int(m[0])} ", text)
     text = _ENGLISH_NUMBER.sub(_english_to_int, text)
     for unit in ("hundred", "thousand"):  # hundreds first, because thousands can contain them
@@ -51,6 +54,7 @@ def split_words(text: str) -> list[str]:
 
 def compare(written: str, heard: str) -> Match:
     a, b = split_words(written), split_words(heard)
+    a, b = _join_compounds(a, b), _join_compounds(b, a)
     missing, extra, same = [], [], 0
     for tag, a0, a1, b0, b1 in SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         if tag == "equal":
@@ -59,6 +63,19 @@ def compare(written: str, heard: str) -> Match:
             missing += a[a0:a1]
             extra += b[b0:b1]
     return Match(same / len(a) if a else 1.0, missing, extra)
+
+
+def _join_compounds(words: list[str], other: list[str]) -> list[str]:
+    """Join two neighboring words if the other side writes them as one, like "ride share" and "rideshare"."""
+    single = set(other)
+    joined = []
+    for word in words:
+        pair = joined[-1] + word if joined else ""
+        if pair in single and pair.isascii() and pair.isalpha():
+            joined[-1] = pair
+        else:
+            joined.append(word)
+    return joined
 
 
 def _chinese_to_int(word: str) -> str:

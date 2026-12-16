@@ -543,7 +543,7 @@
       "quiet_before_the_first_word": 0.055
     },
     "heard": "Absolutely. A great idea would be a board game. Many 10-year-olds love games like Scrabble Jr. or Ticket to Ride Kids. They are fun and educational too.",
-    "share_spoken": 0.9,
+    "share_spoken": 0.966,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1100,7 +1100,7 @@
       "quiet_before_the_first_word": 0.04
     },
     "heard": "Yes, that's a funnage.",
-    "share_spoken": 0.4,
+    "share_spoken": 0.5,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,

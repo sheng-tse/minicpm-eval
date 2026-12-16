@@ -223,7 +223,7 @@
       "quiet_before_the_first_word": 0.0
     },
     "heard": "Sure, how about something like an arts and crafts kit? That's lots of fun. Things are playing games.",
-    "share_spoken": 0.548,
+    "share_spoken": 0.562,
     "undisturbed": true,
     "tries": 1,
     "load_before": {
@@ -361,7 +361,7 @@
       "quiet_before_the_first_word": 0.072
     },
     "heard": "There's a small sandwich shop right around",
-    "share_spoken": 0.778,
+    "share_spoken": 0.8,
     "undisturbed": true,
     "tries": 1,
     "load_before": {
@@ -872,7 +872,7 @@
       "quiet_before_the_first_word": 0.276
     },
     "heard": "There is one right across from the park.",
-    "share_spoken": 0.857,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "tries": 1,
     "load_before": {

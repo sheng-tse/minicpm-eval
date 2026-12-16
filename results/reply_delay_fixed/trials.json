@@ -32,7 +32,7 @@
       "quiet_before_the_first_word": 0.162
     },
     "heard": "You can take a taxi or rideshare app.",
-    "share_spoken": 0.778,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -215,7 +215,7 @@
       "quiet_before_the_first_word": 0.036
     },
     "heard": "Okay.",
-    "share_spoken": 0.0,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1406,7 +1406,7 @@
       "quiet_before_the_first_word": 0.014
     },
     "heard": "Sure, here's a fun fact. Penguins can't fly, but they are amazing swimmers. Some speeds can reach speeds of up to 22.",
-    "share_spoken": 0.69,
+    "share_spoken": 0.759,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1452,7 +1452,7 @@
       "quiet_before_the_first_word": 0.028
     },
     "heard": "Sure, penguins are flightless birds, which is pretty cool.",
-    "share_spoken": 0.8,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1498,7 +1498,7 @@
       "quiet_before_the_first_word": 0.016
     },
     "heard": "Sure. Did you know that penguins can't fly but they are super fast in the water? They swim like little torpedoes and dive deep to catch fish.",
-    "share_spoken": 0.781,
+    "share_spoken": 0.812,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1544,7 +1544,7 @@
       "quiet_before_the_first_word": 0.06
     },
     "heard": "Sure. Here's one. Some penguins can actually hop around on their tree toes instead of walking. It's a pretty unique way of moving around.",
-    "share_spoken": 0.846,
+    "share_spoken": 0.926,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,
@@ -1862,7 +1862,7 @@
       "quiet_before_the_first_word": 0.038
     },
     "heard": "It's just past the door to your left",
-    "share_spoken": 0.875,
+    "share_spoken": 0.889,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 2,
@@ -1997,7 +1997,7 @@
       "quiet_before_the_first_word": 0.054
     },
     "heard": "Excuse me, where is the closest restroom?",
-    "share_spoken": 0.833,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "slow_moments": 0,
     "tries": 1,

@@ -10,7 +10,7 @@ from minicpm_eval.compare import compare, split_words
         ("二十二楼", ["22", "楼"]),
         ("十楼、一百零五", ["10", "楼", "105"]),
         ("二零一房", ["201", "房"]),
-        ("It's gate twenty-two!", ["it's", "gate", "22"]),
+        ("It's gate twenty-two!", ["it", "is", "gate", "22"]),
         ("$14.50", ["14.50"]),
         ("one hundred and twenty minutes", ["120", "minutes"]),
         ("a hundred", ["100"]),
@@ -38,3 +38,16 @@ def test_repeated_word_is_extra():
 
 def test_nothing_written():
     assert compare("", "").spoken == 1.0
+
+
+def test_spelling_differences_are_not_missing_words():
+    assert compare("Ok.", "Okay.").spoken == 1
+    assert compare("Take a ride-share app.", "Take a rideshare app.").spoken == 1
+    assert compare("A treehouse kit.", "A tree house kit.").spoken == 1
+    assert compare("Where's the door?", "Where is the door?").spoken == 1
+    assert compare("I can ’t see it.", "I can't see it.").spoken == 1
+
+
+def test_joining_words_does_not_hide_missing_ones():
+    assert compare("Take a ride share home now.", "Take a rideshare.").missing == ["home", "now"]
+    assert compare("Where are you right now?", "Where are you?").missing == ["right", "now"]
