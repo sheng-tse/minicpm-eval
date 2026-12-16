@@ -1,5 +1,5 @@
 from minicpm_eval import machine
-from minicpm_eval.machine import Load, run_undisturbed, wait_until_quiet
+from minicpm_eval.machine import Load, run_undisturbed, settled_load, wait_until_quiet
 
 QUIET, BUSY = Load(cpu=3, gpu=2), Load(cpu=40, gpu=2)
 
@@ -11,19 +11,26 @@ def test_waits_for_other_programs():
 
 def use_loads(monkeypatch, *loads):
     remaining = iter(loads)
-    monkeypatch.setattr(machine, "current_load", lambda: next(remaining))
+    monkeypatch.setattr(machine, "settled_load", lambda: next(remaining))
     monkeypatch.setattr(machine, "wait_until_quiet", lambda: QUIET)
-    monkeypatch.setattr(machine.time, "sleep", lambda seconds: None)
 
 
 def test_repeats_a_disturbed_trial(monkeypatch):
     use_loads(monkeypatch, BUSY, QUIET)
     runs = []
     result = run_undisturbed(lambda: runs.append(1) or {"delay": 2.0})
-    assert len(runs) == 2
+    assert len(runs) == result["tries"] == 2
     assert result["undisturbed"] and result["delay"] == 2.0
 
 
 def test_marks_a_trial_that_never_ran_undisturbed(monkeypatch):
     use_loads(monkeypatch, BUSY, BUSY)
     assert not run_undisturbed(lambda: {}, attempts=2)["undisturbed"]
+
+
+def test_the_engine_finishing_its_own_speech_is_not_a_disturbance(monkeypatch):
+    monkeypatch.setattr(machine.time, "sleep", lambda seconds: None)
+    engine_tail = Load(cpu=6, gpu=93)
+    loads = iter([engine_tail, engine_tail, QUIET])
+    assert settled_load(lambda: next(loads)) == QUIET
+    assert settled_load(lambda: engine_tail, patience=3) == engine_tail

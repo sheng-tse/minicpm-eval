@@ -45,20 +45,40 @@ def wait_until_quiet(measure: Callable[[], Load] = current_load, pause: float = 
     return load
 
 
+def settled_load(measure: Callable[[], Load] = current_load, patience: int = 20) -> Load:
+    """Measure the load once the engine has finished its own work.
+
+    After a session ends, the engine can still be busy with speech it had queued.
+    That isn't another program, so give it up to `patience` tries to go quiet.
+    """
+    load = measure()
+    for _ in range(patience - 1):
+        if load.quiet:
+            break
+        time.sleep(1)
+        load = measure()
+    return load
+
+
 def run_undisturbed(trial: Callable[[], dict], attempts: int = 3) -> dict:
     """Run `trial` with the machine quiet before and after, retrying if something else started.
 
-    The result says whether it was `undisturbed`, so a disturbed one can be left out.
+    The result says whether it was `undisturbed`, so a disturbed one can be left
+    out, and how many tries it took.
     """
     for attempt in range(1, attempts + 1):
         before = wait_until_quiet()
         result = trial()
-        time.sleep(1)
-        after = current_load()
+        after = settled_load()
         if after.quiet or attempt == attempts:
             break
         print(f"another program became busy (CPU {after.cpu:.0f}%, GPU {after.gpu:.0f}%), repeating", flush=True)
-    return result | {"undisturbed": after.quiet, "load_before": asdict(before), "load_after": asdict(after)}
+    return result | {
+        "undisturbed": after.quiet,
+        "tries": attempt,
+        "load_before": asdict(before),
+        "load_after": asdict(after),
+    }
 
 
 def _busiest() -> str:
