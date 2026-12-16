@@ -54,6 +54,7 @@ class Stopper:
     events: list[dict] = field(default_factory=list)
     person_talking: bool = False
     state: str = "idle"  # idle, judging or stopped
+    must_tell_model: bool = False  # the speech was stopped, but the model hasn't been told yet
 
     def __post_init__(self) -> None:
         torch.set_num_threads(1)
@@ -62,6 +63,16 @@ class Stopper:
         self._recent: list[bool] = []
         self._spoken: list[np.ndarray] = []
         self._quiet = self._time = 0.0
+
+    def model_should_listen(self) -> bool:
+        """Whether to make the model listen during the second being sent now.
+
+        At least one second is needed after every stop. Someone who says "Stop" may
+        have finished before the next second is sent, and the model would go on.
+        """
+        listen = self.must_tell_model or (self.state == "stopped" and self.person_talking)
+        self.must_tell_model = False
+        return listen
 
     def hear(self, samples: np.ndarray, avatar_talking: bool) -> str | None:
         """Take in the next piece of microphone sound."""
@@ -97,6 +108,7 @@ class Stopper:
                     self._started = self._time  # "okay, ..." may go on, so listen a little longer
                     return None
                 self.state = "idle" if means_carry_on(words) else "stopped"
+                self.must_tell_model = self.state == "stopped"
                 return self._note("resume" if self.state == "idle" else "stop", words)
         if self.state == "stopped" and self._quiet >= FINISHED_AFTER:
             self.state = "idle"

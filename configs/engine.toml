@@ -21,6 +21,7 @@ top_p = 0.8
 
 [fixes.session]
 reference_chunk_end = true  # decide whether a second ends before choosing each word; needs patches/
+finish_last_words = true  # keep speaking until the text of a reply is finished; needs patches/
 
 [transcriber]
 model = "mlx-community/whisper-large-v3-turbo"

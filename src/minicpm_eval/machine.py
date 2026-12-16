@@ -60,12 +60,15 @@ def settled_load(measure: Callable[[], Load] = current_load, patience: int = 20)
     return load
 
 
-def run_undisturbed(trial: Callable[[], dict], attempts: int = 3) -> dict:
+def run_undisturbed(trial: Callable[[], dict], attempts: int = 3, allow_busy: bool = False) -> dict:
     """Run `trial` with the machine quiet before and after, retrying if something else started.
 
     The result says whether it was `undisturbed`, so a disturbed one can be left
-    out, and how many tries it took.
+    out, and how many tries it took. With `allow_busy` it runs right away, which is
+    only good for checking that everything works, not for timing.
     """
+    if allow_busy:
+        return trial() | {"undisturbed": None}
     for attempt in range(1, attempts + 1):
         before = wait_until_quiet()
         result = trial()

@@ -10,6 +10,7 @@ dependencies = [
     "numpy>=2.0",
     "silero-vad>=6.3",
     "websockets>=15.0",
+    "zhconv>=1.4.3",
 ]
 
 [dependency-groups]

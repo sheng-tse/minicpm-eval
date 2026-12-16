@@ -18,15 +18,55 @@ def save_json(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
+def sample(plans: list[dict], count: int | None) -> list[dict]:
+    """Pick `count` plans spread evenly over the whole list, to try out a run before doing all of it."""
+    if not count or count >= len(plans):
+        return plans
+    return [plans[i * len(plans) // count] for i in range(count)]
+
+
+class ResultsLookWrong(SystemExit):
+    """Ends the program with code 3, so nothing carries on with bad results."""
+
+    def __init__(self, reason: str) -> None:
+        print(f"STOPPED: {reason}", flush=True)
+        super().__init__(3)
+
+
+def said_nothing(trial: dict) -> bool:
+    return "text_by_second" in trial and not any(trial["text_by_second"])
+
+
+def find_problem(trials: list[dict], usable: Callable[[dict], bool] = lambda t: True) -> str | None:
+    """Look for signs that a run has gone wrong, so it can stop early instead of finishing with bad results."""
+    if trials and said_nothing(trials[-1]):
+        return "the model said nothing, even after trying again"
+    recent = trials[-8:]
+    if len(recent) == 8:
+        if sum("error" in t for t in recent) >= 3:
+            return "3 of the last 8 trials failed"
+        if sum(t.get("undisturbed") is False for t in recent) >= 3:
+            return "3 of the last 8 trials were disturbed by another program"
+        if sum(not usable(t) for t in recent) >= 5:
+            return "5 of the last 8 trials can't be used"
+    return None
+
+
 def run_trials(
-    plans: list[dict], run: Callable[[int, dict], dict], folder: Path, engine: Engine, attempts: int = 3
+    plans: list[dict],
+    run: Callable[[int, dict], dict],
+    folder: Path,
+    engine: Engine,
+    attempts: int = 3,
+    usable: Callable[[dict], bool] = lambda t: True,
 ) -> list[dict]:
     """Run every plan, saving after each one, and return all results.
 
     An unfinished run continues where it stopped. The engine sometimes gets stuck
     when a session ends while the model is talking, so restart it and try again.
     Any other failure is also retried and then recorded, so one bad trial can't
-    end a long run.
+    end a long run. A run whose results stop making sense does end, see find_problem.
+    `usable` says whether a trial counts towards the result.
     """
     path = folder / "trials.json"
     unfinished = path.exists() and not (folder / "summary.json").exists()
@@ -41,6 +81,10 @@ def run_trials(
         for attempt in range(1, attempts + 1):
             try:
                 trial = plan | run(number, plan)
+                if said_nothing(trial):
+                    # Try again on the same engine. Restarting it could hide a fault that builds up.
+                    print(f"trial {number}: the model said nothing, trying once more", flush=True)
+                    trial = plan | run(number, plan) | {"first_try_was_silent": True}
                 break
             except Exception as error:
                 if not isinstance(error, EngineStuck):
@@ -51,6 +95,8 @@ def run_trials(
         trials.append(trial)
         print(trial, flush=True)
         save_json(path, trials)
+        if problem := find_problem(trials, usable):
+            raise ResultsLookWrong(f"after {len(trials)} of {len(plans)} trials, {problem}")
     return trials
 
 

@@ -3,7 +3,7 @@ import json
 import pytest
 
 from minicpm_eval.live import EngineStuck
-from minicpm_eval.results import run_trials
+from minicpm_eval.results import find_problem, run_trials, sample
 
 
 class FakeEngine:
@@ -53,3 +53,44 @@ def test_continues_only_an_unfinished_run(tmp_path, finished, expected):
     run_trials([{"a": 1}, {"a": 2}], lambda number, plan: calls.append(number) or {}, tmp_path, FakeEngine())
     assert calls == expected
     assert not (tmp_path / "summary.json").exists()
+
+
+SPOKE, SILENT = {"text_by_second": ["", "Hi."]}, {"text_by_second": ["", ""]}
+
+
+@pytest.mark.parametrize(
+    "trials, problem",
+    [
+        ([SPOKE, SPOKE], None),
+        ([SPOKE, SILENT], "said nothing"),
+        ([SPOKE] * 5 + [SPOKE | {"undisturbed": False}] * 3, "disturbed"),
+        ([SPOKE] * 5 + [{"error": "lost"}] * 3, "failed"),
+    ],
+)
+def test_find_problem(trials, problem):
+    found = find_problem(trials)
+    assert (problem in found) if problem else found is None
+
+
+def test_stops_when_most_trials_cannot_be_used(tmp_path):
+    run = lambda number, plan: SPOKE | {"valid": number < 3}
+    with pytest.raises(SystemExit) as stopped:
+        run_trials([{"a": i} for i in range(20)], run, tmp_path, FakeEngine(), usable=lambda t: t["valid"])
+    assert stopped.value.code == 3
+    assert len(json.loads((tmp_path / "trials.json").read_text())) == 8
+
+
+def test_a_silent_conversation_is_tried_again_before_stopping(tmp_path):
+    engine, replies = FakeEngine(), iter([SILENT, SPOKE, SPOKE, SILENT, SILENT])
+    with pytest.raises(SystemExit):
+        run_trials([{"a": i} for i in range(5)], lambda number, plan: dict(next(replies)), tmp_path, engine)
+    saved = json.loads((tmp_path / "trials.json").read_text())
+    assert [any(t["text_by_second"]) for t in saved] == [True, True, False]
+    assert saved[0]["first_try_was_silent"]
+    assert engine.restarts == 0  # restarting would hide a fault that builds up over several conversations
+
+
+def test_sample_spreads_over_the_whole_list():
+    plans = [{"a": i} for i in range(48)]
+    assert [p["a"] for p in sample(plans, 4)] == [0, 12, 24, 36]
+    assert sample(plans, None) == sample(plans, 100) == plans

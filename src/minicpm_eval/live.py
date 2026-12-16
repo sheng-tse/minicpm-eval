@@ -159,7 +159,7 @@ async def _run(
                 message["video_frames"] = [base64.b64encode(image).decode()]
                 if image_tiles is not None:
                     message["max_slice_nums"] = image_tiles
-            if stopper is not None and stopper.state == "stopped" and stopper.person_talking:
+            if stopper is not None and stopper.model_should_listen():
                 message["hints"] = {"force_listen": True}
             session.heard.append(sound)
             session.decided.append(None)

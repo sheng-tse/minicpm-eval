@@ -1,5 +1,5 @@
 diff --git a/tools/omni/omni.cpp b/tools/omni/omni.cpp
-index 76d0655..f77f19d 100644
+index 76d0655..3b323a8 100644
 --- a/tools/omni/omni.cpp
 +++ b/tools/omni/omni.cpp
 @@ -1322,6 +1322,26 @@ static const char * llama_loop(struct omni_context * ctx_omni, common_params *pa
@@ -46,7 +46,17 @@ index 76d0655..f77f19d 100644
      token_id = id;  // 保存token ID
      common_sampler_accept(smpl, id, true);
      static std::string ret;
-@@ -9883,7 +9911,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
+@@ -5714,7 +5742,8 @@ static bool generate_audio_tokens_local(
+     // 🔧 [单双工适配] max_audio_tokens:
+     // - 双工模式: 26 (与 Python 对齐，max_token_per_chunk = 25 + 1)
+     // - 单工模式: 500 (允许更长的生成，靠 EOS 结束)
+-    const int max_audio_tokens = ctx_omni->duplex_mode ? 26 : 500;
++    const bool finish_words = ctx_omni->duplex_mode && is_end_of_turn && ctx_omni->finish_last_words;
++    const int max_audio_tokens = ctx_omni->duplex_mode ? (finish_words ? 200 : 26) : 500;
+     print_with_timestamp("TTS Local: mode=%s, max_audio_tokens=%d\n", 
+                          ctx_omni->duplex_mode ? "duplex" : "simplex", max_audio_tokens);
+     
+@@ -9883,7 +9912,15 @@ static bool duplex_do_decode(omni_context * ctx_omni, common_params * params,
      // ---- force_listen：会话开局强制 LISTEN N 次 ----
      if (ctx_omni->force_listen_used < ctx_omni->force_listen_count) {
          ctx_omni->force_listen_used++;
@@ -64,10 +74,10 @@ index 76d0655..f77f19d 100644
              std::vector<llama_token> tokens = {ctx_omni->special_token_listen};
              eval_tokens(ctx_omni, params, tokens, params->n_batch, &ctx_omni->n_past);
 diff --git a/tools/omni/omni.h b/tools/omni/omni.h
-index 5061747..691cac8 100644
+index 5061747..9bfe2aa 100644
 --- a/tools/omni/omni.h
 +++ b/tools/omni/omni.h
-@@ -311,6 +311,10 @@ struct omni_context {
+@@ -311,6 +311,14 @@ struct omni_context {
      // 每个 chunk 最大生成 token 数（用于限制单次 speak 长度，便于及时响应打断）
      // 设置为 0 表示无限制
      int max_new_speak_tokens_per_chunk = 26;
@@ -75,22 +85,46 @@ index 5061747..691cac8 100644
 +    // Decide whether a second ends the way the reference Python decode() does: one draw
 +    // from the unfiltered distribution before every token. See sample_with_hidden_and_token.
 +    bool reference_chunk_end = false;
++
++    // When a reply ends, keep speaking until its text is finished. Otherwise the last second
++    // gets the usual 26 speech tokens and whatever is left is never heard.
++    bool finish_last_words = false;
      
      // listen_prob_scale: 调整 <|listen|> token 的采样概率
      // 1.0: Python 默认
+@@ -320,7 +328,8 @@ struct omni_context {
+     // 防止 browser 打开 MediaStreamTrack 时的瞬态噪声 + 强 system prompt 组合
+     // 导致模型在第一 chunk 就 SPEAK 产生"抢答"。
+     // 每次 update_session_config 时重置 force_listen_used=0。
+-    int force_listen_count = 3;
++    static constexpr int FORCE_LISTEN_AT_START = 3;
++    int force_listen_count = FORCE_LISTEN_AT_START;
+     int force_listen_used  = 0;
+ 
+     // TTS 采样温度（与 Python TTSSamplingParams.temperature 对齐，默认 0.8）
 diff --git a/tools/server/ws_handler.cpp b/tools/server/ws_handler.cpp
-index 5cf6427..4444739 100644
+index 5cf6427..eb425fc 100644
 --- a/tools/server/ws_handler.cpp
 +++ b/tools/server/ws_handler.cpp
-@@ -247,6 +247,7 @@ static void apply_session_config(common_params & params, omni_context * octx, co
+@@ -193,6 +193,8 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
+     octx->wav_turn_base = 0;
+     octx->round_start_positions.clear();
+     octx->force_listen_used = 0;
++    // The force_listen hint raises this, so a new session has to start from the default again.
++    octx->force_listen_count = omni_context::FORCE_LISTEN_AT_START;
+ 
+     octx->tts_all_generated_tokens.clear();
+     octx->tts_token_buffer.clear();
+@@ -247,6 +249,8 @@ static void apply_session_config(common_params & params, omni_context * octx, co
      if (init.config.contains("max_new_speak_tokens_per_chunk") && init.config.at("max_new_speak_tokens_per_chunk").is_number_integer()) {
          octx->max_new_speak_tokens_per_chunk = init.config.at("max_new_speak_tokens_per_chunk").get<int>();
      }
 +    octx->reference_chunk_end = init.config.value("reference_chunk_end", false);
++    octx->finish_last_words = init.config.value("finish_last_words", false);
      if (init.config.contains("tts_temperature") && init.config.at("tts_temperature").is_number()) {
          octx->tts_temperature = init.config.at("tts_temperature").get<float>();
      }
-@@ -981,7 +982,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -981,7 +985,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -100,7 +134,7 @@ index 5cf6427..4444739 100644
                          break;
                      }
                  }
-@@ -1117,15 +1119,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1117,15 +1122,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              tmp_files.audio_path.clear();
              tmp_files.image_path.clear();
  
@@ -121,7 +155,7 @@ index 5cf6427..4444739 100644
              }
  
              // Decode: start background thread, poll text_queue on this thread
-@@ -1147,6 +1146,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1147,6 +1149,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              // Collect full text for response.done
              std::string full_text;
              std::string utf8_pending;
@@ -129,7 +163,7 @@ index 5cf6427..4444739 100644
  
              // Poll text_queue
              while (true) {
-@@ -1162,7 +1162,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1162,7 +1165,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -139,7 +173,7 @@ index 5cf6427..4444739 100644
                          break;
                      }
                  }
-@@ -1170,6 +1171,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1170,6 +1174,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  if (!frag.empty()) {
                      if (frag == "__IS_LISTEN__") {
                          // Model switched to listen
@@ -147,7 +181,7 @@ index 5cf6427..4444739 100644
                          send_event(make_listen_delta(
                              session_id, response_id,
                              make_runtime_metrics(octx, prefill_ms,
-@@ -1226,7 +1228,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1226,7 +1231,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  std::lock_guard<std::mutex> lk(audio_state->mtx);
                  emitted_audio = audio_state->emitted_audio;
              }

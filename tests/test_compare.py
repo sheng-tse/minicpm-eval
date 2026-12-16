@@ -12,6 +12,11 @@ from minicpm_eval.compare import compare, split_words
         ("二零一房", ["201", "房"]),
         ("It's gate twenty-two!", ["it's", "gate", "22"]),
         ("$14.50", ["14.50"]),
+        ("one hundred and twenty minutes", ["120", "minutes"]),
+        ("a hundred", ["100"]),
+        ("two thousand three hundred and five", ["2305"]),
+        ("1,200 people", ["1200", "people"]),
+        ("坐地鐵十號線", ["坐", "地", "铁", "10", "号", "线"]),
         ("someone often", ["someone", "often"]),
     ],
 )

@@ -19,7 +19,7 @@ from minicpm_eval.config import DEFAULT_CONFIG, ROOT, load_config
 from minicpm_eval.engine import Engine
 from minicpm_eval.live import listener_track, run_live
 from minicpm_eval.machine import run_undisturbed
-from minicpm_eval.results import run_trials, save_conversation, save_json
+from minicpm_eval.results import run_trials, sample, save_conversation, save_json
 from minicpm_eval.stopper import quick_stopper
 from minicpm_eval.timing import SPEECH, Microphone, first_sound_after, first_word_after, list_speech, load_speech, reply_spans, summarize
 from minicpm_eval.transcribe import transcribe
@@ -36,6 +36,8 @@ def main() -> None:
     parser.add_argument("--questions", type=int, help="use only the first N questions per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
+    parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
+    parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine; timings won't count")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "reply_delay")
     args = parser.parse_args()
@@ -46,6 +48,7 @@ def main() -> None:
             track = read_audio(audio_path(args.out, t), OUTPUT_RATE, channel=1)
             word = first_word_after(track, t["question_end"])
             t["delay_to_first_word"] = round(word - t["question_end"], 3) if word else None
+            t["share_spoken"] = round(compare(t["written"], t["heard"]).spoken, 3)
         save_json(args.out / "trials.json", trials)
         save_json(args.out / "summary.json", summary(trials))
         return
@@ -62,10 +65,10 @@ def main() -> None:
 
     def run(number, plan):
         audio = audio_path(args.out, plan)
-        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes))
+        return run_undisturbed(lambda: run_trial(engine, config, image, plan, args.speech, audio, args.fixes), allow_busy=args.allow_busy)
 
     with Engine(config["engine"]) as engine:
-        trials = run_trials(plans, run, args.out, engine)
+        trials = run_trials(sample(plans, args.sample), run, args.out, engine, usable=lambda t: t.get("delay_to_first_word") is not None)
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -132,7 +135,7 @@ def summary(trials: list[dict]) -> dict:
         clean = [
             t
             for t in own
-            if t.get("undisturbed") and t.get("delay") is not None and not t["talked_before_question_ended"]
+            if t.get("undisturbed") is not False and t.get("delay") is not None and not t["talked_before_question_ended"]
         ]
         parts = [t["parts"] for t in clean if "parts" in t]
         result[language] = {

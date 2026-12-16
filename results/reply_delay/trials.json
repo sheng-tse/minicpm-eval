@@ -1330,7 +1330,7 @@
       "quiet_before_the_first_word": 0.008
     },
     "heard": "There are 60 minutes in one hour, so there are 100 and",
-    "share_spoken": 0.611,
+    "share_spoken": 0.667,
     "undisturbed": true,
     "tries": 1,
     "load_before": {
@@ -2670,7 +2670,7 @@
       "quiet_before_the_first_word": 0.27
     },
     "heard": "當然,可以。",
-    "share_spoken": 0.75,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "tries": 1,
     "load_before": {
@@ -2806,7 +2806,7 @@
       "quiet_before_the_first_word": 0.042
     },
     "heard": "這個挺有意思的",
-    "share_spoken": 0.714,
+    "share_spoken": 1.0,
     "undisturbed": true,
     "tries": 1,
     "load_before": {

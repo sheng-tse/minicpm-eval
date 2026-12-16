@@ -4,6 +4,9 @@ import re
 import unicodedata
 from dataclasses import dataclass
 from difflib import SequenceMatcher
+from functools import partial
+
+import zhconv
 
 _CHINESE_DIGITS = {c: i for i, c in enumerate("零一二三四五六七八九")} | {"两": 2, "〇": 0}
 _CHINESE_UNITS = {"十": 10, "百": 100, "千": 1000}
@@ -37,8 +40,12 @@ def split_words(text: str) -> list[str]:
     Number words become digits, because Whisper may write 二十二 or "twenty-two" as 22.
     """
     text = unicodedata.normalize("NFKC", text).lower().replace("’", "'")
+    text = zhconv.convert(text, "zh-cn")  # Whisper sometimes writes traditional characters
     text = _CHINESE_NUMBER.sub(lambda m: f" {_chinese_to_int(m[0])} ", text)
     text = _ENGLISH_NUMBER.sub(_english_to_int, text)
+    for unit in ("hundred", "thousand"):  # hundreds first, because thousands can contain them
+        text = re.sub(rf"\b(\d{{1,3}}|a) {unit}\b(?:(?: and)? (\d{{1,3}})\b)?", partial(_multiply, unit), text)
+    text = re.sub(r"(?<=\d)[:,](?=\d{2,3}\b)", "", text)
     return _WORD.findall(text)
 
 
@@ -72,3 +79,8 @@ def _english_to_int(match: re.Match) -> str:
     if small:
         return str(_ENGLISH_SMALL[small])
     return str(_ENGLISH_TENS[tens] + (_ENGLISH_SMALL[ones] if ones else 0))
+
+
+def _multiply(unit: str, match: re.Match) -> str:
+    count, rest = match.groups()
+    return str((1 if count == "a" else int(count)) * (100 if unit == "hundred" else 1000) + int(rest or 0))

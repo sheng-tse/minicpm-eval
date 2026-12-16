@@ -3,24 +3,25 @@
     "interruption": {
       "trials": 8,
       "disturbed_and_left_out": 0,
-      "valid": 7,
-      "went_quiet": 4,
+      "valid": 8,
+      "went_quiet": 5,
       "went_quiet_within_3_s": 0,
+      "answered": "0 of 4",
       "quiet_after": {
-        "count": 4,
-        "median": 8.67,
-        "p10": 7.84,
-        "p90": 9.34,
-        "min": 7.62,
-        "max": 9.48
+        "count": 5,
+        "median": 6.04,
+        "p10": 4.65,
+        "p90": 8.31,
+        "min": 4.36,
+        "max": 9.76
       },
       "chose_to_listen_after": {
-        "count": 4,
-        "median": 4.79,
-        "p10": 3.92,
-        "p90": 7.3,
-        "min": 3.7,
-        "max": 8.22
+        "count": 6,
+        "median": 3.82,
+        "p10": 3.02,
+        "p90": 7.28,
+        "min": 2.35,
+        "max": 9.8
       }
     },
     "acknowledgement": {
@@ -29,44 +30,41 @@
       "valid": 8,
       "went_quiet": 1,
       "went_quiet_within_3_s": 0,
+      "answered": "0 of 0",
       "quiet_after": {
         "count": 1,
-        "median": 4.9,
-        "p10": 4.9,
-        "p90": 4.9,
-        "min": 4.9,
-        "max": 4.9
+        "median": 6.64,
+        "p10": 6.64,
+        "p90": 6.64,
+        "min": 6.64,
+        "max": 6.64
       },
       "chose_to_listen_after": {
-        "count": 1,
-        "median": 2.65,
-        "p10": 2.65,
-        "p90": 2.65,
-        "min": 2.65,
-        "max": 2.65
+        "count": 2,
+        "median": 6.31,
+        "p10": 3.56,
+        "p90": 9.07,
+        "min": 2.88,
+        "max": 9.75
       }
     },
     "nothing": {
       "trials": 8,
       "disturbed_and_left_out": 0,
-      "valid": 8,
-      "went_quiet": 1,
-      "went_quiet_within_3_s": 1,
+      "valid": 7,
+      "went_quiet": 0,
+      "went_quiet_within_3_s": 0,
+      "answered": "0 of 0",
       "quiet_after": {
-        "count": 1,
-        "median": 0.04,
-        "p10": 0.04,
-        "p90": 0.04,
-        "min": 0.04,
-        "max": 0.04
+        "count": 0
       },
       "chose_to_listen_after": {
-        "count": 2,
-        "median": 4.44,
-        "p10": 1.81,
-        "p90": 7.07,
-        "min": 1.15,
-        "max": 7.73
+        "count": 1,
+        "median": 4.21,
+        "p10": 4.21,
+        "p90": 4.21,
+        "min": 4.21,
+        "max": 4.21
       }
     }
   }

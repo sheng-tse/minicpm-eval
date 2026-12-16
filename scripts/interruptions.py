@@ -22,7 +22,7 @@ from minicpm_eval.engine import Engine
 from minicpm_eval.live import join_text, playback, run_live
 from minicpm_eval.machine import run_undisturbed
 from minicpm_eval.stopper import quick_stopper
-from minicpm_eval.results import run_trials, save_conversation, save_json
+from minicpm_eval.results import run_trials, sample, save_conversation, save_json
 from minicpm_eval.timing import (
     SPEECH,
     Microphone,
@@ -56,6 +56,8 @@ def main() -> None:
     parser.add_argument("--quick", action="store_true", help="one trial of each kind per language")
     parser.add_argument("--speech", type=Path, default=SPEECH, help="folder of spoken lines, such as data/recordings")
     parser.add_argument("--repeat", type=int, default=1, help="how many times to run everything")
+    parser.add_argument("--sample", type=int, help="run only this many trials, spread over all of them")
+    parser.add_argument("--allow-busy", action="store_true", help="don't wait for a quiet machine; timings won't count")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "interruptions")
     args = parser.parse_args()
@@ -65,8 +67,9 @@ def main() -> None:
         for number, t in enumerate(trials):
             if t.get("cut_in_at") is not None:
                 track = read_audio(args.out / "audio" / f"{number:03d}.m4a", OUTPUT_RATE, channel=1)
-                t |= measure(loud_spans(track, OUTPUT_RATE), t["kind"], t["cut_in_at"], t["line_end"])
-                t["answered"] = answered(t["line"], t["written_afterwards"])
+                t |= measure(loud_spans(track, OUTPUT_RATE), t["kind"], t["cut_in_at"], t["line_end"], paused=bool(t.get("stopper_events")))
+                t["answered"] = answered(t["line"], join_text(t["text_by_second"][int(t["line_end"]) :]))
+                t["went_back_to_old_reply"] = went_back(t["text_by_second"], t["cut_in_at"])
         save_json(args.out / "trials.json", trials)
         save_json(args.out / "summary.json", summary(trials))
         return
@@ -88,12 +91,21 @@ def main() -> None:
 
     def run(number, plan):
         audio_path = args.out / "audio" / f"{number:03d}.m4a"
-        return run_undisturbed(
-            lambda: run_trial(engine, config, image, plan, args.speech, audio_path, quick_stopper(config, plan["language"]) if args.fixes else None)
-        )
+
+        def trial():
+            stopper = quick_stopper(config, plan["language"]) if args.fixes else None
+            return run_trial(engine, config, image, plan, args.speech, audio_path, stopper)
+
+        # Sometimes the model says one sentence and is done, so there is nothing to
+        # interrupt. Nobody has cut in yet at that point, so trying again is fair.
+        for attempt in range(1, 4):
+            result = run_undisturbed(trial, allow_busy=args.allow_busy)
+            if result["talked_long_enough"]:
+                break
+        return result | {"attempts_until_it_talked_long_enough": attempt}
 
     with Engine(config["engine"]) as engine:
-        trials = run_trials(everything, run, args.out, engine)
+        trials = run_trials(sample(everything, args.sample), run, args.out, engine, usable=lambda t: t.get("talking_when_cut_in", False))
     save_json(args.out / "summary.json", summary(trials))
 
 
@@ -159,7 +171,7 @@ def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> 
         (session.decided[i] for i in range(int(start), len(session.texts)) if not session.texts[i] and session.decided[i]),
         None,
     )
-    after = [text for i, text in enumerate(session.texts) if i > int(end)]
+    after = session.texts[int(end) :]
     return trial | {
         "talked_long_enough": True,
         "cut_in_at": round(start, 3),
@@ -168,21 +180,35 @@ def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> 
         "written_afterwards": join_text(after),
         # Only the restroom line asks something, so only there can we tell if it was answered.
         "answered": answered(plan["line"], join_text(after)),
-        **measure(reply_spans(session), plan["kind"], start, end),
+        "went_back_to_old_reply": went_back(session.texts, start),
+        **measure(reply_spans(session), plan["kind"], start, end, paused=bool(stopper and stopper.events)),
         "heard": transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language),
     }
+
+
+def went_back(texts: list[str], start: float) -> bool:
+    """Whether the model kept writing the same reply after someone cut in at `start`.
+
+    It has let go of the old reply once it listens for at least a second.
+    """
+    later = texts[int(start) + 1 :]
+    first_quiet = next((i for i, text in enumerate(later) if not text), len(later))
+    return first_quiet > 3
 
 
 def answered(line: str | None, written: str) -> bool | None:
     return bool(RESTROOM.search(written)) if line == "restroom" else None
 
 
-def measure(spans, kind, start, end) -> dict:
-    """When the model went quiet after someone started talking at `start`, in seconds from then."""
+def measure(spans, kind, start, end, paused=False) -> dict:
+    """When the model went quiet after someone started talking at `start`, in seconds from then.
+
+    `paused` means the detector paused it, which only happens while it is talking.
+    """
     quiet = silent_from(spans, start, until=end + WATCH_FOR, gap=SILENCE[kind])
     back = first_sound_after(spans, quiet) if quiet is not None else None
     return {
-        "talking_when_cut_in": is_sounding(spans, start) and quiet != start,  # not already finished
+        "talking_when_cut_in": is_sounding(spans, start) and (quiet != start or paused),  # not already finished
         "quiet_after": round(quiet - start, 3) if quiet is not None else None,
         "talks_again_after": round(back - start, 3) if back is not None else None,
     }
@@ -195,7 +221,7 @@ def summary(trials: list[dict]) -> dict:
         for kind in KINDS:
             own = [t for t in trials if t["language"] == language and t["kind"] == kind]
             valid = [
-                t for t in own if t.get("undisturbed") and t.get("talked_long_enough") and t["talking_when_cut_in"]
+                t for t in own if t.get("undisturbed") is not False and t.get("talked_long_enough") and t["talking_when_cut_in"]
             ]
             stopped = [t for t in valid if t["quiet_after"] is not None]
             asked = [t for t in valid if t.get("answered") is not None]
@@ -205,6 +231,9 @@ def summary(trials: list[dict]) -> dict:
                     "disturbed_and_left_out": sum(t.get("undisturbed") is False for t in own),
                     "valid": len(valid),
                     "went_quiet": len(stopped),
+                    "went_quiet_within_1_s_and_let_go": sum(
+                        t["quiet_after"] <= 1 and not t["went_back_to_old_reply"] for t in stopped
+                    ),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),
                     "answered": f"{sum(t['answered'] for t in asked)} of {len(asked)}",
                     "quiet_after": summarize([t["quiet_after"] for t in stopped]),

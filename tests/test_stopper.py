@@ -38,3 +38,14 @@ def test_an_acknowledgement_only_pauses():
 
 def test_does_nothing_while_the_avatar_is_quiet():
     assert run("interruption", "restroom", "Wait, stop.", avatar_talking=False).events == []
+
+
+def test_the_model_is_told_to_listen_even_if_the_person_already_finished():
+    stopper = run("interruption", "stop", "Stop, please.")
+    assert not stopper.person_talking
+    assert stopper.model_should_listen()
+    assert not stopper.model_should_listen()
+
+
+def test_the_model_is_not_told_to_listen_after_an_acknowledgement():
+    assert not run("acknowledgement", "okay", "Okay.").model_should_listen()
