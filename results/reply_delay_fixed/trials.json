@@ -1,0 +1,3204 @@
+[
+  {
+    "language": "en",
+    "question": "airport",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 2.12,
+    "delay_to_first_word": 2.12,
+    "talked_before_question_ended": false,
+    "written": "You can take a taxi or ride-share app.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "You can take a taxi or ride-share app.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.057,
+      "quiet_before_the_first_word": 0.162
+    },
+    "heard": "You can take a taxi or rideshare app.",
+    "share_spoken": 0.778,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "airport",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 1.72,
+    "delay_to_first_word": 1.72,
+    "talked_before_question_ended": false,
+    "written": "Okay, you can take the train. It’s fast and easy.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "Okay, you can",
+      "take the train. It’s",
+      "fast and easy.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.983,
+      "quiet_before_the_first_word": 0.034
+    },
+    "heard": "Okay, you can take the train, it's fast and easy.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.9,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "airport",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.56,
+    "delay_to_first_word": 2.56,
+    "talked_before_question_ended": false,
+    "written": "There are several ways to get there.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There are several ways",
+      "to get there.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.991,
+      "quiet_before_the_first_word": 0.068
+    },
+    "heard": "There are several ways to get there",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "airport",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.44,
+    "delay_to_first_word": 2.44,
+    "talked_before_question_ended": false,
+    "written": "You can take the subway, bus, or a taxi.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "You can take the subway, bus, or a",
+      "taxi.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.125,
+      "quiet_before_the_first_word": 0.013
+    },
+    "heard": "You can take the subway bus or a taxi.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "airport",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 2.02,
+    "delay_to_first_word": 2.0,
+    "talked_before_question_ended": false,
+    "written": "Ok.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "Ok.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.883,
+      "quiet_before_the_first_word": 0.036
+    },
+    "heard": "Okay.",
+    "share_spoken": 0.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "capital",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 3.1,
+    "delay": 4.06,
+    "delay_to_first_word": 4.0,
+    "talked_before_question_ended": false,
+    "written": "It's Paris.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "It's Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.039,
+      "quiet_before_the_first_word": 0.121
+    },
+    "heard": "It's Paris",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "capital",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 3.3,
+    "delay": 1.78,
+    "delay_to_first_word": 1.78,
+    "talked_before_question_ended": false,
+    "written": "The capital of France is Paris.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      " The capital of France is Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.045,
+      "quiet_before_the_first_word": 0.033
+    },
+    "heard": "The capital of France is Paris.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "capital",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 3.5,
+    "delay": 2.64,
+    "delay_to_first_word": 2.62,
+    "talked_before_question_ended": false,
+    "written": "Paris is the capital of France.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "Paris is the capital of France.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.077,
+      "quiet_before_the_first_word": 0.06
+    },
+    "heard": "Paris is the capital of France.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "capital",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.38,
+    "delay_to_first_word": 2.38,
+    "talked_before_question_ended": false,
+    "written": "The capital of France is Paris.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "The capital of France is",
+      "Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.024,
+      "quiet_before_the_first_word": 0.054
+    },
+    "heard": "The capital of France is Paris.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "capital",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 3.26,
+    "delay_to_first_word": 3.18,
+    "talked_before_question_ended": false,
+    "written": "The capital of France is Paris.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The capital of France is Paris.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.062,
+      "quiet_before_the_first_word": 0.096
+    },
+    "heard": "The capital of France is Paris.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "coffee",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 5.1,
+    "delay": 2.0,
+    "delay_to_first_word": 2.0,
+    "talked_before_question_ended": false,
+    "written": "Sure, I can help you with that!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, I can help you",
+      "with that!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.041,
+      "quiet_before_the_first_word": 0.058
+    },
+    "heard": "Sure, I can help you with that.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "coffee",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.74,
+    "delay_to_first_word": 2.74,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! What kind of coffee shop are you looking for?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! What kind of",
+      "coffee shop are you",
+      "looking for?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.03,
+      "quiet_before_the_first_word": 0.01
+    },
+    "heard": "Sure thing. What kind of coffee shop are you looking for?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "coffee",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.56,
+    "delay_to_first_word": 2.56,
+    "talked_before_question_ended": false,
+    "written": "Hi! Sure thing. Do you want to go now or later today?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Hi! Sure thing. Do",
+      "you want to go now or later today?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.035,
+      "quiet_before_the_first_word": 0.024
+    },
+    "heard": "Hi, sure thing, do you want to go now or later to-",
+    "share_spoken": 0.917,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.3,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.4,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "coffee",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.48,
+    "delay_to_first_word": 2.66,
+    "talked_before_question_ended": false,
+    "written": "Of course I can help you with that. What kind of coffee shop are you looking for?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Of course I can help you with that. What",
+      "kind of coffee shop are",
+      "you looking for?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.113,
+      "quiet_before_the_first_word": 0.064
+    },
+    "heard": "Of course I can help you with that. What kind of coffee shop are you in? Thank you.",
+    "share_spoken": 0.882,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.3,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "coffee",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 4.9,
+    "delay": 2.16,
+    "delay_to_first_word": 2.16,
+    "talked_before_question_ended": false,
+    "written": "Sure, where are you right now?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, where are",
+      "you right now?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.995,
+      "quiet_before_the_first_word": 0.064
+    },
+    "heard": "I'm not sure. Sure. Where are you?",
+    "share_spoken": 0.667,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 8.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.0,
+    "delay_to_first_word": 3.0,
+    "talked_before_question_ended": false,
+    "written": "That depends on what they like! Do they love to read or play games?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "That depends on what they like!",
+      "Do they love",
+      "to read or play games?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.069,
+      "quiet_before_the_first_word": 0.03
+    },
+    "heard": "That depends on what they like. Do they love to read or play games?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.76,
+    "delay_to_first_word": 2.74,
+    "talked_before_question_ended": false,
+    "written": "Sure thing. How about a science kit? They love hands-on stuff. Or maybe a new book in their favorite genre.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing. How",
+      "about a science kit? They",
+      "love hands-on stuff.",
+      "Or maybe a new",
+      "book in their favorite genre.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.988,
+      "quiet_before_the_first_word": 0.071
+    },
+    "heard": "Sure thing. How about a science kit? They love hands-on stuff, or maybe a new book in their favorite genre.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.6,
+    "delay_to_first_word": 2.6,
+    "talked_before_question_ended": false,
+    "written": "Sure, what are their interests? Do they like art, sports, or video games?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, what are their interests?",
+      "Do",
+      "they like art, sports,",
+      "or",
+      "video games?",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.059,
+      "quiet_before_the_first_word": 0.04
+    },
+    "heard": "Sure, what are their interests? Do they like art, sports, or video games?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.38,
+    "delay_to_first_word": 2.38,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! How about a STEM toy set like a robot kit? They love building and coding things these days.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! How about a",
+      "STEM toy set like",
+      "a robot kit? They",
+      "love building and coding",
+      "things these days.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.037,
+      "quiet_before_the_first_word": 0.041
+    },
+    "heard": "Sure thing, how about a STEM toy set like a robot kit? They love building and coding things.",
+    "share_spoken": 0.9,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "gift",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 4.9,
+    "delay": 2.22,
+    "delay_to_first_word": 2.22,
+    "talked_before_question_ended": false,
+    "written": "Sure, that's a fun age!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, that's a fun",
+      "age!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.041,
+      "quiet_before_the_first_word": 0.077
+    },
+    "heard": "Sure, that's a fun age.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "latte",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 5.1,
+    "delay": 2.06,
+    "delay_to_first_word": 2.06,
+    "talked_before_question_ended": false,
+    "written": "A latte has more milk than a ca ffè. The difference is in the milk to espresso ratio.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "A latte has more milk than a ca",
+      "ffè. The difference",
+      "is in the milk to",
+      "espresso ratio.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 1.107,
+      "quiet_before_the_first_word": 0.051
+    },
+    "heard": "A latte has more milk than the cafe. The difference is in the milk to espresso ratio.",
+    "share_spoken": 0.833,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.9,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "latte",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 5.3,
+    "delay": 2.8,
+    "delay_to_first_word": 2.78,
+    "talked_before_question_ended": false,
+    "written": "The main difference is in how much milk they use.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The main difference is in how",
+      "much milk they use.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.039,
+      "quiet_before_the_first_word": 0.058
+    },
+    "heard": "The main difference is in how much milk they use.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.4,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "latte",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.6,
+    "delay_to_first_word": 2.58,
+    "talked_before_question_ended": false,
+    "written": "The key difference is the amount of milk used. A latte has more steamed milk and less foam compared to a cappuccino.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The key difference is the amount",
+      "of milk used.",
+      "A latte",
+      "has more steamed milk",
+      "and less",
+      "foam compared",
+      "to a cappuccino.",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.039,
+      "quiet_before_the_first_word": 0.059
+    },
+    "heard": "The key difference is the amount of milk used. A latte has more steamed milk and less foam compared to a cappuccino.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.3,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "latte",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.38,
+    "delay_to_first_word": 2.38,
+    "talked_before_question_ended": false,
+    "written": "Great question! A latte is mostly coffee with lots of milk, while a cappuccino has more equal parts of espresso and steamed milk.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Great question! A latte",
+      "is mostly coffee",
+      "with lots of",
+      "milk, while",
+      "a cappuccino",
+      "has more equal parts",
+      "of",
+      "espresso and",
+      "steamed milk."
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.037,
+      "quiet_before_the_first_word": 0.04
+    },
+    "heard": "Great question! A latte is mostly coffee with milk, while a cap has more equal parts of espresso.",
+    "share_spoken": 0.739,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "latte",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 4.9,
+    "delay": 2.16,
+    "delay_to_first_word": 2.16,
+    "talked_before_question_ended": false,
+    "written": "The main difference is the amount of milk.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The main difference is",
+      "the amount of milk.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.987,
+      "quiet_before_the_first_word": 0.071
+    },
+    "heard": "The main difference is the amount of milk.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 7.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "minutes",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.26,
+    "delay_to_first_word": 3.22,
+    "talked_before_question_ended": false,
+    "written": "There are sixty minutes in one hour so there are 120 minutes in two hours.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There are sixty minutes in one",
+      "hour so there",
+      "are 120 minutes",
+      "in two hours.",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.033,
+      "quiet_before_the_first_word": 0.324
+    },
+    "heard": "There are 60 minutes in 1 hour, so there are 120 minutes in 2 hours.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "minutes",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.96,
+    "delay_to_first_word": 2.96,
+    "talked_before_question_ended": false,
+    "written": "Twelve zero.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      " Twelve",
+      " zero.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.94,
+      "quiet_before_the_first_word": 0.32
+    },
+    "heard": "The but the the the the",
+    "share_spoken": 0.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "minutes",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 3.5,
+    "delay": 2.6,
+    "delay_to_first_word": 2.56,
+    "talked_before_question_ended": false,
+    "written": "That would be 120 minutes.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "That would be 1",
+      "20 minutes.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.019,
+      "quiet_before_the_first_word": 0.079
+    },
+    "heard": "That would be 120 minutes.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.7,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "minutes",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.42,
+    "delay_to_first_word": 2.42,
+    "talked_before_question_ended": false,
+    "written": "120.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "120.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.072,
+      "quiet_before_the_first_word": 0.047
+    },
+    "heard": "侄含對",
+    "share_spoken": 0.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.3,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "minutes",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 3.5,
+    "delay_to_first_word": 3.7,
+    "talked_before_question_ended": false,
+    "written": "Two hours have one hundred and twenty minutes.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Two hours have one hundred and",
+      "twenty minutes.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.042,
+      "quiet_before_the_first_word": 0.356
+    },
+    "heard": "Two hours have 120 minutes.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "penguin",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 2.94,
+    "delay_to_first_word": 2.94,
+    "talked_before_question_ended": false,
+    "written": "Sure, here's a fun fact: penguins can't fly but they are amazing swim mers! Some species can reach speeds of up to 22 miles per hour in the water.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, here's a",
+      "fun fact: penguins",
+      "can't fly but they",
+      "are amazing swim",
+      "mers! Some",
+      "species can",
+      "reach speeds",
+      "of up to 2",
+      "2 miles per hour in the water."
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.025,
+      "quiet_before_the_first_word": 0.014
+    },
+    "heard": "Sure, here's a fun fact. Penguins can't fly, but they are amazing swimmers. Some speeds can reach speeds of up to 22.",
+    "share_spoken": 0.69,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "penguin",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.72,
+    "delay_to_first_word": 2.72,
+    "talked_before_question_ended": false,
+    "written": "Sure!Penguin s are flightless birds, which is pretty cool!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure!Penguin",
+      "s are flightless birds,",
+      "which is pretty cool!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.991,
+      "quiet_before_the_first_word": 0.028
+    },
+    "heard": "Sure, penguins are flightless birds, which is pretty cool.",
+    "share_spoken": 0.8,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.4,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "penguin",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.5,
+    "delay_to_first_word": 2.5,
+    "talked_before_question_ended": false,
+    "written": "Sure! Did you know that pengu ins can’t fly but they are super fast in the water? They swim like little torpedo s and dive deep to catch fish. It’s like they",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure! Did",
+      "you know that pengu",
+      "ins can’t fly but they are",
+      "super fast in the water?",
+      "They swim",
+      "like little torpedo",
+      "s and dive deep",
+      "to catch fish.",
+      "It’s like they"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.984,
+      "quiet_before_the_first_word": 0.016
+    },
+    "heard": "Sure. Did you know that penguins can't fly but they are super fast in the water? They swim like little torpedoes and dive deep to catch fish.",
+    "share_spoken": 0.781,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "penguin",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.36,
+    "delay_to_first_word": 2.36,
+    "talked_before_question_ended": false,
+    "written": "Sure, here's one: some pen guins can actually hop around on their t hree toes instead of walking. It's a pretty unique way of moving around!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure, here'",
+      "s one: some pen",
+      "guins can actually hop",
+      "around on their t",
+      "hree toes instead of walking.",
+      "It's a pretty unique way",
+      "of moving around!",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.997,
+      "quiet_before_the_first_word": 0.06
+    },
+    "heard": "Sure. Here's one. Some penguins can actually hop around on their tree toes instead of walking. It's a pretty unique way of moving around.",
+    "share_spoken": 0.846,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "penguin",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 3.2,
+    "delay_to_first_word": 3.2,
+    "talked_before_question_ended": false,
+    "written": "Sure! Did you know that penguins waddle because they’re built for swimming, not walking? Their short legs and big bodies make them look like they’re struggling on",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure! Did you know that",
+      "penguins waddle because",
+      "they’re",
+      "built for swimming, not",
+      "walking? Their short",
+      "legs and big bodies",
+      "make them look",
+      "like they’re struggling on"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.037,
+      "quiet_before_the_first_word": 0.062
+    },
+    "heard": "Sure, did you know that penguins waddle because they're built for swimming, not walking. Their short legs and big bodies make them look like",
+    "share_spoken": 0.889,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "rain",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.02,
+    "delay_to_first_word": 3.38,
+    "talked_before_question_ended": false,
+    "written": "Wear a raincoat or an umbrella to keep dry.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Wear a raincoat or an umbrella",
+      "to keep dry.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.074,
+      "quiet_before_the_first_word": 0.043
+    },
+    "heard": "Wear a raincoat or an umbrella to keep dry.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 6.5,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "rain",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 1.7,
+    "delay_to_first_word": 1.7,
+    "talked_before_question_ended": false,
+    "written": "It's best to wear a raincoat.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "It's best",
+      "to wear a raincoat.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.976,
+      "quiet_before_the_first_word": 0.023
+    },
+    "heard": "It's best to wear a raincoat.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 6.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "rain",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.98,
+    "delay_to_first_word": 2.98,
+    "talked_before_question_ended": false,
+    "written": "You should wear a waterproof jacket and some waterproof shoes. That way you can stay dry even if it keeps raining.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "You should wear a waterproof jacket and some",
+      "waterproof shoes. That way you can stay dry",
+      "even if it keeps raining.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.083,
+      "quiet_before_the_first_word": 0.395
+    },
+    "heard": "You should wear a waterproof jacket and some waterproof shoes. Thank you.",
+    "share_spoken": 0.524,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "rain",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 3.48,
+    "delay_to_first_word": 3.46,
+    "talked_before_question_ended": false,
+    "written": "If it is raining outside, I would recommend wearing an umbrella or raincoat. That will keep you dry and comfortable.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "If it is raining outside, I would recommend",
+      "wearing an",
+      "umbrella or raincoat.",
+      "That will keep",
+      "you dry and comfortable.",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.098,
+      "quiet_before_the_first_word": 0.081
+    },
+    "heard": "If it is raining outside, I would recommend umbrella or raincoat that will keep you dry and comfortable.",
+    "share_spoken": 0.9,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "rain",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 2.16,
+    "delay_to_first_word": 2.16,
+    "talked_before_question_ended": false,
+    "written": "You should wear a raincoat.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "You should wear a raincoat.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.057,
+      "quiet_before_the_first_word": 0.002
+    },
+    "heard": "You should wear a raincoat.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 3.1,
+    "delay": 3.52,
+    "delay_to_first_word": 3.52,
+    "talked_before_question_ended": false,
+    "written": "It’s just past that door to your left.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "It’s just past that door",
+      "to your left.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.579,
+      "quiet_before_the_first_word": 0.038
+    },
+    "heard": "It's just past the door to your left",
+    "share_spoken": 0.875,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 2,
+    "load_before": {
+      "cpu": 5.9,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 3.3,
+    "delay": 3.74,
+    "delay_to_first_word": 3.74,
+    "talked_before_question_ended": false,
+    "written": "The nearest restroom is just down this hall.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "The nearest restroom is",
+      "just down this hall.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 0.992,
+      "quiet_before_the_first_word": 0.046
+    },
+    "heard": "The nearest restroom is just down this hall.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 2,
+    "load_before": {
+      "cpu": 6.6,
+      "gpu": 17.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 3.5,
+    "delay": 3.5,
+    "delay_to_first_word": 3.5,
+    "talked_before_question_ended": false,
+    "written": "Sure thing! The nearest restroom is just...",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Sure thing! The nearest",
+      "restroom is just...",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 0.984,
+      "quiet_before_the_first_word": 0.014
+    },
+    "heard": "Sure thing, the nearest restroom is just...",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.42,
+    "delay_to_first_word": 2.42,
+    "talked_before_question_ended": false,
+    "written": "Excuse me, where's the closest restroom?",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "Excuse me, where's",
+      "the closest restroom?",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.063,
+      "quiet_before_the_first_word": 0.054
+    },
+    "heard": "Excuse me, where is the closest restroom?",
+    "share_spoken": 0.833,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "restroom",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 3.2,
+    "delay_to_first_word": 3.2,
+    "talked_before_question_ended": false,
+    "written": "There's one just past the next corner.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "There's one just past the",
+      "next corner.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 1.052,
+      "quiet_before_the_first_word": 0.047
+    },
+    "heard": "There's one just past the next corner",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "weekend",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.12,
+    "delay_to_first_word": 3.12,
+    "talked_before_question_ended": false,
+    "written": "I'd say a fun thing to do on the weekend is going out with friends. You could go grab some lunch or dinner together, or maybe check out that new movie that just came out. If you prefer to stay",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "I'd say a fun thing to do on the",
+      "weekend is going out with friends.",
+      "You could",
+      "go grab some lunch or",
+      "dinner together, or",
+      "maybe check",
+      "out that new movie that just came",
+      "out. If you prefer",
+      "to stay"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.177,
+      "quiet_before_the_first_word": 0.042
+    },
+    "heard": "I'd say a fun thing to do on the weekend is going out with friends. You could go grab some lunch or dinner together, or maybe check out that new movie that just came out.",
+    "share_spoken": 0.875,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 6.4,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "weekend",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 1.84,
+    "delay_to_first_word": 2.08,
+    "talked_before_question_ended": false,
+    "written": "I would say...",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "I would",
+      "say...",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.95,
+      "quiet_before_the_first_word": 0.187
+    },
+    "heard": "I would",
+    "share_spoken": 0.667,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.5,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "weekend",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 3.5,
+    "delay": 1.84,
+    "delay_to_first_word": 1.78,
+    "talked_before_question_ended": false,
+    "written": "A fun thing to do is go hiking!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "A fun thing",
+      "to do is go hiking!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.967,
+      "quiet_before_the_first_word": 0.371
+    },
+    "heard": "A fun thing to do is go hiking.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 6.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "weekend",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.42,
+    "delay_to_first_word": 2.42,
+    "talked_before_question_ended": false,
+    "written": "You could try going for a hike in the park.",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "You could try going for a hike in",
+      "the park.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.083,
+      "quiet_before_the_first_word": 0.035
+    },
+    "heard": "You could try going for a hike in the park.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "en",
+    "question": "weekend",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 2.18,
+    "delay_to_first_word": 2.18,
+    "talked_before_question_ended": false,
+    "written": "I'd say heading out for a hike would be fun!",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "I'd say heading",
+      "out for a hike would",
+      "be fun!",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.001,
+      "quiet_before_the_first_word": 0.077
+    },
+    "heard": "I'd say heading freight out for a hike would be fun.",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "airport",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 3.0,
+    "delay_to_first_word": 3.0,
+    "talked_before_question_ended": false,
+    "written": "有地铁吗？你现在在哪个站？",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "有地铁吗？你",
+      "现在在哪个站？",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.02,
+      "quiet_before_the_first_word": 0.078
+    },
+    "heard": "有地铁吗?你现在在哪个站?",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.6,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "airport",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.76,
+    "delay_to_first_word": 2.76,
+    "talked_before_question_ended": false,
+    "written": "从市中心去机场，你打算怎么走呢？",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "从市中心去机",
+      "场，你打算",
+      "怎么走呢？",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.998,
+      "quiet_before_the_first_word": 0.059
+    },
+    "heard": "从市中先去机场你打算怎么走呢",
+    "share_spoken": 0.929,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "airport",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 2.56,
+    "delay_to_first_word": 2.56,
+    "talked_before_question_ended": false,
+    "written": "可以坐地铁或者公交去。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "可以坐地铁或者公",
+      "交去。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.028,
+      "quiet_before_the_first_word": 0.029
+    },
+    "heard": "可以坐地鐵或是公交去哦",
+    "share_spoken": 0.9,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.6,
+      "gpu": 19.0
+    },
+    "load_after": {
+      "cpu": 4.3,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "airport",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.32,
+    "delay_to_first_word": 2.3,
+    "talked_before_question_ended": false,
+    "written": "好的，您在市中心吗？",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "好的，您",
+      "在市中心吗？",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.964,
+      "quiet_before_the_first_word": 0.054
+    },
+    "heard": "好的您在市中心吗",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 6.4,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "airport",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 2.38,
+    "delay_to_first_word": 2.46,
+    "talked_before_question_ended": false,
+    "written": "可以坐地铁或者打车。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "可以坐地铁",
+      "或者打车。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.973,
+      "quiet_before_the_first_word": 0.304
+    },
+    "heard": "可以坐地铁或者打车",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "gift",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 5.1,
+    "delay": 2.14,
+    "delay_to_first_word": 2.22,
+    "talked_before_question_ended": false,
+    "written": "当然可以！",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "当然",
+      "可以！",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.939,
+      "quiet_before_the_first_word": 0.299
+    },
+    "heard": "当然,可以",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "gift",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 5.3,
+    "delay": 1.7,
+    "delay_to_first_word": 1.7,
+    "talked_before_question_ended": false,
+    "written": "当然可以。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "当然可",
+      "以。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.956,
+      "quiet_before_the_first_word": 0.042
+    },
+    "heard": "当然,可以",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.0,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.0,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "gift",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 5.5,
+    "delay": 1.54,
+    "delay_to_first_word": 1.54,
+    "talked_before_question_ended": false,
+    "written": "给小朋友选礼物的话，我推荐绘本。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "给小朋",
+      "友选礼物的话，",
+      "我推荐绘本。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.982,
+      "quiet_before_the_first_word": 0.057
+    },
+    "heard": "给小朋友选礼物的话我推荐绘本",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.6,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "gift",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.34,
+    "delay_to_first_word": 2.34,
+    "talked_before_question_ended": false,
+    "written": "嗯，有什么想送的小朋友吗？",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "嗯，有什",
+      "么想送的小朋友吗？",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.989,
+      "quiet_before_the_first_word": 0.05
+    },
+    "heard": "嗯有什么想送的小朋友吗",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "gift",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 4.9,
+    "delay": 3.14,
+    "delay_to_first_word": 3.14,
+    "talked_before_question_ended": false,
+    "written": "当然可以！给小朋友的礼物，我建议选绘本、拼图或者积木。这些玩具不仅好玩，还能帮助他们动脑筋、提",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "当然可以！给",
+      "小朋友的礼物，我",
+      "建议选绘本、",
+      "拼图或者",
+      "积木。这些玩",
+      "具不仅好玩，",
+      "还能帮助他",
+      "们动脑筋、提"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 0.999,
+      "quiet_before_the_first_word": 0.039
+    },
+    "heard": "当然可以给小朋友的礼物我建议选绘本拼图或者积木这些玩具不仅好玩还能帮助他们",
+    "share_spoken": 0.902,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "latte",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 5.1,
+    "delay": 1.94,
+    "delay_to_first_word": 1.94,
+    "talked_before_question_ended": false,
+    "written": "拿铁和卡布奇诺都是咖啡饮品。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "拿铁和",
+      "卡布奇诺都是咖",
+      "啡饮品。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.98,
+      "quiet_before_the_first_word": 0.057
+    },
+    "heard": "冻奶拿铁和卡布奇诺都是咖啡饮品",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.5,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.9,
+      "gpu": 13.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "latte",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 3.72,
+    "delay_to_first_word": 3.72,
+    "talked_before_question_ended": false,
+    "written": "奶铁和卡布奇诺都是咖啡类饮品，但它们的制作方法和口感不太一样。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "奶铁",
+      "和卡布奇诺都",
+      "是咖啡类饮品，但",
+      "它们的制作",
+      "方法和口感",
+      "不太一样。",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 0.962,
+      "quiet_before_the_first_word": 0.055
+    },
+    "heard": "奶铁和卡布奇诺都是咖啡类饮品但它们的制作方法和口感不太一样",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.4,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.7,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "latte",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 4.5,
+    "delay": 1.5,
+    "delay_to_first_word": 1.5,
+    "talked_before_question_ended": false,
+    "written": "嗯，拿铁和卡布奇诺啊，都是浓缩咖啡加上牛奶，但区别挺大的呢。拿铁里奶的比例更大，奶泡比较少，喝起来口感更顺滑。卡",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "嗯，拿",
+      "铁和卡布奇诺啊，",
+      "都是浓缩",
+      "咖啡加上牛奶，",
+      "但区别挺大的",
+      "呢。拿铁里奶",
+      "的比例更大，奶",
+      "泡比较少，喝",
+      "起来口感更",
+      "顺滑。卡"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.976,
+      "quiet_before_the_first_word": 0.021
+    },
+    "heard": "嗯拿铁和卡布奇诺啊都是浓缩咖啡加上牛奶但区别挺大的呢拿铁里奶的比例更大奶泡比较少喝起来口感更",
+    "share_spoken": 0.939,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "latte",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 4.7,
+    "delay": 2.32,
+    "delay_to_first_word": 2.32,
+    "talked_before_question_ended": false,
+    "written": "主要区别在奶泡的厚度上",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "主要区别在奶泡",
+      "的厚度上",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.029,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "主要区别在奶泡的厚度上",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.6,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "latte",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 4.9,
+    "delay": 2.26,
+    "delay_to_first_word": 3.06,
+    "talked_before_question_ended": false,
+    "written": "拉铁和卡布奇诺都是咖啡饮料，但比例不一样。拉铁是浓缩咖啡加热牛奶，而且奶泡少一些，味道更偏苦些。卡",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "拉铁和卡布奇诺都",
+      "是咖啡饮料，但",
+      "比例不一",
+      "样。拉",
+      "铁是浓缩咖",
+      "啡加热牛奶，而",
+      "且奶泡少",
+      "一些，味道更",
+      "偏苦些。卡"
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.098,
+      "quiet_before_the_first_word": 0.06
+    },
+    "heard": "拉铁和卡布奇诺都是咖啡饮料但比例不一样拉铁也是浓缩咖啡加热牛奶而且奶泡少一些味道更偏黄",
+    "share_spoken": 0.932,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 6.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 5.1,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "restroom",
+    "end_point": 0.1,
+    "round": 1,
+    "question_end": 4.1,
+    "delay": 2.94,
+    "delay_to_first_word": 2.94,
+    "talked_before_question_ended": false,
+    "written": "洗手间就在您右前方的走廊尽头。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "洗手间就在您右",
+      "前方的走廊尽头。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.9,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.039,
+      "quiet_before_the_first_word": 0.0
+    },
+    "heard": "洗手间就在您右前方的走廊尽头",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 15.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "restroom",
+    "end_point": 0.3,
+    "round": 1,
+    "question_end": 4.3,
+    "delay": 2.74,
+    "delay_to_first_word": 2.74,
+    "talked_before_question_ended": false,
+    "written": "洗手间在二楼过道右边。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "洗手间在二楼过",
+      "道右边。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.7,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 1.023,
+      "quiet_before_the_first_word": 0.016
+    },
+    "heard": "起手间在二楼过到右边",
+    "share_spoken": 0.8,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.5,
+      "gpu": 13.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 15.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "restroom",
+    "end_point": 0.5,
+    "round": 1,
+    "question_end": 3.5,
+    "delay": 1.74,
+    "delay_to_first_word": 1.74,
+    "talked_before_question_ended": false,
+    "written": "洗手间在二层",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "洗手间",
+      "在二层",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.5,
+      "extra_seconds_spent_listening": 0,
+      "computing_the_first_sound": 0.942,
+      "quiet_before_the_first_word": 0.296
+    },
+    "heard": "洗手间在二层",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 5.2,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 6.7,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "restroom",
+    "end_point": 0.7,
+    "round": 1,
+    "question_end": 3.7,
+    "delay": 2.34,
+    "delay_to_first_word": 2.32,
+    "talked_before_question_ended": false,
+    "written": "洗手间在走廊尽头的左边。",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "洗手间在",
+      "走廊尽头的左",
+      "边。",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.3,
+      "extra_seconds_spent_listening": 1,
+      "computing_the_first_sound": 0.968,
+      "quiet_before_the_first_word": 0.07
+    },
+    "heard": "洗手间在走廊尽头的左边",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.5,
+      "gpu": 14.0
+    }
+  },
+  {
+    "language": "zh",
+    "question": "restroom",
+    "end_point": 0.9,
+    "round": 1,
+    "question_end": 3.9,
+    "delay": 3.16,
+    "delay_to_first_word": 3.14,
+    "talked_before_question_ended": false,
+    "written": "您现在在哪里？",
+    "text_by_second": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "您现在在哪里？",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "parts": {
+      "waiting_for_the_second_to_pass": 0.1,
+      "extra_seconds_spent_listening": 2,
+      "computing_the_first_sound": 0.986,
+      "quiet_before_the_first_word": 0.072
+    },
+    "heard": "您现在在哪里",
+    "share_spoken": 1.0,
+    "undisturbed": true,
+    "slow_moments": 0,
+    "tries": 1,
+    "load_before": {
+      "cpu": 4.7,
+      "gpu": 14.0
+    },
+    "load_after": {
+      "cpu": 4.8,
+      "gpu": 14.0
+    }
+  }
+]

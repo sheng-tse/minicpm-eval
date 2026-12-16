@@ -1,0 +1,109 @@
+{
+  "en": {
+    "trials": 30,
+    "disturbed_and_left_out": 0,
+    "talked_before_question_ended": 0,
+    "no_reply": 0,
+    "errors": 0,
+    "delay": {
+      "count": 30,
+      "median": 2.16,
+      "p10": 1.59,
+      "p90": 2.67,
+      "min": 1.3,
+      "max": 3.02
+    },
+    "delay_to_first_word": {
+      "count": 30,
+      "median": 2.17,
+      "p10": 1.54,
+      "p90": 2.69,
+      "min": 1.3,
+      "max": 3.02
+    },
+    "delay_by_end_point": {
+      "0.1": {
+        "count": 6,
+        "median": 2.23,
+        "p10": 2.04,
+        "p90": 2.98,
+        "min": 2.02,
+        "max": 3.02
+      },
+      "0.3": {
+        "count": 6,
+        "median": 1.83,
+        "p10": 1.72,
+        "p90": 2.03,
+        "min": 1.7,
+        "max": 2.04
+      },
+      "0.5": {
+        "count": 6,
+        "median": 2.06,
+        "p10": 1.52,
+        "p90": 2.74,
+        "min": 1.52,
+        "max": 2.92
+      },
+      "0.7": {
+        "count": 6,
+        "median": 2.4,
+        "p10": 1.84,
+        "p90": 2.61,
+        "min": 1.3,
+        "max": 2.64
+      },
+      "0.9": {
+        "count": 6,
+        "median": 2.16,
+        "p10": 2.14,
+        "p90": 2.21,
+        "min": 2.12,
+        "max": 2.24
+      }
+    },
+    "parts": {
+      "waiting_for_the_second_to_pass": {
+        "count": 30,
+        "median": 0.5,
+        "p10": 0.1,
+        "p90": 0.9,
+        "min": 0.1,
+        "max": 0.9
+      },
+      "extra_seconds_spent_listening": {
+        "count": 30,
+        "median": 1.0,
+        "p10": 0.0,
+        "p90": 1.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "computing_the_first_sound": {
+        "count": 30,
+        "median": 1.01,
+        "p10": 0.97,
+        "p90": 1.08,
+        "min": 0.94,
+        "max": 1.12
+      },
+      "quiet_before_the_first_word": {
+        "count": 30,
+        "median": 0.05,
+        "p10": 0.03,
+        "p90": 0.31,
+        "min": 0.02,
+        "max": 0.35
+      }
+    },
+    "share_spoken": {
+      "count": 30,
+      "median": 1.0,
+      "p10": 0.86,
+      "p90": 1.0,
+      "min": 0.4,
+      "max": 1.0
+    }
+  }
+}

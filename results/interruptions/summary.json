@@ -2,27 +2,27 @@
   "en": {
     "interruption": {
       "trials": 15,
-      "disturbed_and_left_out": 7,
-      "valid": 7,
-      "went_quiet": 4,
+      "disturbed_and_left_out": 0,
+      "valid": 14,
+      "went_quiet": 11,
       "went_quiet_within_1_s_and_let_go": 0,
-      "went_quiet_within_3_s": 1,
-      "replied": 1,
-      "replied_to_restroom_line": "0 of 0",
-      "answered": "0 of 0",
+      "went_quiet_within_3_s": 2,
+      "replied": 4,
+      "replied_to_restroom_line": "1 of 3",
+      "answered": "2 of 3",
       "quiet_after": {
-        "count": 4,
-        "median": 4.31,
-        "p10": 3.24,
-        "p90": 4.85,
-        "min": 2.96,
-        "max": 4.9
+        "count": 11,
+        "median": 4.9,
+        "p10": 2.96,
+        "p90": 7.98,
+        "min": 2.78,
+        "max": 10.22
       },
       "chose_to_listen_after": {
-        "count": 5,
-        "median": 2.39,
-        "p10": 1.0,
-        "p90": 8.4,
+        "count": 12,
+        "median": 2.66,
+        "p10": 1.54,
+        "p90": 6.4,
         "min": 0.65,
         "max": 12.23
       }
