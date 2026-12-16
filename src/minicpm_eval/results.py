@@ -1,6 +1,7 @@
 """Save what happened in a session."""
 
 import json
+import random
 import subprocess
 import traceback
 from collections.abc import Callable
@@ -19,10 +20,14 @@ def save_json(path: Path, data) -> None:
 
 
 def sample(plans: list[dict], count: int | None) -> list[dict]:
-    """Pick `count` plans spread evenly over the whole list, to try out a run before doing all of it."""
+    """Pick `count` plans to try out a run before doing all of it.
+
+    Even steps can keep landing on the same few lines when a list repeats, so pick
+    at random, but always the same ones.
+    """
     if not count or count >= len(plans):
         return plans
-    return [plans[i * len(plans) // count] for i in range(count)]
+    return [plans[i] for i in sorted(random.Random(1).sample(range(len(plans)), count))]
 
 
 class ResultsLookWrong(SystemExit):

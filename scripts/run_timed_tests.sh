@@ -10,6 +10,10 @@ recordings=${1:-data/recordings}
 run() {
   name=$1
   shift
+  if [ -f "results/$name/summary.json" ]; then
+    echo "$name is already done, delete results/$name to run it again"
+    return
+  fi
   for attempt in 1 2 3 4 5; do
     caffeinate -i uv run "$@" --out "results/$name" >> "logs/$name.log" 2>&1
     code=$?

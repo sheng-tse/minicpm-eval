@@ -70,6 +70,7 @@ def main() -> None:
                 t |= measure(loud_spans(track, OUTPUT_RATE), t["kind"], t["cut_in_at"], t["line_end"], paused=bool(t.get("stopper_events")))
                 t["answered"] = answered(t["line"], join_text(t["text_by_second"][int(t["line_end"]) :]))
                 t["went_back_to_old_reply"] = went_back(t["text_by_second"], t["cut_in_at"])
+                t["replied"] = replied(t["text_by_second"], t["cut_in_at"])
         save_json(args.out / "trials.json", trials)
         save_json(args.out / "summary.json", summary(trials))
         return
@@ -181,6 +182,7 @@ def run_trial(engine, config, image, plan, folder, audio_path, stopper=None) -> 
         # Only the restroom line asks something, so only there can we tell if it was answered.
         "answered": answered(plan["line"], join_text(after)),
         "went_back_to_old_reply": went_back(session.texts, start),
+        "replied": replied(session.texts, start),
         **measure(reply_spans(session), plan["kind"], start, end, paused=bool(stopper and stopper.events)),
         "heard": transcribe(session.speech, OUTPUT_RATE, config["transcriber"]["model"], language),
     }
@@ -194,6 +196,13 @@ def went_back(texts: list[str], start: float) -> bool:
     later = texts[int(start) + 1 :]
     first_quiet = next((i for i, text in enumerate(later) if not text), len(later))
     return first_quiet > 3
+
+
+def replied(texts: list[str], start: float) -> bool:
+    """Whether the model let go of its old reply and then said something new."""
+    later = texts[int(start) + 1 :]
+    first_quiet = next((i for i, text in enumerate(later) if not text), len(later))
+    return not went_back(texts, start) and any(later[first_quiet:])
 
 
 def answered(line: str | None, written: str) -> bool | None:
@@ -235,6 +244,8 @@ def summary(trials: list[dict]) -> dict:
                         t["quiet_after"] <= 1 and not t["went_back_to_old_reply"] for t in stopped
                     ),
                     "went_quiet_within_3_s": sum(t["quiet_after"] <= 3 for t in stopped),
+                    "replied": sum(t.get("replied", False) for t in valid),
+                    "replied_to_restroom_line": f"{sum(t.get('replied', False) for t in asked)} of {len(asked)}",
                     "answered": f"{sum(t['answered'] for t in asked)} of {len(asked)}",
                     "quiet_after": summarize([t["quiet_after"] for t in stopped]),
                     "chose_to_listen_after": summarize(

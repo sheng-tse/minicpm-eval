@@ -90,7 +90,9 @@ def test_a_silent_conversation_is_tried_again_before_stopping(tmp_path):
     assert engine.restarts == 0  # restarting would hide a fault that builds up over several conversations
 
 
-def test_sample_spreads_over_the_whole_list():
-    plans = [{"a": i} for i in range(48)]
-    assert [p["a"] for p in sample(plans, 4)] == [0, 12, 24, 36]
+def test_sample_reaches_different_lines_of_a_repeating_list():
+    plans = [{"line": i % 6} for i in range(24)]
+    picked = sample(plans, 8)
+    assert len(picked) == 8 and len({p["line"] for p in picked}) >= 4
+    assert picked == sample(plans, 8)
     assert sample(plans, None) == sample(plans, 100) == plans
