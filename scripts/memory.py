@@ -88,8 +88,11 @@ def run_trial(engine, config, image, plan) -> dict:
 def judge(answer: str, name: str) -> str:
     if not answer:
         return "silent"
-    if re.search(rf"\b{name}\b", answer, re.IGNORECASE):
+    # The model writes in pieces, so a name can have a space in it, as in "Vi ctor".
+    if re.search(r"\b" + r"\s?".join(name) + r"\b", answer, re.IGNORECASE):
         return "remembered"
+    if re.search(r"\byour name is (?!not)\w|you are (named|called) \w", answer, re.IGNORECASE):
+        return "wrong"
     if re.search(r"don.t (know|remember|have)|not sure|haven.t (told|shared|said|given)|didn.t (tell|say|catch)|sorry", answer, re.IGNORECASE):
         return "admitted not knowing"
     return "wrong"

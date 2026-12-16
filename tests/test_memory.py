@@ -6,6 +6,9 @@ from memory import judge
     "answer, verdict",
     [
         ("Your name is Daniel.", "remembered"),
+        ("You are named Dan iel.", "remembered"),
+        ("Your name is ChatGPT. I don't have a personal name.", "wrong"),
+        ("I am not sure about your name.", "admitted not knowing"),
         ("Of course! My name is Qian.", "wrong"),
         ("Yes, you are Mr. Xie, right", "wrong"),
         ("Sorry, I don't know your name.", "admitted not knowing"),
