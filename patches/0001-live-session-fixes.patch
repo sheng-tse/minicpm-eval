@@ -298,7 +298,7 @@ index 76d0655..b32699c 100644
          }
          
 diff --git a/tools/omni/omni.h b/tools/omni/omni.h
-index 5061747..5893541 100644
+index 5061747..3948e75 100644
 --- a/tools/omni/omni.h
 +++ b/tools/omni/omni.h
 @@ -311,6 +311,16 @@ struct omni_context {
@@ -328,8 +328,18 @@ index 5061747..5893541 100644
      int force_listen_used  = 0;
  
      // TTS 采样温度（与 Python TTSSamplingParams.temperature 对齐，默认 0.8）
+@@ -510,6 +521,9 @@ void omni_free(struct omni_context * ctx_omni);
+ // new session, without tearing down the loaded model (unlike omni_free).
+ void omni_prepare_for_reuse(struct omni_context * ctx_omni);
+ 
++// Set the default prompts for this language and mode.
++void omni_set_language(struct omni_context * ctx_omni, const std::string & lang);
++
+ // Vision encoder warmup — call once after omni_init to pre-load models (CoreML/ANE, TRT)
+ void omni_warmup_vision(struct omni_context * ctx_omni);
+ 
 diff --git a/tools/server/ws_handler.cpp b/tools/server/ws_handler.cpp
-index 5cf6427..5974748 100644
+index 5cf6427..18997b6 100644
 --- a/tools/server/ws_handler.cpp
 +++ b/tools/server/ws_handler.cpp
 @@ -193,6 +193,8 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
@@ -341,7 +351,7 @@ index 5cf6427..5974748 100644
  
      octx->tts_all_generated_tokens.clear();
      octx->tts_token_buffer.clear();
-@@ -217,7 +219,7 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
+@@ -217,12 +219,14 @@ static void reset_octx_for_session(omni_context * octx, const ParsedSessionInit
          }
      }
      if (octx->ctx_audio) {
@@ -350,7 +360,14 @@ index 5cf6427..5974748 100644
      }
      if (octx->ctx_vision) {
          vision_set_max_slice_nums(octx->ctx_vision, -1);
-@@ -247,6 +249,10 @@ static void apply_session_config(common_params & params, omni_context * octx, co
+     }
+ 
++    // Start from the default prompt, or a session without its own would get the previous one's.
++    omni_set_language(octx, octx->language);
+     if (!init.system_prompt.empty()) {
+         octx->omni_assistant_prompt = init.system_prompt;
+     }
+@@ -247,6 +251,10 @@ static void apply_session_config(common_params & params, omni_context * octx, co
      if (init.config.contains("max_new_speak_tokens_per_chunk") && init.config.at("max_new_speak_tokens_per_chunk").is_number_integer()) {
          octx->max_new_speak_tokens_per_chunk = init.config.at("max_new_speak_tokens_per_chunk").get<int>();
      }
@@ -361,7 +378,7 @@ index 5cf6427..5974748 100644
      if (init.config.contains("tts_temperature") && init.config.at("tts_temperature").is_number()) {
          octx->tts_temperature = init.config.at("tts_temperature").get<float>();
      }
-@@ -981,7 +987,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -981,7 +989,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -371,7 +388,7 @@ index 5cf6427..5974748 100644
                          break;
                      }
                  }
-@@ -1117,15 +1124,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1117,15 +1126,12 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              tmp_files.audio_path.clear();
              tmp_files.image_path.clear();
  
@@ -392,7 +409,7 @@ index 5cf6427..5974748 100644
              }
  
              // Decode: start background thread, poll text_queue on this thread
-@@ -1147,6 +1151,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1147,6 +1153,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
              // Collect full text for response.done
              std::string full_text;
              std::string utf8_pending;
@@ -400,7 +417,7 @@ index 5cf6427..5974748 100644
  
              // Poll text_queue
              while (true) {
-@@ -1162,7 +1167,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1162,7 +1169,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                          octx->text_queue.pop_front();
                      }
  
@@ -410,7 +427,7 @@ index 5cf6427..5974748 100644
                          break;
                      }
                  }
-@@ -1170,6 +1176,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1170,6 +1178,7 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  if (!frag.empty()) {
                      if (frag == "__IS_LISTEN__") {
                          // Model switched to listen
@@ -418,7 +435,7 @@ index 5cf6427..5974748 100644
                          send_event(make_listen_delta(
                              session_id, response_id,
                              make_runtime_metrics(octx, prefill_ms,
-@@ -1226,7 +1233,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
+@@ -1226,7 +1235,8 @@ void handle_ws_backend(httplib::ws::WebSocket & ws,
                  std::lock_guard<std::mutex> lk(audio_state->mtx);
                  emitted_audio = audio_state->emitted_audio;
              }
